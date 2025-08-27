@@ -1,0 +1,2134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aqeedah Translation - Formatted Text</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500&family=Scheherazade+New&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(120deg, #ffffff, #f0f6ff);
+      color: #001c3d;
+      padding: 2em;
+      line-height: 1.75;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background-image: url('https://i.pinimg.com/736x/69/a7/64/69a764e1c8097f60f691419355a5a22a.jpg');
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+      background-repeat: repeat;
+      opacity: 0.25;  /* Lower opacity for background image */
+    }
+
+    .container {
+      display: flex;
+      flex-direction: row;
+      gap: 2em;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 0.75em 1em;
+      margin-bottom: 1em;
+    }
+
+    .column {
+      flex: 1;
+    }
+
+    .arabic {
+      direction: rtl;
+      font-family: 'Scheherazade New', serif;
+      font-size: 1.275em;
+      color: #000000;
+      background-color: #eaf2fc;
+      padding: 1.5em;
+      border-radius: 8px;
+      border: 1px solid #c8dff8;
+    }
+
+    .english {
+      direction: ltr;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 0.9em;
+      color: #000000;
+      background-color: #f5faff;
+      padding: 1em;
+      border-radius: 8px;
+      border: 1px solid #d0e5ff;
+    }
+
+    h1 {
+      text-align: center;
+      color: #002f6c;
+      font-weight: 600;
+      font-size: 2em;
+      margin-bottom: 1.5em;
+    }
+
+    h2 {
+      color: #002f6c;
+      font-size: 1.2em;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      border-bottom: 2px solid #aaccee;
+      padding-bottom: 0.2em;
+    }
+
+    .section {
+      margin-bottom: 0.5em;
+      padding-bottom: 0.5em;
+      border-bottom: 1px dashed #c5d9ed;
+    }
+
+    .highlight {
+      background-color: #d6eaff;
+      padding: 0;
+      border-radius: 5px;
+      font-weight: lighter;
+      color: #001d44;
+    }
+
+    .red { 
+      color: #ff4c4c; 
+    }
+
+    .blue { 
+      color: #16537e; 
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    #content-wrapper {
+      position: relative;
+      z-index: 1;
+      background: linear-gradient(120deg, rgba(255,255,255,0), rgba(240,246,255,0));
+      min-height: 100%;
+      width: 100%;
+      padding-bottom: 2em;
+    }
+
+    @media print {
+      body {
+        min-height: 100%;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      #content-wrapper {
+        min-height: 100%;
+      }
+
+      .page-break {
+        page-break-before: always;
+        margin-top: 1em;
+      }
+    }
+
+    .logo {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      width: 50px;
+      height: auto;
+      z-index: 1000;
+      opacity: 0.85;
+    }
+
+    @media print {
+      .logo {
+        position: fixed;
+        top: 15px;
+        right: 15px;
+        width: 50px;
+        height: auto;
+        z-index: 1000;
+        opacity: 0.85;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <section style="page-break-after: always; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 90vh; text-align: center;">
+    <div style="font-family: 'Scheherazade New', serif; color: #003366;">
+      <h1 style="font-size: 3.5em; line-height: 1.4; margin-bottom: 0.5em;">
+       <br>
+       اﻟﻌﻘﻴﺪة اﻟﻮاﺳﻄﻴﺔ  
+        </h1>
+      <p style="font-size: 1.5em; margin-bottom: 0.5em;">شيخ الإسلام أبي العباس أحمد بن عبد الحليم بن عبد السلام ابن تيمية الحراني</p>
+      <p style="font-size: 1.5em; margin-top: 2em;">Al- 'Aqidah Al-Wasitiyah</p>
+      <p style="font-size: 1.5em; margin-top: 0em;">(Principles of Islamic Creed)</p>
+      <p style="font-size: 1.2em; margin-top: 2em;">Sheikh Al-Islam Abul-Abbas Ahmad Ibn AbdulHalim ibn AbdulSalām ibn Taimiyah al -Harani</p>
+    </div>
+</section>
+
+  <h2>Table of Contents</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>About the Book – 5</p>
+        <p>About the Author – 5</p>
+        <p>Introduction – 6</p>
+        <p>Methodology of Belief in Allah’s Names and Attributes – 7</p>
+        <p>Evidence for Methodology – 8</p>
+        <p>How Allah Describes Himself in the Quran – 9</p>
+        <p>Affirmation and Negation in Surah Ikhlas – 9</p>
+        <p>Affirmation and Negation in Ayat al-Kursi – 10</p>
+        <p>Affirmation of the Attributes of Life, First, Last, Most-High, All-Near – 10</p>
+        <p>Affirmation of Attributes of Knowledge and Might – 11</p>
+        <p>Attributes of Hearing, Seeing and Will – 12</p>
+        <p>Attribute of Love – 14</p>
+        <p>Attribute of Mercy – 16</p>
+        <p>Attributes of Pleasure and Anger, Coming – 17</p>
+        <p>Attributes of Face and Hand – 18</p>
+        <p>Attributes of Eyes, Seeing and Hearing – 19</p>
+        <p>Attribute of Power and Planning – 21</p>
+        <p>Attributes of Forgiveness and Might – 21</p>
+        <p>Attribute of Oneness – 22</p>
+        <p>Attribute of Settling on the Throne and Highness – 25</p>
+        <p>Attribute of Omnipresence – 28</p>
+        <p>Attribute of Speech – 29</p>
+        <p>The Qur’an is Allah’s Speech – 31</p>
+        <p>Seeing Allah – 33</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+  <div id="content-wrapper">
+    <img class="logo" src="waraqaat.jpg" alt="Waraqaat Logo">
+
+  <h2>Table of Contents cont.</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>Evidence from the Sunnah Affirming Allah’s Attributes – 34</p>
+        <p>Affirmation of Attributes in the Sunnah not mentioned in the Quran – 34</p>
+        <p>Affirmation of Attributes in the Sunnah mentioned in the Quran – 36</p>
+        <p>Highness – 36</p>
+        <p>Attribute of Closeness in the Sunnah – 37</p>
+        <p>Seeing Allah – 39</p>
+        <p>The People of the Sunnah Adopt a Middle Course in the Deen – 39</p>
+        <p>Allah is Above Everything – 41</p>
+        <p>The Closeness of Allah to His Worshipper – 43</p>
+        <p>The Qur'an is the Word of Allah – 44</p>
+        <p>Seeing Allah on Judgment Day – 45</p>
+        <p>Belief in the Hereafter: The Test in the Grave and Resurrection – 46</p>
+        <p>The Resurrection – 47</p>
+        <p>The Records of Deeds – 48</p>
+        <p>The Prophet's Fountain (Al-Hawd) – 49</p>
+        <p>Intercession (Shifāʿah) – 50</p>
+        <p>Divine Decree (Al-Qadar) – 52</p>
+        <p>Belief (Īmān) – 56</p>
+        <p>The Prophet's Companions (Ṣaḥābah) – 58</p>
+        <p>The Prophet’s Family (Ahl al-Bayt) – 62</p>
+        <p>The Prophet’s Wives (ʾUmmahāt al-Muʾminīn) – 63</p>
+        <p>The Miracles of the Saints (Karamāt al-Awliyāʾ) – 66</p>
+        <p>The Path of People of the Sunnah (Ahl al-Sunnah wa-al-Jamāʿah) – 66</p>
+        <p>The Belief of Ahl al-Sunnah in Issues of Rulings (Aḥkām) – 68</p>
+        <p>The Virtue of Ahl al-Sunnah Over All Sects – 69</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="page-break"></div>
+  
+  <h2>About the Book</h2>
+  
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p><strong>Iʿtiqād</strong> means assertion. When you say: "I assert that Allah is the truth," it means: I am certain that He is the truth.</p>
+        <p>The science of belief or theology (<em>Iʿtiqād</em>) generally means: knowledge of statements of the scholars of the Salaf in matters where misguided statements appeared that were associated with Islam.</p>
+        <p>Most of these matters relate to information (<em>akhbār</em>), such as names and attributes of Allah, Judgment Day, Paradise and Hell, etc.</p>
+        <p>A few of these issues relate to rulings (<em>aḥkām</em>), such as the promotion of virtue and prevention of vice.</p>
+        <p>This science is called <em>Iʿtiqād</em> because the scholars' statements concerning it are certain assertions, and because those who oppose it are considered to be innovators.</p>
+        <p><em>Al-ʿAqīdah al-Wāsiṭiyyah</em> is one of the most famous concise books authored in the science of <em>Iʿtiqād</em>.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>About the Author</h2>
+  
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>Taqi ud-Din Abu-l-'Abbas Ahmad Ibn 'Abd al-Halim Ibn 'Abd as - Salam Ibn Taimiyah al-Harrani al-Hanbali, was born on Monday the 10th of Rabi' al-Awwal 661 H./22nd of January 1263 C.E. at Harran.</p>
+        <p>Muslim historians, like adh - Dhahabi, Ibn Kathir, Ibn al-'Imad al-Hanbali and many others considered him one of the greatest scholars of Islam of all time.</p>
+        <p>Ibn Taimiyah wrote books on all branches of Islamic knowledge. His student Ibn Qayyim al-Jawziyah compiled a list of over 350 works of Ibn Taimiyah, including Muqaddimah fi 'Usul al- Tafsir, al-'Ubudiyah, al- Risalah al-Tadmuriyah, Minhaj al-Sunnah al-Nabawiyah fi Naqd Kalam al-Shi'ah al-Qadariyah, Kitab al-Iman, al- Jawab al-Sahih li-man Baddala Dina al-Masih, Iqtida' al-Sirat al-Mustaqim Mukhalafat As- hab al-Jahim.</p>
+        <p>Ibn Taimiyah died in jail in Damascus on the night of Sunday-Monday 20th Dhu-I-Qa'dah 728 H./26-27 September 1328 C. E.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Introduction</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p style="margin: 1.25em"> </p>
+        <p>In the name of Allah the Compassionate, the Merciful.</p>
+        <p>The praise belongs to Allah Who sent His Messenger with guidance and the religion of truth (i.e., Islam) making it incumbent on all religions. Allah is the best of witnesses.</p>
+        <p>And I testify that there is no god but Allah alone and that He has no partner; I admit and believe in the oneness of Allah.</p>
+        <p>And I testify that Muhammad is His servant and Messenger; May Allah greatly bless him, his family, and his companions.</p>
+        <p>To proceed:</p>
+        <p>This is the belief of the saved group, the victorious ones to the Day of Judgment, the people of the Sunnah and the Jama'ah.</p>
+        <p>The belief in Allah, His angels, His books, His messengers, the resurrection after death, the belief in Divine Decree (Qadar), be it good or bad.</p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>بِسْمِ اللّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+        <p>الحمد لله الَّذي أَرْسَلَ رَسُولَهُ بِالْهُدَى وَدِينِ الْحَقِّ لِيُظْهِرَهُ عَلَى الدِّينِ كُلِّهِ وَكَفَى بِاللهِ شَهِيدًا.</p>
+        <p>وَأَشْهَدُ أَن لاَّ إِلَهَ إِلَّ اللهُ وَحْدَهُ لا شَرِيكَ لَهُ إِقْرَارًا بِهِ وَتَوْحِيدًا.</p>
+        <p>وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ صَلَّى اللهُ عَلَيْهِ وَعَلَى آلهِ وَصَحْبِهِ وَسَلَّمَ تَسَلِيمًا مَزِيدًا.</p>
+        <p>أَمَّا بَعْدُ؛</p>
+        <p>فَهَذَا اعْتِقَادُ الْفِرْقَةِ النَّاجِيَةِ الْمَنْصُورَةِ إِلَى قِيَامِ السَّاعَةِ: أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ:</p>
+        <p>وَهُوَ الإِيمانُ بِاللهِ وَمَلاَئِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالبَعْثِ بَعْدَ الْمَوْتِ، والإِيمَانِ بِالْقَدَرِ خِيْرِهِ وَشَرِّّهِ.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Methodology of Belief in Allah’s Names and Attributes</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>From the belief in Allah is the belief in how He has described Himself in His Book (the Qur'an) and in how His Messenger Muhammad (peace be upon him) has described Him, without distorting or denying and without questioning the how or making resemblance.</p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَمِنَ الإيمَانِ بِاللهِ: الإِيمَانُ بِمَا وَصَفَ بِهِ نَفْسَهُ فِي كِتِابِهِ الْعَزِيرِ، وَبِمَا وَصَفَهُ بِهِ رَسُولُهُ مُحَمَّدٌ صلى اللّه عليه وسلم ؛ مِنْ غَيْرِ تَحْرِيفٍ وَلاَ تَعْطِيلٍ، وَمِنْ غَيْرِ تَكْيِيفٍ وَلا تَمْثِيلٍ.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <h2>Evidence for Methodology</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p style="margin: 2em"> </p>
+        <p>Rather, they believe that Allah <span class="highlight red"><em>"There is none like Him; He is the All-Hearer, the All-Seer" (ash-Shura 42/11).</span></em></p>
+        <p>They do not negate from Him the way He has described Himself; nor do they change words from their context; nor do they disbelieve in the names of Allah and His signs; nor do they resemble His Attributes with the attributes of His creatures.</p>
+        <p>Because Allah The Exalted, has no likeness: There is none comparable to Him; There is none equal to Him; The Exalted, the Supreme, is not measured by His creatures.</p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>بَلْ يُؤْمِنُونَ بِأَنَّ اللهَ (<span class="highlight red">لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ البَصِيرُ</span>)</p>
+        <p>فَلاَ يَنْفُونَ عَنْهُ مَا وَصَفَ بِهِ نَفْسَهُ، وَلَاَ يُحَرِّفُونَ الْكَلِمَ عَن مَوَاضِعِهِ، وَلَاَ يُلْحِدُونَ فِي أَسْمَاءِ اللهِ وَآيَاتِهِ، وَلَاَ يُكَيَّفُونَ وَلاَ يُمَثِّلُونَ صِفَاتِهِ بِصِفَاتِ خَلْقِهِ.</p>
+        <p>لأَنَّهُ سُبْحَانَهُ: لا سَمِيَّ لَهُ، وَلاَ كُفْءَلَهُ، وَلاَ نِدَّ لهُ ولاَ يُقَاسُ بِخَلْقِهِ سُبْحَانَهَ وَتَعَالَى.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Evidence for Methodology cont.</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>Indeed, He best knows Himself and others; He is All-Truthful; and His Speech prevails over the speech of His creatures. Moreover, His messengers are truthful. This is opposite to those who speak about Him what they themselves know not.</p>
+        <p>For this reason He said: <span class="highlight red"><em>"Glorified be your lord, the Lord of Majesty, from that which (the unbelievers) attribute (unto Him). And peace be upon the messengers. And praise be to Allah the Lord the Universe." (as Saffat 37/180-182).</em></p>
+        <p>He glorified Himself of what the opponents of the
+          messengers said of Him; and He sent salutations of peace on the messengers because what
+          they said was free from shortcoming and defect.</p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>فَإِنَّهُ أَعْلَمُ بِنَفْسِهِ وَبِغَيْرِهِ، وَأَصْدَقُ قِيلاً، وَأَحْسَنُ حَدِيثًا مِنْ خَلْقِهِ. ثُمَّ رُسُلُه صَادِقُونَ مُصَدَّقُون؛ بِخِلافِ الَّذِينَ يَقُولُونَ عَلَيْهِ مَا لاَ يَعْلَمُونَ.</p>
+        <p>وَلِهَذَا قَالَ: (<span class="highlight red">سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ وَسَلامٌ عَلَى الْمُرْسَلِين وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ</span>)</p>
+        <p style="margin: 4em"> </p>
+        <p>فَسَبَّحَ نَفْسَهُ عَمَّا وَصَفَهُ بِهِ الْمُخَالِفُونَ لِلرُّسُلِ، وَسَلَّمَ عَلَى الْمُرْسَلِينَ؛ لِسَلاَمَةِ مَا قَالُوهُ مِنَ النَّقْصِ وَالْعَيْبِ.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+
+  <h2>How Allah Describes Himself in the Quran</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>He combined what He described Himself as between negation and affirmation. Consequently, the people of the Sunnah and Jama'ah do not deviate from what the messengers brought forth</p>
+        <p>Because verily, it is the right path, the path of those upon whom Allah bestowed His grace, the path of the prophets, saints, martyrs, and righteous people.</p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَهُوَ سُبْحَانَهُ قَدْ جَمَعَ فِيما وَصَفَ وَسَمَّى بِهِ نَفْسَهُ بينَ النَّفْيِ وَالإِثْبَاتِ. فَلَا عُدُولَ لأَهْلِ السُنَّةُ وَالْجَمَاعَةِ عَمَّا جَاءَ بِهِ الْمُرْسَلُونَ</p>
+        <p>فَإِنَّهُ الصِّرَاطُ الْمُسْتَقِيمُ، صِرَاطُ الَّذِينَ أَنْعَمَ اللهُ عَلَيْهِم مِنَ النَّيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ والصَالِحِينَ.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <h2>Affirmation and Negation in Surah Ikhlas</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>Included in this is what Allah describes Himself with in Surat al-Ikhlas, which equals a third of the Qur'an, where He says:</p>
+        <p style="margin: 2em"> </p>
+        <p>"<span class="highlight red">Say He is Allah The One, Allah The Eternal. He never begot, nor was begotten. There is none comparable to Him.</span>"</p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَدْ دَخَلَ فِي هِذِهِ الْجُمْلَةِ مَا وَصَفَ اللهُ بِهِ نَفْسَهُ فِي سُورَةِ الإِخْلَاصِ الَّتِي تَعْدِلُ ثُلُثَ الْقُرْآنِ، حَيثُ يَقُولُ:</p>
+        <p><span class="highlight red">( قُلْ هُوَ اللَّهُ أَحَدّ اللَّهُ الصَّمَد  لَمْ يَلِدْ وَلَمْ يُولَد  وَلَمْ يَكُن لَهُ كُفُوًا أَحَدٌ)</span></p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Affirmation and Negation in Ayat al-Kursi</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>And what He described Himself with in the greatest Ayah (verse) in His Book (i.e., Ayat al-Kursi):</p>
+        <p><span class="highlight red">"Allah, there is no god save Him, The Living, The Eternal. Neither slumber nor sleep overtake Him. Unto Him belongs whatsoever is in the heavens and the earth Who is he who intercedes with Him except by His permission? He knows that which is before them and that which is behind them, while they encompass nothing of His Knowledge except what He wills. His seat (kursi) contains the heavens and the earth, and He is never weary of preserving them. He is The Sublime, The Great." (al-Baqarah
+          2/255)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَمَا وَصَفَ بِهِ نَفْسَهُ فِي أَعْظَمِ آيَةٍ فِي كِتِابِهِ؛ حَيْثُ يَقُولُ:</p>
+        <p><span class="highlight red">( اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ الْقَيُّومُ لاَ تَأْخُذُهُ سِنَةٌ وَلا نَوْمٌ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الأَرْضِ مَنَ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلاَّ بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّ بِمَا شَاء وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالأَرْضَ وَلَاَ يَؤُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ ).</span></p>
+      </div>
+    </div>
+  </div>
+
+
+  <h2>Affirmation of the Attributes of Life, First, Last, Most-High, All-Near</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>Allah has also said: <span class="highlight red">"Depend on The Living One, He Who will never die." (al-Furqan 25/58).</span></p>
+        <p>And He, the Glorified, has said: <span class="highlight red">"He is The First (al-Awwal) and The Last (al-Akhir), The Most High (as-Zahir) and The All Near (al-Batin)"</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ سُبْحَانَهُ: <span class="highlight red">(هُوَ الأَوّلُ وَالآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ)</span></p>
+        <p>وَقَوْلُهُ سُبْحَانَهُ: <span class="highlight red">(وَتَوَكَّلْ عَلَى الْحَيِّ الَّذِي لا يَمُوتُ)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Affirmation of Attributes of Knowledge and Might</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">‘He is The Knower of All Things.’ (al-Hadid 57/3)</span>, and <span class="highlight red">‘He knows that
+          which goes down into the earth and that which comes out from it, and that which
+          descends from the heavens and that which ascends into it. He is The Merciful, The
+          Forgiving." (Saba' 34/2)</span></p>
+        <p><span class="highlight red">"With Him are the keys of the unknown (mafatih al-ghaib), none but He knows them. He knows what is in the land and the sea; not a leaf falls but He knows it; not a grain amid the darkness of the earth, naught of wet or dry but (it is recorded) in a clear record." (al-An'am 6/59)</span></p>
+        <p>He has said:</p>
+        <p><span class="highlight red">"No female conceives or gives birth except with His Knowledge." (Fatir 35/11)</span></p> 
+        <p>And He has said:</p>
+        <p><span class="highlight red">"That you may know that Allah is able to do all things, and that Allah knows all things." (at-Talaq 65/12)</span></p>
+        <p>And:</p>
+        <p><span class="highlight red">He has said:"Indeed, Allah is the One Who gives livelihood, The Lord of Unbreakable
+          Might." (adh-Dhariyaat 51/58)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">(وَهُوَ الْعَلِمُ الْحَكِيمُ)</span>, وَ <span class="highlight red">(وَهُوَ الْحَكِيمُ الْخَبِير | يَعْلَمُ مَا يَلِجُ فِي الأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنْزِلُ مِنَ السَّمَاء وَمَا يَعْرُجُ فِيهَا )</span></p>
+        <p><span class="highlight red">( وَعِندَهُ مَفَاتِحُ الْغَيْبِ لاَ يَعْلَمُهَا إِلاَّ هُوَ وَيَعْلَمُ مَا فِي الْبَرِّ وَالْبَحْرِ وَمَا تَسْقُطُ مِن وَرَقَةٍ إِلاَّ يَعْلَمُهَا وَلَاَ حَبَّةٍ فِي ظُلُمَاتِ الأَرْضِ وَلاَ رَطْبٍ وَلاَ يَابِسٍ إِلاَّ فِي كِتَابٍ مُبِين)</span></p>
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">( وَمَا تَحْمِلُ مِنْ أُنقَى وَلا تَضَعُ إِلَّ بِعِلْمِه )</span></p> 
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">( لِتَعْلَمُوا أَنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ وَأَنَّ اللَّهَ قَدْ أَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا )</span></p>
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">( إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attributes of Hearing, Seeing and Will</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"Nothing is like Him; and He is The Hearer, The Seer." (ash-Shura 42/11).</span>And He has said: <span class="highlight red">‘"Excellent is that which Allah instructs you. Indeed, Allah is ever
+          Hearing and Seeing." (an-Nissa' 4/58).</span></p>
+        <p>His statement: </p>
+        <p><span class="highlight red">"If only, when you entered your
+          garden, you had said: That which Allah wills is; There is no strength save in Allah." (al-
+          Kahf 18/39).</span></p> 
+        <p>His statement: </p>
+        <p><span class="highlight red">"If Allah had so willed it, those who followed after them would
+          not have fought one with the other after clear proofs had come unto them. But they
+          differed, some of them believing and some disbelieving. And if Allah had so willed it, they
+          would not have fought one with the other; But Allah does what He wills." (al-Baqarah
+          2/253).</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ البَصِيرُ)</span>,وَقَوْلُهُ <span class="highlight red">( إِنَّ اللَّهَ نِعِمَّا يَعِظُكُم بِهِ إِنَّ اللَّهَ كَانَ سَمِيعًا بَصِيرًا)</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَلَوْلا إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَاء اللَّهُ لا قُوَّةَ إِلاَّ بِاللَّهِ )</span></p>
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">( وَلَوْ شَاءَ اللَّهُ مَا اقْتَتَلُواْ وَلَكِنَّ اللَّهَ يَفْعَلُ مَا يُرِيدُ )</span></p> 
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attributes of Hearing, Seeing and Will cont.</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: </p>
+        <p><span class="highlight red">"The beast of cattle is made lawful unto you [for food], except that
+          which is announced unto you [herein], hunting being unlawful when you are on
+          pilgrimage; Indeed, Allah ordains that which He wills." (al-Ma'idah 5/1).</span></p>
+        <p>And His statement: </p>
+        <p><span class="highlight red">"Of whomsoever it is Allah's will to guide, his heart He expands into Islam; And
+          of whomsoever it is His will to send astray, his heart He made closed and narrow as if he
+          were engaged in sheer ascent." (al-An'am 6/125)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">( أُحِلَّتْ لَكُم بَهِيمَةُ الأَنْعَامِ إِلَّ مَا يُتْلَى عَلَيْكُمْ غَيْرَ مُحِلِّي الصَّيْدِ وَأَنْتُمْ حُرُمٌ إِنَّ اللَّهَ يَحْكُمُ مَا يُرِيدُ)</span></p>
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">( فَمَن  يُرِدِ اللَّهُ أَن يَهْدِيَهُ يَشْرَحْ صَدْرَهُ لِلإِسْلاَمِ وَمَن يُرِدْ أَن يُضِلَّهُ يَجْعَلْ صَدْرَهُ ضَيِّقًا حَرَجًا كَأَنَّمَا يَصَّعَّدُ فِي السَّمَاء )</span></p>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <div class="page-break"></div>
+
+  <h2>Attribute of Love</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"And do good; Indeed, Allah loves those who do good." (al-Baqarah
+          2/195).</span>His statement: <span class="highlight red">"Act equitably; Indeed, Allah loves the equitable." (al-Hujurat
+            49/9).</span></p>
+        <p>His statement: </p>
+        <p><span class="highlight red">"So long as they are true to you, be true to them; Indeed, Allah loves
+          those who keep their duty." (at-Tawbah 9/7).</span></p> 
+        <p>His statement: </p>
+        <p><span class="highlight red">"Truly, Allah loves those
+          who repent, and loves those who care for cleanliness." (al-Baqarah 2/222).</span></p>
+          <p style="margin: 2em"> </p>
+        <p>His statement: </p>
+        <p><span class="highlight red">"Say, [O Muhammad, to mankind]: If you love Allah, follow me; Allah will love
+          you." (Al'Imran 3/31).</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَأَحْسِئُوا إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ)</span>,وَقَوْلُهُ <span class="highlight red">( وَأَقْسِطُوا إِنَّ اللَّهَ يُحِبُّ الْمُفْسِطِينَ )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( فَمَا اسْتَقَامُواْ لَكُمْ فَاسْتَقِيمُواْ لَهُمْ إِنَّ اللَّهَ يُحِبُّ الْمُتَّقِينَ )</span></p>
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">( إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ)</span></p> 
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">( قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْيِبْكُمُ اللَّهُ )</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attribute of Love cont.</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>And His statement: </p>
+        <p><span class="highlight red">"Allah will redeem a people whom He loves, and
+          who love Him." (al-Ma'idah 5/54).</span></p>
+        <p>And His statement: </p>
+        <p><span class="highlight red">"Indeed, Allah loves those who fight in
+          ranks for His cause, as if they were a solid structure." (as-Saff 61/4).</span></p>
+        <p>And His statement: </p>
+        <p><span class="highlight red">"He is
+          The Forgiving, The Loving." (al-Buruj 85/14)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">(فَسَوْفَ يَأْتِي اللَّهُ بِقَوْمٍ يُحِنُّهُمْ وَيُحِبُّونَهُ )</span></p>
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">( إِنَّ اللَّهَ يُحِبُّ الَّذِينَ يُقَاتِلُونَ فِي سَبِيلِهِ صَفًّا كَأَنَّهُم بُنَيَانٌ مَرْصُوصٌ)</span></p>
+        <p>وَقَوْلُهُ:</p>
+        <p><span class="highlight red">( وَهُوَ الْغَفُورُ الْوَدُودُ )</span></p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Attribute of Mercy</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His saying: <span class="highlight red">"In the name of Allah, The Beneficent, The Merciful."</span></p>
+        <p>His statement: <span class="highlight red">"Our Lord! You comprehended all things in mercy and Knowledge." (al-
+          Mu'min 40/7)</span></p>
+        <p>His statement: <span class="highlight red">"He is Merciful to the believers." (al-Ahzab 33/43)</span></p>
+        <p>His statement: <span class="highlight red">"My Mercy has embraced all things." (al-A'raf 7/156)</span></p>
+        <p>His statement: <span class="highlight red">"Your Lord has prescribed for Himself Mercy." (al-An'am 6/54)</span></p>
+        <p>His statement: <span class="highlight red">"He is The Forgiving, The Merciful." (Yunus 10/107)</span></p>
+        <p>His statement: <span class="highlight red">"Allah is better [than any one] at guarding, and He is The Most Merciful of
+          those who show mercy." (Yusuf 12/64)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( بسم الله الرحمن الرحيم )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( رَبَّنَا وَسِعْتَ كُلَّ شَيْءٍ رَحْمَةً وَعِلْمًا)</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَكَانَ بِالْمُؤْمِنِينَ رَحِيمًا )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَرَحْمَتِي وَسِعَتْ كُلَّ شَيْء)</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(كَتَبَ رَبُّكُمْ عَلَى نَفْسِهِ الرَّحْمَةَ)</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَهُوَ الْغَفُورُ الرَّحِيمُ )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(فَاللَّهُ خَيْرٌ حَافِظًا وَهُوَ أَرْحَمُ الرَّاحِمِينَ )</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attributes of Pleasure and Anger, Coming</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His saying: <span class="highlight red">"Allah takes pleasure in them and they in Him." (al-Ma'idah 5/119)</span></p>
+        <p>His statement: <span class="highlight red">"Whoever slays a believer intentionally, his reward is Hell for ever. Allah's
+          wrath is against him and He has cursed him." (an-Nissa' 4/93)</span></p>
+        <p>His statement: <span class="highlight red">"That will come to be because they followed that which angered Allah, and
+          shunned that which pleases Him." (Muhammad 47/28)</span></p>
+        <p>His statement: <span class="highlight red">"When they angered Us, We punished them." (az-Zakhruf 43/55)</span></p>
+        <p>His statement: <span class="highlight red">"But Allah was adverse to their being sent forth and held them back." (at-
+          Tawbah 9/46)</span></p>
+        <p>His statement: <span class="highlight red">"It is most hateful in the Sight of Allah that you say that which you do not."
+          (as-Saff 61/3)</span></p>
+        <p>His statement: <span class="highlight red">"Will they wait until Allah comes to them in canopies of clouds, with the
+          angels? Then the case will have been already judged." (al-Baqarah 2/210)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">(رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ)</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(وَمَن يَقْتُلْ مُؤْمِنًا مُتَعَمِّدًا فَجَزَاؤُهُ جَهَنَّمُ خَالِدًا فِيهَا وَغَضِبَ اللَّهُ عَلَيْهِ وَلَعَنَهُ)</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(ذَلِكَ بِأَنَّهُمُ اتَّبَعُوا مَا أَسْخَطَ اللَّهَ وَكَرِهُوا رِضْوَانَهُ )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( فَلَمَّا آسَفُونَا انتَقَمْنَا مِنْهُمْ )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(وَلَكِن كَرِهَ اللَّهُ انبِعَاتَهُمْ فَتَبَّطَهُمْ)</span></p>
+        <p style="margin: 2em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( كَبِرَ مَقْتًا عِندَ اللَّهِ أَن تَقُولُوا مَا لا تَفْعَلُونَ )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( هَلْ يَنظُرُونَ إِلاَّ أَن يَأْتِيَهُمُ اللَّهُ فِي ظُلَلٍ مِنَ الْغَمَامِ وَالْمَلائِكَةُ وَقُضِيَ الأَمْرُ )</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="page-break"></div>
+
+  <h2>Attributes of Pleasure and Anger, Coming cont.</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His saying: <span class="highlight red">"Are they waiting to see if the angels come to them? Or your Lord
+          [Himself]? Or some of the Signs of your Lord? That Day Signs of your Lord will
+          come." (al-An'am 6/158)</span></p>
+        <p>His statement: <span class="highlight red">"Nay! When the earth is pounded to powder, then your Lord will come and
+          the angels will come rank upon rank." (al-Fajr 89/21-22)</span></p>
+        <p>His statement: <span class="highlight red">"A day will come when the heaven and the clouds will be rent asunder and
+          the angels will be sent down in a grand descent." (al-Furqan 25/25)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( هَلْ يَنظُرُونَ إِلَّ أَن تَأْتِيهُمُ الْمَلائِكَةُ أَوْ يَأْتِيَ رَبُّكَ أَوْ يَأْتِيَ بَعْضُ آيَاتِ رَبِّكَ )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( كَلاَّ إِذَا دُكَتِ الأَرْضُ دَكًّا دَكَّا وَجَاء رَبُّكَ وَالْمَلَكُ صَفَّا صَفًّا )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَيَوْمَ تَشَقَّقُ السَّمَاء بِالْغَمَامِ وَنُزِّلَ الْمَلائِكَةُ تَنزِيلاً )</span></p>
+      </div>
+    </div>
+  </div>
+
+
+  <h2>Attributes of Face and Hand</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His saying: <span class="highlight red">"Only the Face of your Lord of Might and Glory will remain." (ar-Rahman
+          55/27)</span></p>
+        <p>His statement: <span class="highlight red">"Everything will perish save His Face." (al-Qasas 28/88)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَيَبْقَى وَجْهُ رَبِّكَ ذُو الْجَلالِ وَالإِكْرَامِ )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( كُلُّ شَيْءٍ هَالِكْ إِلاَّ وَجْهَهُ )</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attributes of Face and Hand cont.</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"What kept you (Iblis) from falling prostrate before that which I have
+          created with My Hands." (Sad 38/75)</span></p>
+        <p>His statement: <span class="highlight red">"The Jews said: Allah's Hand is tied.' May their hands be tied and may they
+          be accursed for the [blasphemy] they utter. Rather, both His Hands are widely
+          outstretched; He gives and spends as He pleases." (al-Ma'idah 5/64)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( مَا مَنَعَكَ أَن تَسْجُدَ لِمَا خَلَقْتُ بِيَدَيَّ )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَقَالَتِ الْيَهُودُ يَدُ اللَّهِ مَغْلُولَةٌ غُلَّتْ أَيْدِيهِمْ وَلُعِنُواْبِمَا قَالُواْ بَلْ يَدَاهُ مَبْسُوطَتَان يُفِقُ كَيْفَ يَشَاء )</span></p>
+      </div>
+    </div>
+  </div>
+
+
+  <h2>Attributes of Eyes, Seeing and Hearing</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"Wait patiently for the Command of your Lord, [O Muhammad], for verily
+          you are in Our Eyes." (at-Tur 52/48)</span></p>
+        <p>His statement: <span class="highlight red">"We carried him [Nuh] on an [ark] made of planks and nails; It floats under
+          Our Eyes, as a reward for him who was rejected." (al-Qamar 54/13-14)</span></p>
+        <p>His statement: <span class="highlight red">"I have maintained you [Musa] with My Love that you might be reared
+          under My Eye." (Ta Ha 20/39)</span></p>
+        
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَاصْبِرْ لِحُكْمِ رَبِّكَ فَإِنَّكَ بِأَعْيِيْنَا )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَحَمَلْنَاهُ عَلَى ذَاتِ أَلْوَاحٍ وَدُسُرٍ  تَجْرِي بِأَعْيِيْنَا جَرَاء لِمَن كَانَ كُفِرَ )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَأَلْقَيْتُ عَلَيْكَ مَحَبَّةً مَنِّي وَلِيُصْنَعَ عَلَى عَيْيِي )</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attributes of Eyes, Seeing and Hearing cont.</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"Allah has indeed heard her who argued with you [O Muhammad]
+          concerning her husband, and who complained unto Allah; Allah hears the argument
+          between both of you; Indeed, Allah is Hearer,Seer." (al-Mujadalah 58/1)</span></p>
+        <p>His statement: <span class="highlight red">"Verily, Allah heard the saying of those [the Jews] who said: Allah is poor
+          and we are rich." (Al'Imran 3/181)</span></p>
+        <p>His statement: <span class="highlight red">"Do they think that We do not hear their secrets and their private
+          counsels? Indeed [We do], and Our Messengers are by them to record all." (az-Zakhruf
+          43/80)</span></p>
+        <p>His statement: <span class="highlight red">"Indeed, I will be with you [Musa and Harun], Hearing and Seeing." (Ta Ha 20/46)</span></p>
+        <p>His statement: <span class="highlight red">"Is he then unaware that Allah sees?" (al-'Alaq 96/14)</span></p>
+        <p>His statement: <span class="highlight red">"Who Sees you when you stand up [to pray]? And [sees] your movements
+          among those who fall prostrate [in worship]? Indeed, He, and only He, is The Hearer, The
+          Knower." (ash-Shu'ara' 26/218-220)</span></p>
+        <p>His statement: <span class="highlight red">"Say [unto them]: Act! Allah will see your actions, and [so will] His
+          Messenger and the Believers." (at-Tawbah 9/105)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( قَدْ سَمِعَ اللُّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا وَتَشْقَكِي إِلَى اللَّهِ وَاللَهُ يَسْمَعُ تَحَاوُرَكُمَا إِنَّ اللَّهَ سَمِيعٌ بَصِيرٌ )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( لَقَدْ سَمِعَ اللَّهُ قَوْلَ الَّذِينَ قَالُواْ إِنَّ اللَّهَ فَقِيرٌ وَنَحْنُ أَغْنِيَاء )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( أَمْ يَحْسَبُونَ أَنَّا لا نَسْمَعُ سِرَّهُمْ وَنَجْوَاهُم بَلَوَرُسُلُنَا لَدَيْهِمْ يَكْتُبُونَ )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( إِنَّنِي مَعَكُمَا أَسْمَعُ وَأَرَى )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( أَلَمْ يَعْلَمْ بِأَنَّ اللَّهَ يَرَى )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( الَّذِي يَرَاكَ حِينَ تَقُومُ وَتَقَلُّبَكَ فِي  السَّاجِدِينَ إِنَّهُ هُوَ السَّمِيعُ الْعَلِيمُ )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَقُلِ اعْمَلُواْ فَسَيَرَى اللَّهُ عَمَلَكُمْ وَرَسُولُهُ وَالْمُؤْمِنُونَ )</span></p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Attribute of Power and Planning</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"He is, in His Power, Supreme." (ar-Ra'd 13/13)</span></p>
+        <p>His statement: <span class="highlight red">"They [the unbelievers] plotted and planned, and Allah planned too; Allah is
+          The Best of Planners." (Al-'Imran 3/54)</span></p>
+        <p>His statement: <span class="highlight red">"So they devised a plot: and We devised a plot while they perceived
+          not." (an-Naml 27/50)</span></p>
+        <p>His statement: <span class="highlight red">"Indeed, they devise a plot [against you O Muhammad] and I devise a plot
+          [against them]." (at-Tariq 86/15-16)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَهُوَ شَدِيدُ الْمِحَال)</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(وَمَكَرُواْ وَمَكَرَ اللَّهُ وَاللَّهُ خَيْرُ الْمَاكِرِينَ)</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَمَكَرُوا مَكْرًا وَمَكَرْنَا مَكْرًا وَهُمْ لا يَشْعُرُونَ )</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( إِنَّهُمْ يَكِيدُونَ كَيْدًا  وَأَكِيدُ كَيْدًا)</span></p>
+      </div>
+    </div>
+  </div>
+
+
+  <h2>Attributes of Forgiveness and Might</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"If you do good openly or conceal it, or if you forgive evil, indeed, Allah is
+          Forgiving and Powerful." (an-Nissa' 4/149)</span></p>
+        <p>His statement: <span class="highlight red">"Let them forgive and disregard [the transgressions of others]. Do you not
+          wish that Allah forgive you? Allah is Forgiving, Merciful." (an-Nur 24/22)</span></p>
+        <p>His statement: <span class="highlight red">"And the might belongs to Allah and to His Messenger." (al-Munafiqun 63/8)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( إِن تُبْدُواْ خَيْرًا أَوْ تُخْفُوهُ أَوْ تَعْفُواْ عَن سُوَءٍ فَإِنَّ اللَّهَ كَانَ عَفُوًّا قَدِيرًا)</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(وَلْيَعْفُوا وَلْيَصْفَحُوا أَلا تُحِبُّونَ أَن يَغْفِرَ اللَّهُ لكُمْ وَاللَّهُ غَفُورٌ رَحِيمٌ )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَلِلَّهِ الْعِزَّةُ وَلِرَسُولِهِ وَلِلْمُؤْمِنِينَ )</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attributes of Forgiveness and Might cont.</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement about Iblis (the Satan): <span class="highlight red">"[Iblis] said: Then by Your might, I will lead all of
+          them astray'." (Sad 38/82)</span></p>
+        <p>His statement: <span class="highlight red">"Blessed be the Name of your Lord, Full of Majesty, and Honor." (ar-
+          Rahman (5/78)</span></p>
+        <p>His statement: <span class="highlight red">"Therefore, worship you Him and be you steadfast in His Service; Do you
+          know of anyone who can be named along with Him?" (Maryam 19/65)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( فَبِعِزَّتِكَ لأغْوِيَنَّهُمْ أَجْمَعِينَ )</span></p>
+        <p style="margin: 2em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( تَبَارَكَ اسْمُ رَبِّكَ ذِي الْجَلالِ وَالإِكْرَامِ )</span></p>
+        <p style="margin: 2em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( فَاعْبُدْهُ وَاصْطَيِرْ لِعِبَادَتِهِ هَلْ تَعْلَمُ لَهُ سَمِيَّا )</span></p>
+      </div>
+    </div>
+  </div>
+
+  
+  <h2>Attribute Of Oneness</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"There is none comparable to Him." (al-Ikhlas 112/4)</span></p>
+        <p>His statement: <span class="highlight red">"Do not set up rivals to Allah when you know [The Truth]." (al-Baqarah 2/22)</span></p>
+        <p>His statement: <span class="highlight red">"Yet there are some people who take (idols as) rivals to Allah, loving them
+          with a love like (that which is the due) of Allah (only), but those who believe overflow in
+          their love of Allah." (al-Baqarah 2/165)</span></p>
+        
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">(وَلَمْ يَكُن لَهُ كُفُوًا أَحَدٌ )</span></p>
+        <p style="margin: 2em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( فَلا تَجْعَلُواْ لِلّهِ أَندَاداً وَأَنْتُمْ تَعْلَمُونَ )</span></p>
+        <p style="margin: 2em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(وَمِنَ النَّاسِ مَن يَتَّخِذُ مِن دُونِ اللَّهِ أَندَاداً يُحِبُّونَهُمْ كَحُبِّ اللَّهِ )</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attribute Of Oneness cont.</h2>
+
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"Say: Praise be to Allah, Who begets no son, Who has no partner in [His]
+          dominion and Who [needs] none to protect Him from humiliation;' And Magnify Him with
+          all magnificence." (al-Isra' 17/111)</span></p>
+        <p>His statement: <span class="highlight red">"All that is in the heavens and all that is on the earth glorifies Allah; To Him belongs Dominion; To Him belongs Praise; He is Able to do all things." (at-Taghabun 64/1) </span></p>
+        <p>His statement: <span class="highlight red">"Blessed is He Who sent down the Criterion [al-Furqan] to His Servant
+          [Muhammad], that He may warn all creatures. He to Whom belongs the dominion of the
+          heavens and the earth, no son has He begotten; Nor has He any partner in His Dominion.
+          It is He Who created all things and ordered them in due proportions." (al-Furqan 25/1-2)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( وَقُلِ الْحَمْدُ لِلّهِ الَّذِي لَمْ يَتَخِذْ وَلَدًا وَلَم يَكُن لَهُ شَرِيكٌ فِي الْمُلْكِ وَلَمْ يَكُن لَهُ وَلِيٌّ مِنَ الذُّلَّ وَكَبَّرْهُ تَكْبِيرًا )</span></p>
+        <p style="margin: 2em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( يُسَبِّحُ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الأَرْضِ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ)</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( تَبَارَكَ الَّذِي نَزَّلَ الْفُرْقَانَ عَلَى عَبْدِهِ لِيَكُونَ لِلْعَالَمِينَ نَذِيرًا  الَّذِي لَهُ مُلْكُ السَّمَاوَاتِ وَالأَرْضِ وَلَمْ يَتَخِذْ وَلَدًا وَلَمْ يَكُن لَهُ شَرِيكٌ فِي الْمُلْكِ وَخَلَقَ كُلَّ شَيْءٍ فَقَدَّرَهُ تَقْدِيرًا )</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attribute Of Oneness cont.</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"Allah did not beget a son; Nor is there any god along with Him; Otherwise
+          each god would have taken away what he had created and some of them would have
+          lorded over others. May Allah, Be Glorified above all that they allege. He knows what is hidden and what is exposed. May He Be Exalted over all that they ascribe as partners [to
+          Him]." (al-Mu'minun 23/91-92)</span></p>
+        <p>His statement: <span class="highlight red">"Do not invent similitudes for Allah; Indeed, Allah knows and you know
+          not." (an-Nahl 16/74)</span></p>
+        <p>His statement: <span class="highlight red">"Say: My Lord forbids only indecencies whether open or secret, sin and
+          wrongful oppression. You're associating with Allah that for which no Revelation has been
+          given, and you're saying things about Allah of which you have no knowledge." (al-A'raf
+          7/33)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( مَا اتَّخَذَ اللَّهُ مِن وَلَدٍ وَمَا كَانَ مَعَهُ مِنْ إِلَهِ إِذًّا لَذَهَبَ كُلُّ إِلَهِ بِمَا خَلَقَ وَلَعَلا بَعْضُهُمْ عَلَى بَعْضٍ سُبْحَانَ اللَّهِ عَمَّا يَصِفُونَ  عَالِمِ الْغَيْبِ وَالشَّهَادَةِ فَتَعَالَى عَمَّا يُشْرِكُونَ )</span></p>
+        <p style="margin: 5em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( فَلا تَضْرِبُواْ لِلّهِ الأَمْثَالَ إِنَّ اللَّهَ يَعْلَمُ وَأَنتُمْ لا تَعْلَمُونَ )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(قُلْ إِنَّمَا حَرَّمَ رَبِّيَ الْفَوَاحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ وَالإِثْمَ وَالْبَغْيَ بِغَيْرِ الْحَقِّ وَأَن تُشْرِكُوا بِاللَّهِ مَا لَمْ يُنَزِّلْ بِهِ سُلْطَانًا وَأَن تَقُولُواْ عَلَى اللَّهِ مَا لاَ تَعْلَمُونَ)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attribute of Settling on the Throne and Highness</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"The Most Merciful [who is] above the Throne established."</span></p>
+        <p style="margin: 2em"> </p>
+        <p>Allah repeated this seven times in the Qur'an. His statement: <span class="highlight red">"Verily! Your Lord is Allah Who created the heavens and the earth in six
+          days; Then He Mounted the Throne." (al-A'raf 7/54)</span></p>
+          <p style="margin: 3em"> </p>
+        <p>His statement: <span class="highlight red">"Verily! Your Lord is Allah Who created the heavens and the earth in six
+          days; Then He Established Himself on the Throne." (Yunus 10/3)</span></p>
+          <p style="margin: 3em"> </p>
+        <p>His statement: <span class="highlight red">"Allah is He Who raised the heavens without any pillars that you can see;
+          Then He Mounted the Throne." (ar-Ra'd 13/2)</span></p>
+          <p style="margin: 2em"> </p>
+        <p>His statement: <span class="highlight red">"The Beneficent One, Who is Established on the Throne." (Ta Ha 20/5)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( الرَّحْمَنُ عَلَى الْعَرْشِ اسْتَوَى)</span></p>
+        <p>فِي سَبْعَةِ مَوَاضِعَ: فِي سُورَةِ الأَعْرَافِ: قَوْلُهُ <span class="highlight red">(إِنَّ رَبَّكُمُ اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالأَرْضَ فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَى عَلَى الْعَرْشِ)</span></p>
+        <p>وَقَالَ فِي سُورَةِ يُونُسَ - عَلَيْهِ السَّلاَمُ -: <span class="highlight red">(إِنَّ رَبَّكُمُ اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالأَرْضَ فِي سِتَةِ أَيَّامِ ثُمَّ اسْتَوَى عَلَى الْعَرْشِ)</span></p>
+        <p>وَقَالَ فَي سُورَةِ الرَّعْدِ: <span class="highlight red">( اللَّهُ الَّذِي رَفَعَ السَّمَاوَاتِ بِغَيْرِ عَمَدٍ تَرَوْنَهَا ثُمَّ اسْتَوَى عَلَى الْعَرْشِ)</span></p>
+        <p>وَقَالَ فِي سُورَةِ طَهَ: <span class="highlight red">( الرَّحْمَنُ عَلَى الْعَرْشِ اسْتَوَى)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attribute of Settling on the Throne and Highness cont.</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p style="margin: 2em"> </p>
+        <p>His statement: <span class="highlight red">"Then He Mounted the Throne, The Beneficent One." (al-Furqan 25/59)</span></p>
+        <p style="margin: 2em"> </p>
+        <p>His statement: <span class="highlight red">"Allah created the heavens, the earth and all that is between them in six
+          days; Then He Mounted the Throne." (as-Sajdah 32/4)</span></p>
+          <p style="margin: 2em"> </p>
+        <p>His statement: <span class="highlight red">"He it is Who created the heavens and earth in six days; Then He Mounted
+          the Throne."13 (al-Hadid 57/4)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَالَ فِي سُورَةِ الْفُرْقَانِ: <span class="highlight red">( ثُمَّ اسْتَوَى عَلَى الْعَرْشِ الرَّحْمَنُ )</span></p>
+        <p>وَقَالَ فِي سُورَةِ آلم السَّجْدَةِ: <span class="highlight red">( اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالأَرْضَ وَمَا بَيْنَهُمَا فِي سيتَّةِ أَيَّامٍ ثُمَّ اسْتَوَى عَلَى الْعَرْشِ)</span></p>
+        <p>وَقَالَ فِي سُورَةِ الْحَدِيدِ: <span class="highlight red">( هُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالأَرْضَ فِي سِتَةِ أَيَّامِ ثُمَّ اسْتَوَى عَلَى الْعَرْش )</span></p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Attribute of Settling on the Throne and Highness cont.</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"Behold! Allah has said; 'Oh Jesus! I am taking you and raising you up to
+          Me." (Al'Imran 3/55)</span></p>
+        <p>His statement: <span class="highlight red">"Rather, Allah raised him up to Him." (An-Nissa' 4/158)</span></p>
+        <p>His statement: <span class="highlight red">"To Him good words ascend, and He elevates the pious deed." (Fatir 35/10)</span></p>
+        <p>His statement: <span class="highlight red">"O Haman! Build me a tower, that I may reach the roads, - the roads of
+          heavens, and that I may climb up to the God of Moses, though verily I think he [Moses] is
+          a liar." (Ghafir 40/36-37)</span></p>
+        <p>His statement: <span class="highlight red">"Do you feel secure that He Who is in Heaven will not cause you to be
+          swallowed up by the earth when it shakes? Or do you feel secure that He Who is in
+          Heaven will not send against you a wind casting down pebbles from the sky? That is that
+          you may know the manner of My Warning." (al-Mulk 67/16-17)</span></p>
+        <p>His statement: <span class="highlight red">"It is He who created the heavens and earth in six days and then
+          established Himself above the Throne. He knows all that enters the earth and all that
+          emerges there from and all that comes down from the sky and all that ascends therein; He
+          is with you wherever you may be. And Allah is Seer of what you do." (al-Hadid 57/4)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( يَا عِيسَى إِنِّي مُتَوَفِّيكَ وَرَافِعُكَ إِلَيَّ)</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( بَل رَفَعَهُ اللَّهُ إِلَيْه)</span></p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ وَالْعَمَلُ الصَّالِحُ يَرْفَعُهُ )</span></p>
+        <p style="margin: 2em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( يَا هَامَانُ ابْنِ لي صَرْحًا لَعَلِّي أَبْلُغُ الأَسْبَابَ  أَسْبَابَ السَّمَاوَاتِ فَأَطَّلِعَ إِلَى إِلَهِ مُوسَى وَإِنِّي لأَظُنُهُ كَاذِبًا )</span></p>
+        <p style="margin: 2em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( أَأَمِنتُم مَن فِي السَّمَاء أَن يَخْسِفَ بِكُمُ الأَرْضَ فَإِذَا هِيَ تَمُورُ 5 أَمْ أَمِنُم مَن فِي السَّمَاء أَن يُرْسِلَ عَلَيْكُمْ حَاصِبًا فَسَتَعْلَمُونَ كَيْفَ نَذِيرِ )</span></p>
+        <p style="margin: 4em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(هُوَ الَّذِي خَلَقَ السَّمَٰوَتِ وَٱلْأَرْضَ فِي سِتَّةِ أَيَّامِ ثُمَّ اسْتَوَىٰ عَلَى ٱلْعَرْشِ يَعْلَمُ مَا يَلِجُ فِي ٱلْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَاءِ وَمَا يَعْرُجُ فِيهَا وَهُوَ مَعَكُمْ أَيْنَ مَا كُنُتُمْ وَٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ)</span></p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Attribute of Omnipresence</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section">
+        <p>His statement: <span class="highlight red">"There is no secret conference of three but He is their fourth, nor of five but
+          He is their sixth, nor of less or more but He is with them wherever they be: And afterward,
+          on the Day of Resurrection, He will inform them of what they did. Indeed, Allah is Knower
+          of All Things." (al-Mujadalah 58/7)</span></p>
+        <p>And his statement addressing Abu Bakr in the cave during the Hijrah: <span class="highlight red">"Grieve not.
+          Indeed, Allah is with us." (at-Tawbah 9/40)</span></p>
+        <p>His statement: <span class="highlight red">"Indeed, I will be with you, Hearing and Seeing." (Ta Ha 20/46)</span></p>
+        <p>His statement: <span class="highlight red">"Indeed, Allah is with those who protect themselves and with those who do
+          good." (an-Nahl 16/128)</span></p>
+        <p>His statement: <span class="highlight red">"Be patient and persevering, for Allah is with those who patiently
+          persevere." (al-Anfal 8/46)</span></p>
+        <p>His statement: <span class="highlight red">"How often a small company overcame a big one by Allah's Help! Allah is with those who steadfastly persevere." (al-Baqarah 2/249)</span></p>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p>وَقَوْلُهُ: <span class="highlight red">( مَا يَكُونُ مِن نَجْوَى ثَلاثَةٍ إِلاَّ هُوَ رَابِعُهُمْ وَلَا خَمْسَةٍ إِلَّ هُوَ سَادِسُهُمْ وَلا أَدْنَى مِن ذَلِكَ وَلا أَكْثَرَ إِلَّ هُوَ مَعَهُمْ أَيْنَ مَا كَانُوا ثُمَّ يُنَبَّتُهُم بِمَا عَمِلُوا يَوْمَ الْقِيَامَةِ إِنَّ اللَّهَ بِكُلِّ شَيْءٍ عَلِيمٌ)</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( لاَ تَحْزَنْ إِنَّ اللَّهَ مَعَنَا )</span></p>
+        <p style="margin: 3em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(إنَّنِي مَعَكُمَا أَسْمَعُ وَأَرَى )</span></p>
+        <p style="margin: 2em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( إِنَّ اللَّهَ مَعَ الَّذِينَ اتَّقَواْ وَالَّذِينَ هُم مُحْسِئُونَ )</span></p>
+        <p style="margin: 1.25em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">(وَاصْبِرُواْ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ )</span></p>
+        <p style="margin: 1.5em"> </p>
+        <p>وَقَوْلُهُ: <span class="highlight red">( كَم مِن فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللَّهِ وَاللَّهُ مَعَ الصَّابِرِينَ)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Attribute of Speech</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>His Statement: <span class="highlight red">"Whose words (Hadith) can be truer than Allah's?" (an-Nissa' 4/87)</span></p>
+      <p>His Statement: <span class="highlight red">"Whose utterance can be truer than Allah's?" (an-Nissa' 4/122)</span></p>
+      <p>His Statement: <span class="highlight red">"When Allah said (qala): O Jesus, son of Mary" (al-Ma'idah 5/116)</span></p>
+      <p>His Statement: <span class="highlight red">"Perfected is the Word (kalimatu) of your Lord in Truth and Justice." (al-An'am 6/115)</span></p>
+      <p>His Statement: <span class="highlight red">"To Moses Allah spoke (kallama) directly." (an-Nissa' 4/164)</span></p>
+      <p>His Statement: <span class="highlight red">"Among them [messengers] were those to whom Allah spoke (kallama)." (al-Baqarah 2/253)</span></p>
+      <p>His statement: <span class="highlight red">"When Moses came to Our appointed place, and his Lord spoke (kallama) unto him." (al-A'raf 7/143)</span></p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: <span class="highlight red">(وَمَنْ أَصْدَقُ مِنَ اللَّهِ حَدِيثًا)</span></p>
+      <p style="margin: 2em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">( وَمَنْ أَصْدَقُ مِنَ اللَّهِ قِيلاً)</span></p>
+      <p style="margin: 1em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">(وَإِذْ قَالَ اللَّهُ يَا عِيسَى ابْنَ مَرْيَمَ)</span></p>
+      <p style="margin: 3em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">(وَتَمَّتْ كَلِمَةُ رَبِّكَ صِدْقًا وَعَدْلاً)</span></p>
+      <p style="margin: 1.25em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">(وَكَلَّمَ اللَّهُ مُوسَى تَكْلِيمًا)</span></p>
+      <p style="margin: 1.5em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">(مِنْهُم مَن كَلَّمَ اللَّهُ)</span></p>
+      <p style="margin: 2.5em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">(وَلَمَّا جَاء مُوسَى لِمِيقَاتِنَا وَكَلَّمَهُ رَبُّهُ )</span></p>
+    </div>
+  </div>
+</div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Attribute of Speech cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>And He statement addressing Musa: <span class="highlight red">"We called him (nadainahu) from the right side of [Mount] at-Tur and made him draw near to Us for communion." (Maryam 19/52)</span></p>
+      <p>His Statement: <span class="highlight red">" When your Lord called (nada) Moses: Go unto the wrong-doing folk'." (ash-Shu'ara' 26/10)</span></p>
+      <p>His Statement: <span class="highlight red">"And their Lord called both of them (nadahuma) [Adam and Hawwa']: Did not forbid you That Tree, and tell you (wa-aqul): Lo! Satan is an open enemy to you?" (al-A'raf 7/22)</span></p>
+      <p>His Statement: <span class="highlight red">"On The Day He will call unto them (yunadihim) and say: Where are My partners who you fabricated?" (al-Qasas 28/62)</span></p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: <span class="highlight red">(نَادَيْنَاهُ مِن جَانِبِ الطُّورِ الأَيْمَنِ وَقَرَّبْنَاهُ نَجِيًّا )</span></p>
+      <p style="margin: 3em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">(وَإِذْ نَادَى رَبُّكَ مُوسَى أَنِ انْتِ الْقَوْمَ الظَّالِمِينَ )</span></p>
+      <p style="margin: 2em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">( وَنَادَاهُمَا رَبُّهُمَا أَلَمْ أَنْهَكُمَا عَن تِلْكُمَا الشَّجَرَة)</span></p>
+      <p style="margin: 2em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">(وَيَوْمَ يُنَادِيهِمْ فَيَقُولُ مَاذَا أَجَبْتُمُ الْمُرْسَلِينَ)</span></p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Qur’an is Allah’s Speech</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>His Statement: <span class="highlight red">"If anyone of the pagans seeks your protection, grant it to him so that he may hear the Words (kalam) of Allah." (at-Tawbah 9/6)</span></p>
+      <p>His Statement: <span class="highlight red">"A party of them used to listen to the Words (kalam) of Allah, then used to distort it knowingly after they understood it." (al-Baqarah 2/75)</span></p>
+      <p>His Statement: <span class="highlight red">"They wish to change God's Words (kalam); Say: You shall not follow us.' Thus Allah said (qala) before hand." (al-Fath 48/15)</span></p>
+      <p>His Statement: <span class="highlight red">"Recite what has been revealed to you of the Book of your Lord; None can change His Words (kalimatihi)." (al-Kahf 18/27)</span></p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: <span class="highlight red">(وَإِنْ أَحَدٌ مِنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّى يَسْمَعَ كَلامَ اللَّهِ )</span></p>
+      <p style="margin: 1.5em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">( وَقَدْ كَانَ فَرِيقٌ مِنْهُمْ يَسْمَعُونَ كَلاَمَ اللَّهِ ثُمَّ يُحَرّفُونَهُ  مِن بَعْدٍ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ)</span></p>
+      <p style="margin: 1em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">( يُرِيدُونَ أَن يُبَدِّلُوا كَلامَ اللَّهِ قُل لَن تَتَبِعُونَا كَذَلِكُمْ قَالَ اللَّهُ مِن قَبْلُ )</span></p>
+      <p style="margin: 1.5em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">( وَاتْلُ مَا أُوحِيَ إِلَيْكَ مِن كِتَابٍ رَبِّكَ لا مُبَدِّلَ لِكَلِمَاتِهِ )</span></p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Qur’an is Allah’s Speech cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>His Statement: <span class="highlight red">"Verily this Qur'an narrates (yaqussu) unto the Children of Israel most of the matters which they dispute." (an-Naml 27/76)</span></p>
+      <p>His Statement: <span class="highlight red">"This is a Blessed Book (kitabun mubarakun) which We have sent down." (al-An'am 6/92)</span></p>
+      <p>His Statement: <span class="highlight red">"Had We send down this Qur'an on to a mountain, verily you would have seen it humbled and rent asunder for fear of Allah." (al-Hashr 59/21)</span></p>
+      <p>His Statement: <span class="highlight red">"When We substitute one Verse (Ayah) for another and Allah knows best what He reveals-they say: You are but a fabricator; But most of them know not. Say: The Trustworthy Spirit (i.e., Gabriel) has brought it (The Qur'an) from your Lord in Truth, in order to strengthen those who believe, and as Guidance and Good Tidings for Muslims. We know well that they say: It is a man who teaches him; The language of him they falsely point to is notably foreign, while this is Arabic, pure and clear." (an-Nahl 16/101-103)</span></p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: <span class="highlight red">( إِنَّ هَذَا الْقُرْآنَ يَقُصُّ عَلَى بَنِي إِسْرَائِيلَ أَكُثَرَ الَّذِي هُمْ فِيهِ يَخْتَلِفُونَ)</span></p>
+      <p style="margin: 2em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">( وَهَذَا كِتَابٌ أَنزَلْنَاهُ مُبَارَكٌ )</span></p>
+      <p style="margin: 2em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">( لَوْ أَنزَلْنَا هَذَا الْقُرْآنَ عَلَى جَبَلٍ لَرَأَيْتَهُ خَاشِعًا مُتَصَدِّعًا مِنْ خَشْيَةِ اللَّهِ )</span></p>
+      <p style="margin: 2.5em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">( وَإِذَا بَدَّلْنَا آيَةً  مَكَانَ آيَةٍ وَاللَّهُ أَعْلَمُ بِمَا يُنَزِّلُ قَالُواْ إِنَّمَا أَنتَ مُفْتَرٍ بَلْ أَكْثَرُهُمْ لا يَعْلَمُونَ  قُلْ نَزَّلَهُ رُوحُ الْقُدُسِ مِن رَبّكَ بِالْحَقِّ لِيُثُّبَّتَ  الَّذِينَ آمَنُواْ وَهُدى وَبُشْرَى لِلْمُسْلِمِينَ  وَلَقَدْ نَعْلَمُ أَنَّهُمْ يَقُولُونَ إِنَّمَا يُعَلَّمُهُ بَشَرِّ لِسَانُ الَّذِي يُلْحِدُونَ إِلَيْهِ أَعْجَمِيٌّ وَهَذَا  لِسَانٌ عَرَبِيٌّ مُبِينٌ)</span></p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Seeing Allah</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>His Statement: <span class="highlight red">"Some faces, That Day, will beam (in brightness and beauty), looking toward their Lord." (al-Qiyamah 75/22-23)</span></p>
+      <p>His Statement: <span class="highlight red">"On couches looking (at their Lord)." (al-Mutaffifin 83/35)</span></p>
+      <p>His Statement: <span class="highlight red">"For them who have done good is the best [reward] and extra." (Yunus 10/26)</span></p>
+      <p>His Statement: <span class="highlight red">"There they have all they desire; And there is still more with Us." (Qaf 50/35)</span></p>
+      <p>The Qur'an is full of verses which deal with this topic; Whoever studies the Qur'an carefully searching for guidance from it, the truthful path will be clear to him.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: <span class="highlight red">(وُجُوةٌ يَوْمَئِذٍ نَاضِرَةٌ ك إِلَى رَبِّهَا نَاظِرَةٌ)</span></p>
+      <p style="margin: 1.5em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">(عَلَى الأَرَائِكِ يَنظُرُونَ )</span></p>
+      <p style="margin: 1.5em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">( لِلَّذِينَ أَحْسَنُواْ الْحُسْنَى وَزِيَادَةٌ)</span></p>
+      <p style="margin: 2.5em"> </p>
+      <p>وَقَوْلُهُ: <span class="highlight red">( لَهُم مَا يَشَاؤُونَ فِيهَا وَلَدَيْنَا مَزِيدٌ )</span></p>
+      <p>وَهَذَا الْبَابُ فِي كِتَابِ اللهِ كَثِيرٌ، مَنْ تَدَبَّرَ الْقُرْآنَ طَالِبًا لِلْهُدَى مِنْهُ؛ تَبَيَّنَ لَهُ طَرُيقُ الْحَقِّ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Evidence from the Sunnah Affirming Allah’s Attributes</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>The Sunnah of the Messenger of Allah (peace be upon him) interprets the Qur'an and
+        clarifies it, and points to it, and expresses its meaning. We must believe in the authentic
+        narrations (ahadith) that the people of knowledge accepted in which the Messenger
+        (peace be upon him) described his Lord, The Almighty, The Exalted</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَصْلٌ: ثُمَّ فِي سُنَّةِ رَسُولِ اللهِ صلى اللّه عليه وسلم ، فَالسُّنَّةُ تُفَسِّرُ الْقُرآنَ، وتُبَيّنُهُ، وتَدُلُّ عَلَيْهِ، وتُعَبِّرُ عَنْهُ، وَمَا وَصَفَ الرَّسُولُ بِهِ رَبَّهُ عَزَّ وَجَلَّ مِنَ الأَحَادِيثِ الصِّحَاحِ الَّتِي تَلَقَّاهَا أَهْلُ الْمَعْرِفَةِ بِالْقَبُولِ؛ وَجَبَ الإيمَانُ بِهَا كَذَلِك..
+      </p>
+    </div>
+  </div>
+</div>
+<h2>Affirmation of Attributes in the Sunnah not mentioned in the Quran</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>From them is the Prophet’s saying:
+        <span class="highlight blue">"Our Lord descends during the last third of each
+        night to the lower heaven, and says: 'Is there anyone who calls on Me that I may respond
+        to him? Is there anyone who asks Me that I may give unto him? Is there anyone who
+        requests My Forgiveness that I may forgive him?"'</span> (Agreed upon it by al-Bukhari and
+        Muslim)</p>
+      <p>His (peace and blessings be upon him) saying: <span class="highlight blue">"Indeed, Allah is happier with the
+        repentance of his 'abd (worshipper) than any one of you is with finding his lost riding
+        camel."</span> (Agreed upon it by al-Bukhari and Muslim)</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>مِنْ ذَلِكَ: مِثْلُ قَوْلِهِ صلى الله عليه وسلم <span class="highlight blue">((يَنْزِلُ رَبُّنَا إلَى السَّمَاءِ الدُّنْيَا كُلَّ لَيْلَةٍ حينَ يَبْقَى ثُلُثُ اللَّيْلِ الآخِرِ، فَيَقُولُ: مَنْ يَدْعُوني فَاسْتَجِيبَ لَهُ؟ مَنْ يَسْأَلُنِي فَأُعْطِيَهُ، مَنْ يَسْتَغْفِرُني فَأَغْفِرَ لَهُ؟)).</span> مُتَّفَقٌ عَلَيْهِ.</p>
+      <p style="margin: 1.5em"> </p>
+      <p>وَقَوْلُهُ صلى الله عليه وسلم : <span class="highlight blue">((اللَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهُ الْمُؤْمِنِ التَّائِبِ مِنْ أَحَدِكُمْ بِرَاحِلَتِهِ))</span> مُتَّفَقٌ عَلَيْهِ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Affirmation of Attributes in the Sunnah not mentioned in the Quran cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 1.5em"> </p>
+      <p>His narration: <span class="highlight blue">"Allah laughs about two men who kill each other but both enter
+        paradise."</span> (Agreed upon it by al-Bukhari and Muslim)</p>
+      <p>His narration: <span class="highlight blue">"Allah marvels about the despair of His creatures ('ibad), while the
+        changing of their situation from bad to good is very near, He looks at you, and you are
+        very desperate, so He keeps laughing, because He knows that your relief is very
+        close."</span> (Hadith Hassan)</p>
+      <p>His narration: <span class="highlight blue">"(On the Day of Judgment) when a group of unbelievers is thrown into Hell,
+        Hell asks for more until the Lord Almighty puts His foot into it; then it folds up saying:
+        Enough, enough."</span> (Agreed upon it by al-Bukhari and Muslim)</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: صلى الله عليه وسلم <span class="highlight blue">((يَضْحَكُ اللهُ إِلَى رَجُلَيْنِ يَقْتُلُ أَحَدُهُمَا الآخَرَ؛ كِلاهُمَا يَدْخُلُ الْجَنَّةَ))</span> مُتَّفَقٌ عَلَيْهِ.</p>
+      <p>وَقَوْلُهُ: <span class="highlight blue">((عَجِبَ رَبُّنَا مِنْ قُنُوطِ عِبَادِهِ وَقُرْبٍ خَيْرِهِ، يَنْظُرُ إِلَيْكُمْ أَزَلينَ قَنِطِينَ، فَيَظَلُّ يَضْحَكُ يَعْلَمُ أَنَّ فَرَجَكُمْ قَرِيبٌ))</span>حَدِيثٌ حَسَنٌ. </p>
+      <p>وَقَوْلُهُ: صلى الله عليه وسلم <span class="highlight blue">((لا تَزَالُ جَهَنَّمُ يُلْقَى فِيهَا وَهِيَ تَقُولُ: هَلْ مِنْ مَزِيدٍ؟ حَتَّى يَضَعَ رَبُّ الْعِزَّةِ فِيهَا رِجْلَهُ [وَفِي رِوَايَةٍ: عَلَيْهَا قَدَمَهُ ] فَيَنْزَوِي بَعْضُهَا إلَى بَعْضٍ، فتَقُولُ: قَط قَط))</span> مُتَّفَقٌ عَلَيْهِ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Affirmation of Attributes in the Sunnah mentioned in the Quran</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>His narration: <span class="highlight blue">"Allah The Exalted, says: 'Adam!' And Adam answers: 'Here I am, at Your
+        service!' Then a voice calls: 'Verily! Allah orders you to send a delegate from your
+        offspring to Hell'"</span> (Bukhari and Muslim).</p>
+      <p>His narration: <span class="highlight blue">"Allah will talk to each person
+        directly without a mediator between them."</span> (Bukhari and Muslim).</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: صلى الله عليه وسلم <span class="highlight blue">((يَقُولُ تَعَالَى: يَا آدَمُ! فَيَقُولُ: لَتَّيْكَ وَسَعْدَيْكَ. فَيُتَادِي بِصَوتٍ: إِنَّ اللهَ يَأْمُرُكَ أَنْ تُخْرِجَ مِن ذُرِّيَّتِكَ بَعْثًا إِلَى التَّارِ))</span> مُتَّفَقٌ عَلَيْهِ.</p>
+      <p>وَقَوْلُهُ: <span class="highlight blue">((مَا مِنْكُمْ مِنْ أَحَدٍ إِلَّ سَيُكَلَّمُهُ رَبُّهُ وَلَيْسَ بَيْنَهُ وَبَيْنَهُ تَرْجُمَانٌ))</span> مُتَّفَقٌ عَلَيْهِ.</p>
+    </div>
+  </div>
+</div>
+
+<h2>Highness</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>His saying (peace be upon him) on curing the ill: <span class="highlight blue">"Our Lord Allah Who is in heaven, may
+        Your name be sanctified, Your law is in heaven and on earth; As Your Mercy is in heaven
+        so make Your Mercy on earth. Forgive our faults and our sins. You are the Lord of the
+        good people, bestow some of Your Mercy, and some of Your Cure on this pain that the sick
+        may be cured"</span> (Abu Dawud).</p>
+        <p style="margin: 2em"> </p>
+      <p>His narration: <span class="highlight blue">"Do you not trust me, while I have the trust
+        of Him Who is in Heaven?"</span> (Sahih Hadith).</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ فِي رُقْيَةِ الْمَرِيضٍ: <span class="highlight blue">(رَبَّنَا اللهَ الَّذِي فِي السَّمَاءِ، تَقَدَّسَ اسْمُكَ، أَمْرُكَ فِي السَّمَاءِ وَالأَرْضِ، كَمَا رَحْمَتُكَ فِي السَّمَاءِ اجْعَلْ رَحْمَتَكَ فِي الأَرْضِ، اغْفِرْ لَنَا حُوبَنَا وَخَطَايَانًا، أَنْتَ رَبُّ الطَِّّبِينَ، أَنْزِلْ رَحْمَةً مِنْ رَحْمَتِكَ، وَشِفَاءً مِنْ شِفَائِكَ عَلَى هَذَا الْوَجِعِ؛ فَيَبْرَأَ)).</span>  حَدِيثٌ حَسَنٌ، رَوَاهُ أَبُو دَاودَ وَغَيرُهُ،</p>
+      <p>وَقَوْلُهُ: <span class="highlight blue">((أَلاَ تَأْمَنُوني وَأَنَا أَمِينُ مَنْ فِي السَّمَاءِ))</span> حَدِيثٌ صَحِيحٌ</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Highness cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>His narration: <span class="highlight blue">"The Throne is above the water,
+        and Allah is on the Throne; He knows what you are up to."</span> (Abu Dawud).</p>
+      <p>The saying of the Prophet (peace be upon him) to the maid: <span class="highlight blue">"Where is Allah?" She replied: "In heaven."
+        Then he asked her: "Who am I?" And she said: "You are the Messenger of Allah." Then he
+        said "Free her; She is a believer."</span> (Muslim).</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: <span class="highlight blue">((وَالْعَرْشُ فَوْقَ الْمَاءِ، وَاللهُ فَوْقَ الْعَرْشِ، وَهُوَ يَعْلَمُ مَا أَنْتُمْ عَلَيْهِ))</span>  حَدِيثٌ حَسَنٌ، رَوَاهُ أَبُو دَاودَ وَغَيرُهُ،</p>
+      <p>وَقَوْلُهُ: <span class="highlight blue">((أَيْنَ الله؟)). قَالَتْ: فِي السَّمَاءِ. قَالَ: ((مَنْ أَنَا؟)). قَالَتْ: أَنْتَ رَسُولُ اللهِ. قَالَ: ((أَعْتِقْهَا فَإِنَّهَا مُؤْمِنَةٌ))</span> رَوَاهُ مُسْلِمٌ.</p>
+    </div>
+  </div>
+</div>
+
+<h2>Attribute of Closeness in the Sunnah</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>His narration: <span class="highlight blue">"The best of Eman is knowing that Allah is with you wherever you are."</span> (Hassan Hadith).</p>
+      <p>His narration: <span class="highlight blue">"When any one of you stands up for prayer, you must not spit in front of you nor to your right, because Allah is in front to you ; But you may spit to your left, or under your foot."</span> (Bukhari and Muslim).</p>
+      
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: <span class="highlight blue">((أَفْضَلُ الإِيمَانِ أَنْ تَعْلَمَ أَنَّ اللهَ مَعَكَ حَيْثُمَا كُنْتَ))</span>حَدِيثٌ حَسَنٌ، </p>
+      <p>وَقَوْلُهُ: <span class="highlight blue">((إِذَا قَامَ أَحَدُكُمْ إِلَى الصَّلاةِ؛ فَلاَ
+        يَبْصُقَنَّ قِبَلَ وَجْهِهِ، وَلاَ عَنْ يَمِينِهِ؛ فَإِنَّ اللهَ قِبَلَ وَجْهِهِ، وَلَكِنْ عَنْ يَسَارِهِ، أَوْ تَحْتَ قَدَمِهِ))</span> مُتَّفَقٌ عَلَيْهِ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Attribute of Closeness in the Sunnah cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>His narration: <span class="highlight blue">"My Lord! The Lord of the Seven
+        Heavens, and The Lord of the great Throne, our Lord and The Lord of all, The Creator of
+        plants and trees, The Revealer of the Tawrah (Old Testament), the Injil (New Testament)
+        and the Qur'an: I seek refuge in You from the evil of myself and from the evil of all
+        creatures; You are The First; Nothing is before You. You are The Last; Nothing is after
+        You. You are the Outward; Nothing is over You. You are the Inward; Nothing is closer than
+        You. Help me to pay my debt and keep poverty from me."</span> (Muslim).</p>
+      <p>The statement (of the
+        Prophet, peace be upon him), when his companions raised up their voices in invocation
+        (Dhikr): <span class="highlight blue">"0 people, restrain yourselves. Indeed, you are not calling One Who is deaf or
+          absent; Rather, you are calling a Hearer, One very close by; The One Who you are calling
+          is closer to each one of you, closer even than the neck of your riding animal."</span> (Bukhari
+          and Muslim).</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: <span class="highlight blue">((اللهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَالأَرْضِ وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، مُنْزِلَ
+        التَّوْرَاةِ وَالإِنْجِيلِ وَالْقُرْآنَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي وَمِنْ شَرٍّ كُلِّ دَابَّةٍ أَنْتَ آخِذٌ بِنَاصِيَيِهَا، أَنْتَ الأَوّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ،
+        وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَيءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ؛ اقْضِ عَنِّي الدَّيْنَ وَأَغْنِنِي
+        مِنَ الْفَقْرِ))</span>رِوَايَةُ مُسْلِمٌ. </p>
+      <p>وَقَوْلُهُ صلى الله عليه وسلم لَمَّا رَفَعَ الصَّحَابَةُ أَصْوَاتَهُمْ بِالذِّكْرِ: <span class="highlight blue">((أَيُّهَا النَّاسُ! أرْبِعُوا عَلَى
+        أَنْفُسِكُمْ؛ فَإِنَّكُمْ لا تَدْعُونَ أَصَمَّ وَلا غَائِبًا، إِنَّمَا تَدْعُونَ سَمِيعًا بَصِيرًا قَرِيبًا. إِنَّ الَذي تَدْعُونَهُ أَقْرَبُ إِلَى أَحَدِكُمْ مِنْ عُنُقٍ
+        رَاحِلَتِهِ))</span> مُتَّفَقٌ عَلَيْهِ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Seeing Allah</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>And the statement of the Prophet, peace be upon him: <span class="highlight blue">"You will see your Lord as you see the full moon; Nothing will impair your view of Him; And if you are able to keep the dawn prayers and the mid afternoon prayers, do it."</span> (Agreed upon it by al-Bukhari and
+        Muslim).</p>
+      <p>For examples of these ahadith in which the Messenger of Allah (peace be upon
+        him) relates of his Lord with what he was related, for verily the Saved Group (al-firqah
+        an-najiyah), the people of the Sunnah and the Jama’ah believe in all of that, like they also
+        believe whatever Allah revealed in His Book (i.e., the Qur'an); without distorting or
+        denying and without asking how (takyif) or resembling (tamthil);</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَقَوْلُهُ: <span class="highlight blue">((إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ الْقَمَرَ لَيْلَةَ البَدْرِ، لاَ تُضَامُونَ فِي رُؤْتَتِهِ، فَإِنِ اسْتَطَعْتُمْ أَن لاَّ تُغْلَبُوا عَلَى صَلاةٍ قَبْلَ طُلُوعِ الشَّمْسِ وَصَلاةٍ قَبْلَ غُرُوبِهَا؛ فَافْعَلُوا))</span>مُتَفَقٌ عَلَيْهِ.</p>
+      <p style="margin: 1.5em"> </p>
+      <p>إِلَى أَمْثَالٍ هَذِهِ الأَحَادِيثِ الَّتِي يُخْبِرُ فِيهَا رِسُولُ اللهِ صلى الله عليه وسلم عَن رَبِهِ بِمَا يُخْبِرُ بِهِ؛ فَإِنَّ الْفِرْقَةَ النَّاجِيَةَ أَهْلَ السُّنَّةِ وَالْجَمَاعَةِ يُؤْمِنُونَ بِذَلِكَ؛ كَمَا يُؤْمِنُونَ بِمَا أَخْبَرَ اللهُ بِهِ فِي كِتَابِهِ؛ مِنْ غَيْرِ تَحْرِيفٍ وَلا تَعْطِيلٍ، وَمِنْ غَيْرِ تَكْيِيفٍ وَلاَ تَمْثِيلٍ ؛</p>
+    </div>
+  </div>
+</div>
+
+<h2>The People of the Sunnah Adopt a Middle Course in the Deen</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>Rather, they are in the middle of the different groups of the Ummah, just as the Ummah is
+        in the middle between the different nations.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>بَلْ هُمُ الْوَسَطُ فِي فِرَقِ الأُمَّةِ؛ كَمَا أَنَّ الأُمَّةَ هِيَ الْوَسَطُ فِي الأُمَمِ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The People of the Sunnah Adopt a Middle Course in the Deen cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>With regard to the attributes of Allah, the Glorified and Exalted, they are in the middle
+        between the denying Jahmiyah and the people who resemble and make likenesses (ahl
+        at-tamthil al-mushabbihah); They are in the middle between the Qadariyah and the
+        Jabriyah with regard to actions. They are in the middle between the Murji'ah and the
+        Wa'idiyah of the Qadariyah and others without regard to Allah's threat , they are in the
+        middle between the Haruriyah and the Mu'tazilah and between the Murji'ah and the Jahmiyah with regard to belief (emaan) and religion (deen), and between the Rawafid and the Khawarij with regard to the Prophet's Companions.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَهُمْ وَسَطٌ فِي بَابِ صِفَاتِ اللهِ سُبْحَانَهُ وَتَعَالَى بَيْنَ أهْلِ التَّعْطِيلِ الْجَهْمِيَّةِ، وَأَهْلِ التَّمْثِيلِ الْمُشَبِّهَة وَهُمْ وَسَطٌ فِي بَابِ أَفْعَالِ اللهِ بَيْنَ الْجَبْرِيَّةِ وَالْقَدَرِيَّةِ.
+        وَفِي بَابِ وَعِيدِ اللهِ بَيْنَ الْمُرْجِيَّةِ وَ الْوَعِيدِيَّةِ مِنَ الْقَدَرِيَّةِ وَغِيْرِهِمْ.
+        وَفِي بَابِ أَسْمَاءِ الإِيمَانِ والدِّينِ بَيْنَ الْحَرُورِيَّةِ وَالْمُعْتَزِلَةِ، وَبَيْنَ الْمُرْجِيَّةِ وَالْجَهْمِيَّةِ.
+        وَفِي أَصْحَابِ رَسُولِ اللهِ صلى الله عليه وسلم بَيْنَ الرَّافِضَةِ وَ الْخَوَارِجِ.</p>
+    </div>
+  </div>
+</div>
+<div class="page-break"></div>
+
+
+<h2>Allah is Above Everything</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>What we mentioned of belief in Allah included belief in what Allah has revealed in His
+        Book (the Qur'an), and what has been authentically reported from His Messenger (peace
+        be upon him), and what the early generation of the Ummah unanimously agreed upon:
+        That Allah, The Glorified, is above His heavens on His Throne, exalted above His
+        creatures, and that He, The Glorified, is with them wherever they be and knows whatever
+        they do. He summed it up in His saying:</p>
+        <p><span class="highlight red">"He is the One Who created the heavens and the earth in six days; Then He Settled on the
+          Throne. He knows what goes into the earth and what comes out of it and what descends
+          from heavens and what ascends into it; He is with you wherever you are; Allah sees all
+          what you do." (al-Hadid 57/4)</span></p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَصْلٌ: وَقَدْ دَخَلَ فِيمَا ذَكَرْنَاهُ مِنَ الإِيمَانِ بِاللهِ الإِيمَانُ بِمَا أَخْبَرَ اللهُ بِهِ فِي كِتَابِهِ، وَتَوَاتَرَ عَن رَسُولِهِ، وَأَجْمَعَ عَلَيْهِ سَلَفُ
+        الأُمَّةِ؛ مِنْ أَنَّهُ سُبْحَانَهُ فَوْقَ سَمَاوَاتِهِ، عَلَى عَرْشِهِ، عَلِيٍّ عَلَى خَلْقِهِ، وَهُوَ سُبْحَانَهُ مَعَهُمْ أَيْنَمَا كَانُوا، يَعْلَمُ مَا هُمْ عَامِلُونَ؛ كَمَا
+        جَمَعَ بَيْنَ ذَلِكَ في قَوْلِهِ: </p>
+      <p><span class="highlight red">( هُوَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالأَرْضَ فِي سِتَّةِ أَيَّامِ ثُمَّ اسْتَوَى عَلَى الْعَرْشِ يَعْلَمُ مَا يَلِجُ فِي الأَرْضِ
+        وَمَا يَخْرُجُ مِنْهَا وَمَا يَنزِلُ مِنَ السَّمَاء وَمَا يَعْرُجُ فِيهَا وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ )</span></p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Allah is Above Everything cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>His saying "He is with you" does not mean that He is mixed with the creatures: The
+        language does not indicate this and it is against what the early generation of the Ummah
+        agreed upon, and contrary to Allah's creation of all things; For example, the moon is one
+        of Allah's Signs to be found amongst the smallest of his creatures; It is placed in the skies
+        where it is at the same time with both the traveler and the non-traveller, wherever they
+        are; and He, The Glorified, is on the Throne, watching over His creatures, ruling over
+        them; in addition to the other aspects of His Lordship.</p>
+      <p>All that Allah The Glorified mentioned-that He is on the Throne (al-'Arsh) and that He is
+          with us- is true and does not warrant distortion. It should be protected from false
+          conjectures, such as thinking that the apparent meaning of His saying "In Heavens" means
+          that the heavens contain Him . This is invalid according to the consensus of all the
+          people of knowledge and faith. Indeed, His Kursi encompasses heavens and earth, and it
+          is He Who holds heavens and earth so they do not perish and He Who holds heaven so
+          that it not fall on earth except by His Permission.<span class="highlight red">"It is among His Signs that heaven and
+            earth stand fast by His Order." (ar-Rum 30/25)</span></p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَلَيْسَ مَعْنَى قَوْلِهِ:
+        ( وَهُوَ مَعَكُمْ ) أَنَّهُ مُخْتَلِطٌ بِالْخَلْقِ؛ فَإِنَّ هَذَا لا تُوجبُهُ، اللُّغَةُ، بَلِ الْقَمَرُ آيَةٌ مِنْ آيَاتِ اللهِ مِنْ أَصْغَرِ مَخْلُوقَاتِهِ، وَهُوَ مَوْضُوعٌ
+        فِي السَّمَاءِ، وَهُوَ مَعَ الْمُسَافِرِ وَغَيْرُ الْمُسَافِرِ أَيْنَمَا كَانَ. وَهُوَ سُبْحَانَهُ فَوْقَ عَرْشِهِ، رَقِيبٌ عَلَى خَلْقِهِ، مُهَيْمِنٌ عَلَيْهِمْ، مُطَّلِعٌ عَلَيْهِم
+        إِلَى غَيْرِ ذَلِكَ مِن مَعَانِي رَبُوبِيَّتِهِ. وَكُلُّ هَذَا الْكَلامِ الَّذِي ذَكَرَهُ الله - مِنْ أَنَّهُ فَوْقَ الْعَرْشِ وَأَنَّهُ مَعَنَا - حَقٌّ عَلَى حَقِيقَتِهِ، لاَ
+        يَحْتَاجُ إلَى تَحْرِيف</p>
+      <p>وَلَكِنْ يُصَانُ عَنِ الظُّنُونِ الْكَاذِبَةِ؛ مِثْلِ أَنْ يُظَنَّ أَنَّ ظَاهِرَ قَوْلِهِ: ( فِي السَّمَاء) ، أَنَّ السَّمَاءَ تُظِلُّهُ أَوْ تُقِلُّهُ، وَهَذَا بَاطِلٌ بِإِجْمَاعِ
+        أَهْلِ الْعِلْمِ وَالإِيِمَانِ؛ فَإِنَّ اللهَ قَدْ وَسِعَ كُرْسِيُّهُ السَّمَوَاتِ وَالأَرْضِ، وَهُوَ يُمْسِكُ السَّمَوَاتِ وَالأَرْضَ أَنْ تَزُولاً، وَيُمْسِكُ السَّمَاءَ
+        أَنْ تَقَعَ عَلَى الأَرْضِ؛ إلاَّ بِإِذْنِهِ،<span class="highlight red">( وَمَنْ آيَاتِهِ أَنْ تَقُومَ السَّمَاءُ وَالأَرْضُ بِأَمْرِهِ )</span></p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Closeness of Allah to His Worshipper (‘Ibad)</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>Included in this is the belief that He is close to His creatures, responding, as He has
+        summed it up in His saying: <span class="highlight red">"If My 'ibad (worshipers) ask you about Me; (say that) I am
+          very close, answering the caller when he calls on Me." (al-Baqarah 2/186)</span></p>
+      <p>And the Prophet’s (peace be upon him) saying: <span class="highlight blue">"Verily, you are not calling One Who is
+        deaf or absent, the One you call is nearer to each of you than is the neck of your riding animal."</span></p>
+      <p>What has been revealed in the Book (i.e.,the Qur'an) and in the Sunnah - of
+        His Closeness and His Ma’iyyah - does not contradict what has been told of His Exaltation
+        and Highness. Indeed, Glory be to Him, there is none like Him in all His Attributes, and
+        He is High in His Nearness and Near in His Highness.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَصْلٌ: وَقَد دَخَلَ فِي ذَلِكَ الإِيمَانُ بِأَنَّهُ قَرِيبٌ مُجيبٌ؛ كَمَا جَمَعَ بينَ ذَلِكَ في قَوْلِهِ: <span class="highlight red">( وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ... ) </span>الآيَة</p>
+      <p style="margin: 2.5em"> </p>
+      <p>وَقَوْلِهِ صلى اللّه عليه وسلم: <span class="highlight blue">((إِنَّ لَذِي تَدْعُونَهُ أَقْرَبُ إِلَى أَحَدِكُم مِن عُنقِ رَاحِلَتِهِ))</span></p>
+      <p>وَمَا ذُكِرَ فِي الكِتِابِ وَالسُّنَّةِ مِنْ قُرْبِهِ وَمَعِيَّتِهِ لاَ يُنَافِي مَا ذُكِرَ مِنْ عُلُوِّهِ وَفَوْقِيَّتِهِ؛ فَإِنَّهُ سُبْحَانَهُ لَيْسَ كَمِثْلِهِ شَيْءٌ فِي جَمِيعِ نُعُوتِهِ، وَهُوَ عَلِيٌّ فِي دُنُوِّه، قَرِيبٌ فِي عُلُوِّهٍ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Qur'an is the Word of Allah</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>Part of the belief in Allah and His Books is the belief that the Qur'an is Allah's Word revealed, not created, that in Him it originated and to Him it returns, that Allah truly uttered it, that this Qur'an which He revealed to Muhammad (peace be upon him) is truly the Word of Allah not the word of any other, that it is not allowable to say it is a narrative of the Word of Allah or an interpretation of it. That if the people read it or write it in books does not mean it is not the true Word of Allah, The Exalted, because speech is attributed to the one who spoke it initially, not to the one who narrated it. It is the Word of Allah, its letters and its meaning. The Word of Allah is not the words only, without meaning, and not the meaning only, without words. </p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَمِنَ الإِيمَانِ باللهِ وَكُتُبِهِ الإيمانُ بِأَنَّ الْقُرْآنَ كَلامُ اللهِ، مُنَزَّلٌ، غَيْرُ مَخْلُوقٍ، مِنْهُ بَدَأَ، وَإِلَيْهِ يَعُودُ، وَأَنَّ اللهَ تَكَلَّمَ بِهِ حَقِيقَةً، وَأَنَّ هَذَا الْقُرْآنَ الَّذِي أَنْزَلَهُ عَلَى مُحَمَّدٍ صلى الله عليه وسلم هُوَ كَلامُ اللهِ حَقِيقَةً، لا كَلامَ غَيْرِهِ. وَلا يَجُوزُ إِطْلاقُ الْقَوْلِ بِأَنَّهُ حِكَايَةٌ عَنْ كَلاَمِ اللهِ، أَوْ عِبَارَةٌ؛ بَلْ إِذَا قَرَأَهُ النَّاسُ أَوْ كَتَبُوهُ فِي الْمَصَاحِفِ ؛ لَمْ يَخْرُجْ بِذَلِكَ عَنْ أَنْ يَكُونَ كَلامَ اللهِ تَعَالَى حَقِيقَةً، فَإِنَّ الْكَلاَمَ إِنَّمَا يُضَافُ حَقِيقَةً إِلَى مَنْ قَالَهُ مُبْتَدِيًّا، لاَ إلَى مَنْ قَالَهُ مُبَلِّغًا مُؤَدِّيًا. وَهُوَ كَلامُ اللهِ؛ حُرُوفُهُ، ومَعَانِيهِ؛ لَيْسَ كَلامُ اللهِ الْحُرُوفَ دُونَ الْمَعَانِي، وَلَاَ الْمَعَانِيَ دُونَ الْحُرُوفِ.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>Seeing Allah on Judgment Day</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>What we referred to of belief in Him, His Books, His Angels and His Messengers includes also belief that the believers will see Him with their eyes, just as they see the sun on a day free of clouds; Just as they see the full moon without obstacle, they will see Him, The Glorified, while they are in the Courts of Judgment; And they will see Him after entering Paradise. This is as Allah, The Glorified, The Exalted, Wills.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>قَد دَخَلَ أيْضًا فِيمَا ذَكَرْنَاهُ مِنَ الإِيمَانِ بِهِ وَبِكُتُبِهِ وَبِمَلاَئِكَتَهِ وَبِرُسُلِهِ: الإيمَانُ بِأَنَّ الْمُؤْمِنِينَ يَرَوْنَهُ يَوْمَ الْقِيَامَةِ عَيَانًا بِأَبْصَارِهِمْ كَمَا يَرَوْنَ الشَّمْسَ صَحْوًا لَيْسَ بِهَا سَحَابٌ، وَكَمَا يَرَوْنَ الْقَمَرَ لَيْلَةَ البَدْرِ لا يُضَامُونَ فِي رُوْيَتِهِ. يَرَوْنَهُ سُبْحَانَهَ وَهُمْ فِي عَرَصَاتِ الْقِيَامَةِ، ثُمَّ يَرَوْنَهُ بَعْدَ دُخُولِ الْجَنَّةِ؛ كَمَا يَشَاءُ اللهُ تَعَالَى.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>Belief in the Hereafter :The Test in the Grave and Resurrection</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>Part of the belief in the Last Day is the belief in all that the Prophet (peace be upon him) told of what will happen after death, so the believers believe in grave's trial, in the grave's punishment and in the grave's delight. As for the trial, people will be tried in their graves, every one will be asked: "Who is your God? What is your religion? Who is your Prophet?" Allah will make the believers firm with the true words in this life and in the Hereafter, so the believers will say: Allah is my Lord, Islam is my religion, and Muhammad (peace be upon him) is my Prophet." But the doubtful will say: "What? What? I don't know. I heard the people say something, so I said it." As a consequence he will be beaten with an iron bar until he sends out a loud scream which all but human beings will hear, because if they would hear it, they would faint. This trial will be followed either by delight or punishment, until the Big Resurrection (al-Qiyamah al-Kubra) will take place and the souls will be returned to their bodies.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَصْلٌ: وَمِنَ الإِيمَانِ بِالْيَوْمِ الآخِرِ الإيمَانُ بِكُلّ مَا أَخْبَرَ بِهِ النَّبِيُّ صلى الله عليه وسلم مِمَا يَكُونُ بَعْدَ الْمَوْتِ، فَيُؤْمِنُونَ بِفِتْنَةِ الْقَبْرِ، وَبِعَذَابِ الْقَبْرِ وَنَعِيمِهِ. فَأَمَّا الْفِتْنَةُ؛ فَإِنَّ النَّاسَ يُمْتَحَنُونَ فِي قُبُورِهِمْ، فَيُقَالُ للرِّجْلِ: مَن رَبُّكَ؟ وَمَا دِينُكَ؟ وَمَن نَبِيُّك؟ فيُثَبِّتُ اللهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الآخِرَةِ، فَيَقُولُ الْمؤْمِنُ: رَبِّيَ الله، وَالإِسْلَامُ دِينِي، وَمُحَمَّدٌ صلى الله عليه وسلم نَبِيِّي. وَأَمَّا الْمُرْتَابُ؛ فَيَقُولُ: هَاه هَاه؛ لاَ أَدْري، سَمِعْتُ النَّاسَ يَقُولُونَ شَيْئًا فَقُلْتُه، فَيُضْرَبُ بِمِرْزَبَةٍ مِنْ حَدِيدٍ، فَيَصِيحُ صَيْحَةً يَسْمَعُهَا كُلُّ شَيْءٍ؛ إلاَّ الإِنْسَانَ، وَلَوْ سَمِعَهَا الإِنْسَانُ؛ لَصُعِقَ. ثُمَّ بَعْدَ هَذِهِ الْفِتْنَةِ إمَّا نَعِيمٌ وَإِمَّا عَذَابٌ، إِلَى أَنْ تَقُومَ الْقِيَامَةُ الْكُبْرى، فَتُعَادُ الأَرْوَاحُ إِلَى الأجْسَادِ.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>The Resurrection</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>The Resurrection, which Allah has told of in His Book (the Qur'an) and through His Prophet, and about which all Muslims agree, will occur. The people, naked, barefoot, uncircumcised, will rise from their graves to face the Lord of the Worlds, while the sun moves nearer to them and their own sweat overwhelms them. Then the scales will be set so that people's deeds may be weighed. <span class="highlight red">"Those whose scales are heavy (with good deeds) will be successful and those whose scales are light (lacking sufficient good deeds), will lose their souls eternally to Hell." (al-Mu'minun 23/102-103)</span>. The records will be distributed-pages of deeds. Some will receive theirs in their right hands, and some in their left or behind their backs. For The Glorified, The Exalted, has said: <span class="highlight red">"Every person is held responsible for his [or her] deeds. On the Day of Resurrection We shall bring out for him a scroll which he will see spread open. (He will be ordered): Read your own record; It is sufficient that you judge yourself today." (al-Isra' 17/13- 14)</span></p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>
+        وَتَقُومُ الْقِيَامَةُ الَّتِي أَخْبَرَ اللهُ بِهَا فِي كِتَابِهِ، وَعَلَى لِسَانِ رَسُولِهُ، وَأَجْمَعَ عَلَيْهَا الْمُسْلِمُونَ. فَيَقُومُ النَّاسُ مِنْ قُبُورِهِمْ لِرَبِِّ
+        الْعَالَمِينَ حُفَاةً عُرَاةً غُرْلاً ، وَتَدْنُو مِنْهُمُ الشَّمْسُ ، وَيُلْجَمُهُمُ الْعَرَقُ. فَتُنْصَبُ الْمَوَازِينُ ، فَتُوزَنُ بِهَا أَعْمَالُ الْعِبَاد ، <span class="highlight red">( فَمَن
+        ثَقْلَتْ مَوَازِينُهُ فَأُوْلَنِكَ هُمُ الْمُفْلِحُونَ وَمَنْ خَفَّتْ مَوَازِينُهُ فَأُوْلَتِكَ الَّذِينَ خَسِرُوا أَنفُسَهُمْ فِي جَهَنَّمَ خَالِدُونَ ).</span> وَتُنْشَرُ
+        الدَّوَاوِينُ، وَهِيَ صَحَائِفُ الأَعْمَالِ، فَاخِذٌ كِتَابَهُ بِيَمِينِهِ، وآخِذٌ كِتَابَهُ بِشِمَالِهِ أَوْ مِنْ وَراءِ ظَهْرِهِ؛ كَمَا قَالَ سُبْحَانَهُ وَتَعَالَى:
+        <span class="highlight red">( وَكُلَّ إِنسَانِ أَلْزَمْنَاهُ طَائِرَهُ فِي عُنُقِهِ وَنُخْرِجُ لَهُ يَوْمَ الْقِيَامَةِ كِتَابًا يَلْقَاهُ مَنشُورًا اقْرَأْ كَتَابَكَ كَفَى بِنَفْسِكَ الْيَوْمَ عَلَيْكَ
+        حَسِيبًا ).</span></p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>The Records of Deeds</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p style="margin: 2.5em"> </p>
+      <p>Allah will remind the people of their deeds, talk privately to His faithful 'abd (worshipper) and affirm all his faults. So it has been described in the Book (the Qur'an) and in the Sunnah. As for disbelievers, they will not be judged in the manner of the one whose good deeds and bad deeds are balanced, because they will have no good deeds. Rather their (evil) deeds will be counted, verified and presented so that they admit to them, and will be punished for them.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَيُحَاسِبُ اللهُ الخَلائِقَ، وَيَخْلُو بِعَبْدِهِ الْمُؤْمِنِ، فَيُقَرِّرُهُ بِذُنُوبِهِ؛ كَمَا وُصِفَ ذَلِكَ فِي الْكِتَابِ وَالسُّنَّةِ. وَأَمَّا الكُفَّارُ؛ فَلا يُحَاسَبُونَ مُحَاسَبَةَ مَنْ تُوزَنُ حَسَنَاتُهُ وَسَيَّاتُه؛ فَإِنَّهُ لا حَسَنَاتَ لَهُمْ، وَلَكِنْ تُعَدُّ أَعْمَالُهُمْ، فَتُحْصَى، فَيُوقَفُونَ عَلَيْهَا وَيُقَرَّرُونَ بِهَا.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>The Prophet's Fountain (Al-Hawd)</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>In the Court of Judgment is the Prophet's Pool (Hawd) with its water whiter than milk and sweeter than honey, its drinking vessels as numerous as the stars, and its length and width a month's travel. Whoever drinks from it will never experience thirst. The Sirat is stretched over Hell. It is the bridge between Paradise and Hell. People cross it in accordance with their deeds. Some cross as quickly as the blink of an eye; Some cross as if a flash of lightening; Some cross like the wind; Some cross like a noble horse would; Some cross as a camel rider might; Some cross it running, some walking; Some cross it crawling; And some are snatched and thrown into Hell. The bridge has hooks to snatch the people according to their deeds.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَفِي عَرَصَاتِ الْقِيَامَةِ الْحَوضُ الْمَوْرُودُ لِلنَّبِيِّ صلى الله عليه وسلم ، ماؤُه أَشَدُّ بَيَاضًا مِنَ اللَّبَنِ، وَأَحْلَى مِنَ الْعَسَلِ، آنِيَتُهُ عَدَدُ
+        نُجُومِ السَّمَاءِ، طُولُهُ شَهْرٌ، وَعَرْضُهُ شَهْرٌ، مَن يَشْرَبُ مِنْهُ شَرْبَةً؛ لاَ يَظْمَأُ بَعْدَهَا أَبَدًا. وَالصِرَاطُ مَنْصُوبٌ عَلَى مَتْنِ جَهَنَّمَ، وَهُوَ
+        الْجِسَّرُ الَّذِي بَيْنَ الْجَنَّةِ وَالنَّارِ، يَمُرُّ النَّاسُ عَلَيْهِ عَلَى قَدْرِ أَعْمَالِهِمْ، فَمِنْهُمْ مَنْ يَمُرُّ كَلَمْحِ الْبَصَرِ، وَمِنْهُم مَن يَمُرُّ كَالْبَرْقِ، وَمِنْهُم
+        مَن يَمُرُّ كَالرِّيحِ، ومِنْهُم مَن يَمُرُّ كَالْفَرَسِ الْجَوَادِ، وَمِنْهُم مَن يَمُرُّ كَرِكَابِ الإِبِلِ، ومِنْهُم مَن يَعْدُو عَدْوًا، وَمِنْهُم مَنِ يَمْشِي
+        مَشْيًا، وَمِنْهُم مَن يَزْحَفُ زَحْفًا، وَمَنْهُم مَن يُخْطَفُ خَطْفًا وَيُلْقَى فِي جَهَنَّمَ؛ فَإِنَّ الْجِسِرَ عَلَيْهِ كَلاَلِيبُ تَخْطِفُ النَّاسَ
+        بِأَعْمَالِهِم.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>The Prophet's Fountain (Al-Hawd) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Whoever passes over it enters Paradise. If they cross the Sirat, they will be halted over a bridge between Paradise and Hell to settle accounts between themselves; If they are cleared and purified, they are permitted to enter Paradise. The first to knock at the gate of Paradise will be Muhammad (peace be upon him); And the first Ummah to enter Paradise will be his Ummah.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَمَنْ مَرَّ عَلَى الصِرَاطِ؛ دَخَلَ الْجَنَّةَ. فَإِذَا عَبَرُوا عَلَيْهِ؛ وَقَفُوا عَلَى قَنْطَرَةٍ بَيْنَ الْجَنَّةِ وَالنَّارِ، فَيُقْتَصَّ لِبَعْضِهِم مِن
+        بَعْضٍ، فَإِذَا هُذّبُوا وَنُقُوا؛ أُذِنَ لَهُمْ فِي دُخُولِ الْجَنَّةِ
+        وَأَوَّلُ مَن يَسْتَفْتِحُ بَابَ الْجَنَّةِ مُحَمَّدٌ صلى الله عليه وسلم ، وَأَوَّلُ مَن يَدْخُلُ الْجَنَّةَ مِنَ الأُمَمِ أُمَتهُ.</p>
+    </div>
+  </div>
+</div>
+
+
+<h2>Intercession (Shifa’ah)</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>The Prophet Muhammad (peace be upon him) has three intercessions to perform on the Day of Resurrection: His first intercession will be on behalf of the people still held for judgment, after all Prophets, Adam, Noah, Abraham, Moses, and Jesus, the son of Mary, have passed over intercession and it reaches him (Muhammad).</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَلَه صلى الله عليه وسلم فِي الْقِيَامَةِ ثَلاثُ شَفَاعَاتٍ: أَمَّا الشَّفَاعَةُ الأُوْلَى؛ فَيَشفَعُ فَي أَهْلِ الْمَوْقِفِ حَتَّى يُقْضَى بَيْنَهُمْ بَعْدَ أَنْ يَتَرَاجَعَ الأَنْبِيَاءُ؛ آدَمُ، وَنُوحٌ، وَإِبْرَاهِيمُ، وَمُوسى، وَعِيسى ابْنُ مَرْيَمَ عَنِ الشَّفَاعَةِ حَتَّى تَنْتَهِيَ إلَيْهِ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Intercession (Shifa’ah) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>His second intercession will be on behalf of the people of Paradise in order that they may enter it. These two intercessions are unique to him. His third intercession is to be on behalf of those who warrant punishment in the Fire. This intercession is for him (Muhammad), for all prophets, righteous people and for others,& so that they may intercede on behalf of those who deserve Fire, preventing them from entering it, and on behalf of those who have entered into the Fire, taking them out of it. Allah, The Exalted, out of His Generosity and Mercy, sends some people out from the Fire without intercession. Space will be left unfilled in Paradise, so Allah will create more people for it, and bring them into it.</p>
+      <p>The details of the Hereafter, which includes judgment, reward, punishment, Paradise and Hell, mentioned in detail in the Revealed Books from heavens, in the tradition of the prophets and in the inherited knowledge from Muhammad (peace be upon him) is sufficient and satisfactory (in this regard), and whoever wishes to seek it can find it.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَأَمَّا الشَّفَاعَةُ النَّانِيَةُ؛ فَيَشْفَعُ فِي أَهْلِ الْجَنَّةِ أَن يَدْخُلُوا الْجَنَّة. وَهَاتَانَ الشَّفَاعَتَانِ خَاصَّتَانِ لَهُ. وَأَمَّا الشَّفَاعَةُ الثَّالِئَةُ؛ فَيَشْفَعُ فِيمَنِ اسْتَحَقَّ النَّارَ، وَهَذِهِ الشَّفَاعَةُ لَهُ وَلِسَائِرِ النَّبّيِنَ وَالصِدِيقِينَ وَغَيْرِهِمْ، فَيَشْفَعُ فِيمَنِ اسْتَحَقَّ النَّارَ أَن لاَّ يَدْخُلَهَا، وَيَشْفَعُ فِيمَنْ دَخَلَهَا أَن يَخْرُجَ مِنْهَا.
+        وَيُخْرِجُ اللهُ مِنَ النَّارِ أَقْوَامًا بِغِيرِ شَفَاعَةٍ؛ بَلْ بِفَضْلِهِ وَرَحْمَتِهِ، وَيَبْقَى فِي الْجَنَّةِ فَضْلٌ عَمَّنْ دَخَلَهَا مِنْ أَهْلِ الدُّنْيَا، فَيُنْشِئٌّ اللهُ لَهَا أَقْوَامًا فَيُدْخِلُهُمُ الْجَنَّةَ.</p>
+      <p>وَأَصْنَافُ مَا تَضَمَّنَتْهُ الدَّارُ الآخِرَةُ مِنَ الْحِسَابِ وَالثَّوَابِ وَالْعِقَابِ وَالْجَنَّةِ وَالنَّارِ وَتَفَاصِيلُ ذَلِكَ مَذْكُورَةٌ فِي الْكُتُبِ الْمُنَزَّلَةِ مِنَ السَّمَاء، وَالآثَارِ مِنَ الْعِلْمِ الْمَأْثُورِ عَنِ الأَنْبِيَاءِ، وَفِي الْعِلْمِ الْمَوْرُوثِ عَنْ مُحَمَّدٍ صلى الله عليه وسلم مِنْ ذَلِكَ مَا يَشْفِي وَيَكْفِي، فَمَنِ ابْتَغَاهُ وَجَدَهُ.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>Divine Decree (Al-Qadar)</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>The Saved Group-the people of the Sunnah and of the Community- believe in Qadar (Divine Decree) whether good or bad. Belief in Qadr has two parts, each part includes two things: The first part is belief that Allah, The Exalted, knows what the creatures will do in accordance with His Ancient Knowledge, which He described as being Eternal. He has known all their states of obedience and disobedience, all their sustenance and their life span. Then Allah wrote in al-Lawh al-Mahfuz (the Preserved Tablet) the fate of creatures: <span class="highlight blue">"The first thing He created is the pen (al-qalam), He said to it: 'Write'. said: 'What shall I write?' He said: 'Write what will take place until the Day of Judgment.'"</span></p>
+      
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>
+        وَتُؤْمِنُ الْفِرْقَةُ النَّاجِيَةُ مِنْ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ. وَالإِيمَانُ بِالْقَدَرِ عَلَى دَرَجَتَينِ؛ كُلُّ دَرَجَةٍ تَتَضَمَّنُ شَيْئَيْنِ 
+        فَالدَّرَجَةُ الأُولَى: الإيمَانُ بِأَنَّ اللهَ تَعَالَى عَلِيمٌ بِالْخَلْق، وَهُمْ عَامِلُونَ بِعِلْمِهِ الْقَدِيمِ الَّذِي هُوَ مَوْصُوفٌ بِهِ أَزَلاً وَأَبَدًا، وَعَلِمَ 
+        جَمِيعَ أَحْوَالِهِم مِنَ الطَّاعَاتِ وَالْمَعَاصِي وَالأَرْزَاقِ وَالآجَالِ، ثُمَّ كَتَبَ اللهُ فِي اللَّوْحِ الْمَحْفُوظِ مَقَادِيرَ الْخَلْقِ. فَأَوَّلُ مَا خَلَقَ
+        اللهُ الْقَلَمَ قَالَ لَهُ: <span class="highlight blue">اكْتُبْ. قَالَ: مَا أَكْتُبُ؟ قَالَ: اكْتُبْ مَا هُوَ كَائِنٌ إِلَى يَوْمِ الْقِيَامَةِ.</span></p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>Divine Decree (Al-Qadar) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Whatever is to strike a human being will never miss him, and whatever is to miss him will never strike him." The pens have dried and the scrolls have been folded. Allah, The Glorified, The Exalted, said: <span class="highlight red">"Did you not know that Allah knows (all) what in heaven and earth? Verily, all is in a record. 100 Indeed, that is very easy of Allah." (al- Hajj 22/70)</span>. Allah said: <span class="highlight red">"No disaster befalls earth but it is in a record before We created it. Indeed, it is easy of Allah." (al-Hadid 57/22)</span> This predestination (taqdeer) which belongs to His Knowledge - may He be Glorified- is in some places general and in others detailed. He has written in the Preserved Tablet whatever He has willed: When He creates the body of the fetus and before blowing the soul into it, He sends an angel to it and orders him to write four words, his livelihood, his life span, his deeds, and if he is happy or miserable. This kind of predestination was rejected by extremist Qadariyah of the past. But these days very few reject it.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p> فَمَا أَصَابَ الإِنْسَانَ لَمْ يَكُن لِيُخْطِيَّهُ، وَمَا
+        أَخْطَأَهُ لَمْ يَكُن لِيُصِيبَهُ، جَفَّتِ الأَقْلاَمُ، وَطُوِيَتِ الصّحُفُ؛ كَمَا قَالَ تَعَالَى: <span class="highlight red">( أَلَمْ تَعْلَمْ أَنَّ اللَّهَ يَعْلَمُ مَا فِي السَّمَاء وَالأَرْضِ إِنَّ
+        ذَلِكَ فِي كِتَابٍ إِنَّ ذَلِكَ عَلَى اللَّهِ يَسِيرٌ )</span> ، وَقَال : <span class="highlight red">( مَا أَصَابَ مِن مُصِيبَةٍ فِي الأَرْضِ وَلا فِي أَنفُسِكُمْ إِلاَّا فِي كِتَابٍ مِن قَبْلِ
+        أَن نَبْرَأَهَا إِنَّ ذَلِكَ عَلَى اللَّهِ يَسِيرٌ)</span> وَهَذَا التَّقْدِيرُ التَّابِعُ لِعِلْمِهِ سُبْحَانَهُ يَكُونُ فِي مَوَاضِعَ جُمْلَةً وَتَفْصِيلاً: فَقَدْ كَتَبَ فِي اللَّوْحِ
+        الْمَحْفُوظِ مَا شَاءَ. وَإِذَا خَلَقَ جَسَدَ الْجَنِينِ قَبْلَ نَفْخِ الرُّوحِ فِيهِ؛ بَعَثَ إِلَيْهِ مَلَكًا، فَيُؤْمَرُ بِأُرْبَعِ كَلِمَاتٍ، فَيُقَالُ لَهُ: اكْتُبْ: رِزْقَهُ،
+        وَأَجَلَهُ، وَعَمَلَهُ، وَشَقِيٌّ أَمْ سَعِيدٌ.. وَنَحْوَ ذَلِكَ. فَهَذَا التَّقْدِيرُ قَدْ كَانَ يُنْكِرُهُ غُلاةُ الْقَدَرِيَّةِ قَدِيمًا، وَمُنْكِرُهُ الْيَوْمَ قَلِيلٌ.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>Divine Decree (Al-Qadar) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>The second step is the executed Will of Allah and His All encompassing power. The belief in that whatever Allah wills, will come to pass and whatever He does not will, will never occur, that whatever motion or silence is in heaven or earth is by the will of Allah, The Glorified. Nothing takes place in His dominion except what He wills, and He, The Glorified, The Exalted, is capable of all that exists and all that does not exist. There is no creature on earth or in heaven except Allah The Glorified, is his Creator. There is no creator beside Him and there is no Lord other than Him. With all that, He ordered the creation to obey Him and His messengers, and He forbade them from disobeying Him. He, The Glorified, loves the pious, the doers of good and the just. He is pleased with those who believe and do good deeds; He does not like unbelievers; He is displeased with transgressors; He does not ordain immorality; He does not wish disbelief for His creatures;
+        And He does not like corruption.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَأَمَّا الدَّرَجَةُ الثَّانِيَةُ؛ فَهِيَ مَشِيَةُ اللهِ النَّافِذَةُ، وَقُدْرَتُهُ الشَّامِلَةُ، وَهُوَ: الإِيمَانُ بِأَنَّ مَا شَاءَ اللهُ كَانَ، وَمَا لَمْ يَشَأْ لَمْ يَكُنْ، وَأَنَّهُ مَا فِي السَّمَوَاتِ وَمَا فِي الأَرْضِ مِنْ حَرَكَةٍ وَلاَ سُكُونٍ؛ إلاَّ بِمَشِيَّةِ اللهِ سُبْحَانَهُ، لاَ يَكُونُ فِي مُلْكِهِ مَا لاَ يُرِيدُ، وَأَنَّهُ سُبْحَانَهُ عَلَى كُلِّ شَيْءٍ قَدِيرٌ مِنَ الْمَوْجُودَاتِ وَالْمَعْدُومَاتِ، مَا مِنْ مَخْلُوقٍ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ إلاَّ اللهُ خَالِقُهُ سُبْحَانَهُ، لا خَالِقَ غَيْرُهُ، وَلاَ رَبَّ سِوَاهُ. وَمَعَ ذَلِكَ؛ فَقَدْ أَمَرَ الْعِبَادَ بِطَاعَتِهِ وَطَاعَةِ رُسُلِهِ، وَنَهَاهُمْ عَنْ مَعْصِيَتِهِ. وَهُوَ سُبْحَانَهُ يُحِبُ الْمُتَّقِينَ وَالْمُحْسِنِينَ وَالْمُقْسِطِينَ، وَيَرْضَى عَنِ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ، وَلا يُحِبُّ الكَافِرِينَ، وَلاَ يَرْضَى عَنِ الْقَوْمِ الْفَاسِقِينَ، وَلاَ يَأْمُرُ بِالْفَحْشَاءِ، وَلَاَ يَرْضَى لِعِبَادِهُ الكُفْرَ، وَلاَ يُحِبُ الْفَسَادَ.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>Divine Decree (Al-Qadar) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>The creation are the doers in reality and Allah is the Creator of their deeds; The human being ('abd) is the believer and the unbeliever, the righteous and the wicked, the praying and the fasting; The human beings ('ibad) have power over their actions and they have their own will; But Allah is their Creator and the Creator of their power and their will, as He, The Exalted, has said: <span class="highlight red">"To whomever of you wills it, follow the Straight Path. You have no will unless Allah, The Lord of the Worlds, so wills." (at-Takwir 88-29).</span> This degree of predestination is rejected by (most of] the Qadariyah - those whom the Prophet (peace be upon him) called the Fire Worshipers (Majus) of this Ummah (Islam). Others who affirm this Attribute of Allah exaggerate it to the extent of stripping the human being of his power and his choice, taking the wisdom and benefit (masalihah) from Allah's acts and rules.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَالْعِبَادُ فَاعِلُونَ حَقِيقَةً، وَاللَّهُ خَلَقَ أفْعَالَهُم. وَالْعَبْدُ هُوَ: الْمُؤْمِنُ، وَالكَافِرُ، وَالْبَرُّ، وَالْفَاجرُ، وَالْمُصَلِّي، وَالصَّائِمُ. ولِلْعِبَادِ قُدْرَةٌ
+        عَلَى أَعْمَالِهِمْ، وَلَهُمْ إِرَادَةٌ، وَالله خَالِقُهُمْ وَقُدْرَتَهُمْ وَإِرَادَتَهُمْ؛ كَمَا قَالَ تَعَالَى: <span class="highlight red">( لِمَن شَاء مِنكُمْ أَن يَسْتَقِيمَ  وَمَا تَشَاؤُونَ إِلاَّ
+        أَن يَشَاء اللَّهُ رَبُّ الْعَالَمِينَ ).</span> وَهَذِهِ الدَّرَجَةُ مِنَ الْقَدَرِ يُكَذِّبُ بِهَا عَامَّةُ الْقَدَرِيَّةِ الَّذِينَ سَمَّاهُمُ النَّبِيُّع: مَجُوسَ هَذِهِ الأُمَّةِ،
+        وَيَغْلُو فِيهَا قَومٌ مِنْ أَهْلِ الإثْبَاتِ، حَتَّى سَلَبُوا الْعَبْدَ قُدْرَتَهُ وَاخْتِيَارَهُ، وَيُخرِجُونَ عَنْ أَفْعَالِ اللهِ وَأَحْكَامِهِ حُكْمَهَا وَمَصَالِحَهَا.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>Belief (Iman)</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Among the fundamentals of the people of the Sunnah is that religion (deen) and belief are utterance and action - the utterance of the heart and the tongue and the action of the heart, the tongue and the limbs - and that belief increases with obedience and decreases with disobedience.</p>
+      <p>In spite of this, Ahl al-Qiblah (Muslims) are not to be considered unbelievers as a result of their committing sins and major sins (Kaba'ir) as the Kharijites (Khawarij) consider them. Rather, brotherhood in belief remains firm despite sins, just as Allah, The Exalted, has said: <span class="highlight red">"If the heir of a murdered person forgives his brother (in faith), it is preferred that he follow his forgiveness with leniency (in collecting the blood-money" (al-Baqarah 2/178).</span> He said: <span class="highlight red">"If two groups of believers fight each other, try to make peace between them. However, if one of them attacks the other (and refuses to make peace), fight the attackers until they return to the command of Allah; Then, if they return, make peace between them justly, and act equitably. Indeed, Allah loves the equitable. Believers are indeed brothers, therefore make peace between your brothers." (al-Hujurat 49/9)</span></p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَصْلٌ: وَمِنْ أُصُولِ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ أَنَّ الدِّيِنَ وَالإِيمَانَ قَوْلٌ وَعَمَلٌ، قَوْلٌ الْقَلْبِ وَاللِّسَانِ، وَعَمَلُ الْقَلْبِ وَاللِّسَانِ وَالْجَوَارِحِ. وَأَنَّ الإيمَانَ يَزِيدُ بِالطَّاعَةِ، وَيَنْقُصُ بِالْمَعْصِيَةِ.</p>
+      <p>وَهُمْ مَعَ ذَلِكَ لا يُكَفِّرُونَ أَهْلَ الْقِبْلَةِ بِمُطْلَقِ الْمَعَاصِي وَالْكَبَائِرِ ؛ كَمَا يَفْعَلْهُ الْخَوَارَجُ ؛ بَلِ الأُخُوَّةُ الإِيمَانِيَّةُ ثَابِتَةٌ مَعَ الْمَعَاصي ؛ كَمَا قَالَ سُبْحَانَهُ : <span class="highlight red">( فَمَنْ عُفِيَ لَهُ مِنْ أَخِيهِ شَيْءٌ فَاتِّبَاعٌ بِالْمَعْرُوفِ )</span>، وَقَالَ: <span class="highlight red">( وَإِن طَائِفَتَانِ مِنَ الْمُؤْمِنِينَ اقْتَتَلُوا فَأَصْلِحُوا بَيْنَهُمَا فَإِن بَغَتْ إِحْدَاهُمَا عَلَى الأُخْرَى فَقَاتِلُوا الَّتِي تَبْغِي حَتَّى تَفِيءَ إِلَى أَمْرِ اللَّهِ فَإِن فَاءتْ فَأَصْلِحُوا بَيْنَهُمَا بِالْعَدْلِ وَأَقْسِطُوا إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ  إِنَّمَا الْمُوْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ ).</span></p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Belief (Iman) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>The people of the Sunnah do not completely strip the Muslim transgressor (fasiq) from the faith (Eman). And they do not believe that he will stay in Hell forever as the Mu'tazilah claim. Rather (they believe that) the transgressor enters under the name of the faith (Eman) just as Allah has said: <span class="highlight red">"And liberate a slave who is a believer." (an-Nissa' 4/92).</span> He may not enter under the name of absolute faith) (al-eman al-mutlaq) as Allah, The Exalted, has said: <span class="highlight red">"Indeed, the believers are those whose hearts, when Allah is mentioned (in their presence), fill with piety, and whose faith, when His Words are recited to them, increases." (al-Anfal 8/2).</span> As the Prophet (peace be upon him) said:
+        <span class="highlight blue">"The adulterer is not a believer while committing adultery, the thief is not a believer while stealing, the drinker is not a believer while he is drinking and anybody who puts a show of greatness to attract the people's eyes is not a believer."</span> (al-Bukhari and Muslim). And it is said: He is a believer with incomplete faith; Or he is a believer by his faith and transgressor by his sin. So he is not given absolutely the name (of faith), nor is he stripped completely of the name.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَلاَ يَسْلُبُونَ الْفَاسِقَ الْمِلِّيَّ اسْمِ الإيمَانِ بِالْكُلِّيَّةِ، وَلَاَ يُخَلِّدُونَهُ فِي النَّار؛ كَمَا تَقُولُ الْمُعْتَزِلَةُ. بَلِ الْفَاسِقُ يَدْخُلُ فِي اسْمِ الإيمَان؛ كَمَا فِي قَوْلِهِ: <span class="highlight red">( فَتَحْرِيرُ رَقَبَةٍ مُوْمِنَةٍ)</span> ، وَقَدْ لاَ يَدْخُلُ فِي اسْمِ الإِيمَانِ الْمُطْلَقِ؛ كَمَا فِي قَوْلِهِ تَعَالَى: <span class="highlight red">( إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا)</span>، وَقَوْلُهُ صلى الله عليه وسلم: <span class="highlight blue">((لاَ يَزْنِي الزَّانِي حِينَ يَزْنِي وَهُوَ مُؤْمِنٌ، وَلا يَسْرِقُ السَّارِقُ حِينَ يَسْرِقُ وَهُوَ مُؤْمِنٌ، وَلاَ يَشْرَبُ الْخَمْرَ حِينَ يَشْرَبُهَا وَهُوَ مُؤْمِنٌ، وَلاَ يَنْتَهِبُ نَهْبَةً ذَاتَ شَرَفٍ يَرْفَعُ النَّاسُ إِلَيْهِ فِيهَا أَبْصَارَهُمْ حِينَ يَنْتَهِبُهَا وَهُوَ مُوْمِنٌ)).</span> وَيَقُولُونَ: هُوَ مُؤْمِنٌ نَاقِصُ الإِيمَانِ، أَوْ مُوْمِنٌ بِإِيمَانِهِ فَاسِقٌ لكَبِيرَتِهِ، فَلاَ يُعْطَى الاسْمَ الْمُطْلَقَ، وَلاَ يُسْلَبُ مُطْلَقَ الاسْمِ.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>The Prophet's Companions (Sahabah)</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Among the fundamentals of the people of the Sunnah is purity of heart and tongue toward the Companions of the Messenger of Allah (peace be upon him) just as Allah has described them: <span class="highlight red">"Those who came after them (the Sahabah) say: 'Our Lord forgive us. Forgive our brethren who preceded us in faith (Eman). Purify our hearts of any rancor toward the believers. Our Lord, You are Gentle, Compassionate" (al- Hashr 59/10)</span> and in compliance with the Prophet's statement (peace be upon him): <span class="highlight blue">"Do not revile my companions. By (Allah) in Whose Hand my soul is!, if any one of you spends gold an amount like mount 'Uhud it will not equal a pint of any one of them, nor its half."</span> (al-Bukhari, Muslim). The people of the Sunnah accept what the Qur'an, the Sunnah, and the consensus brought them of the Sahabah's virtues and high ranks;</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَصْلٌ : وَمِنْ أُصُولِ أَهْلِ السّنَّةِ وَالْجَمَاعَةِ سَلاَمَةُ قُلُوبِهِمْ وَأَلْسِنَتِهِمْ لأَصْحَابِ رَسُولِ اللهِ صلى الله عليه وسلم ، كَمَا وَصَفَهُمُ اللهُ بِهِ فِي قَوْلِهِ تَعَالَى: <span class="highlight red">( وَالَّذِينَ جَاؤُّو مِن بَعْدِهِمْ يَقُولُونَ رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلاَّ لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَؤُوف رَحِيمٌ )</span> ، وَطَاعَةَ النَّبِيِّ صلى الله عليه وسلم فِي قَوْلِهِ: <span class="highlight blue">((لاَ تَسُبُوا أَصْحَابِي فَوَاتَّذِي نَفْسِي بِيَدِهُ لَوْ أَنَّ أَحَدَكُمْ أَنْفَقَ مِثْلَ أُحُدٍ ذَهَبًا مَا بَلَغَ مُدَّ أَحَدِهِمْ وَلا نَصِيفَهُ))</span>. وَيَقْبَلُونَ مَا جَاءَ بِهِ الْكِتَابُ وَالسَّنَةُ وَالإِجْمَاعُ مِنْ فَضَائِلِهِمْ وَمَرَاتِبِهِمْ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Prophet's Companions (Sahabah) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>So they give preference to those who spent (their wealth) and fought before the victory - which is the treaty of al-Hudaybiyah - over those who spent and fought after it. They prefer the Muhajirun (Immigrants) over the Ansar (Helpers). They believe that Allah said to the people of Badr - who were over three hundred-: <span class="highlight blue">"Do whatever you wish, I have already forgiven you. "They believe that no one who pledged allegiance to the Prophet (peace be upon him) under the tree will enter Hell</span> (Muslim), as the Prophet (peace be upon him) had declared; but that Allah was pleased with them and they with Him - and they were more than one thousand and four hundred. They affirm Paradise for whoever the Messenger of Allah (peace be upon him) affirmed paradise for such as the ten, and Thabit Ibn Qays Ibn Shammas, and others from amongst the companions (sahabah).</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَيُفَضِلُونَ مَنْ أَنْفَقَ مِنْ قَبْلِ الْفَتْحِ- وَهُوَ صُلْحُ الْحُدَيْيَةِ- وَقَاتَلَ عَلَى مَنْ أَنْفَقَ مِنْ بَعْدُ وَقَاتَلَ. وَيُقَدِّمُونَ الْمُهَاجِرِينَ عَلَى الأَنْصَارِ. وَيُوْمِنُونَ بِأَنَّ اللهَ قَالَ لأَهْلِ بَدْرٍ - وَكَانُوا ثَلاثَ مِائَّةٍ وَبِضْعَةَ عَشَرَ: <span class="highlight blue">((اعْمَلُوا مَا شِئْتُم. فَقَدْ غَفَرْتُ لَكُمْ))</span>. وَبِأَنَّهُ لاَ يَدْخُلُ النَّارَ أَحَدٌ بَايَعَ تَحْتَ الشَّجَرَةِ؛ كَمَا أَخْبَرَ بِهِ النَّبِيُّ صلى الله عليه وسلم ، بَلْ لَقَدْ رَضَيَ اللهُ عَنْهُمْ وَرَضُوا عَنْهُ، وَكَانُوا أَكْثَرَ مِنْ أَلْفٍ وَأَرْبَعِ مِاِنَّة . وَيَشْهَدُونَ بِالْجَنَّةِ لِمَنْ شَهِدَ لَهُ رَسُولُ اللهِ صلى الله عليه وسلم ، كَالْعَشَرَةِ، وَثَابِتِ بْنِ قِيْسِ بنِ شَمَّاسٍ، وَغَيْرِهِم مِنَ الصَّحَابَةِ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Prophet's Companions (Sahabah) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>They accept what has been reported with a continuous chain of transmission (mutawatur isnad) from the leader of the Believers, 'Ali Ibn Abi Talib (may Allah be pleased with him), and from others, that the best men of this 'Ummah after its Prophet are: Abu Bakr; then 'Umar; third, 'Uthman, and fourth, 'Ali Ibn Abi Talib (may Allah be pleased with them all), as the hadith have indicated, and all Sahabah (may Allah be pleased with them all) have agreed upon giving priority to 'Uthman in giving him allegiance (al - Bai'ah). Although some of the people of the Sunnah differ over whether 'Uthman or 'Ali (may Allah be pleased with both of them) has the priority, after they (the people of the Sunnah) had agreed upon giving priority to Abu Bakr and 'Umar.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَيُقِرُّونَ بِمَا تَوَاتَرَ بِهِ النَّقْلُ عَنْ أَمِيرِ الْمُؤْمِنِينَ عَلِيِّ بْنِ أَبِي طَالِبِ رَضِيَ اللهُ عَنْهُ وَغَيْرِهِ مِنْ أَنَّ خَيْرَ هَذِهِ الأُمَّةِ بَعْدَ نَبِيِّهَا : أَبُو بَكْرٍ، ثُمَّ عُمَرُ. وَيُثَلِّثُونَ بِعُثْمَانَ، وَيُرَبِّعُونَ بِعَلِيّ رَضِيَ اللهُ عَنْهُمْ؛ كَمَا دَلَّتْ عَلَيْهِ الآثَارُ، وَكَمَا أَجْمَعَ الصَّحَابَةُ عَلَى تَقْدِيمِ عُثْمَانُ فِي الْبَيْعَةِ. مَعَ أَنَّ بَعْضَ أَهْلِ السّنَّةِ كَانُوا قَدِ اخْتَلَفُوا فِي عُثْمَانَ وَعَلِيِّ رَضَيَ اللهُ عَنْهُمَا - بَعْدَ اتِفَاقِهِمْ عَلَى تَقْدِيمِ أَبِي بَكْرٍ وَعُمَرَ - أَيُّهُمَا أَفْضَلُ؟ </p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>The Prophet's Companions (Sahabah) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Some people gave the priority to 'Uthman and kept silent and considered 'Ali to be the fourth. However, some people preferred 'Ali. And some remained neutral. But the people of the Sunnah settled on preferring 'Uthman, even though this matter - the matter of 'Uthman and 'Ali - is not of the fundamentals. The majority of the people of the Sunnah do not consider disagreeing in this matter as being misguidance. Rather, it is in the matter of the "Question of the Caliphate" where they consider the disagreeing person to be misguided. Ahl as-Sunnah believe that the Caliph after the Messenger of Allah (peace be upon him) is Abu Bakr; then 'Umar; then 'Uthman, then 'Ali, and that whoever contests the Caliphate of any one of these Imams is indeed more lost than an domestic donkey.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَقَدَّمَ قَوْمٌ عُثْمَانَ: وَسَكَتُوا، أَوْ رَبَّعُوا بِعَلِيّ، وَقَدَم قَوْمٌ عَلِيًّا، وَقَوْمٌ تَوَقَّفُوا. لَكِنِ اسْتَقَرَّ أَمْرُ أَهْلِ السُنَّةِ عَلَى تَقْدِيمِ عُثْمَانَ، ثُمَّ عَلِيِّ. وَإِنْ كَانَتْ هَذِهِ الْمَسْأَلَةُ- مَسْأَلَةُ عُثْمَانَ وَعَلِيّ - لَيْسَتْ مِنَ الأُصُولِ الَّتِي يُضَلَّلُ الْمُخَالِفُ فِيهَا عِنْدَ جُمْهُورِ أَهْلِ السُّنَّةِ. لَكِنِ الَّتِي يُضَلَّلُ فِيهَا: مَسْأَلَةُ الْخِلاَفَةِ، وَذَلِكَ أَنَّهُمْ يُوْمِنُونَ أَنَّ الْخَلِيفَةَ بَعْدَ رَسُولِ اللهِ صلى الله عليه وسلم : أَبُو بَكْرٍ، وَعُمَرُ، ثُمَّ عُثْمَانُ، ثُمَّ عَلِيٌّ. وَمَنْ طَعَنَ فِي خِلاَفَةِ أَحَدٍ مِنْ هَوَلاءٍ؛ فَهُوَ أَضَلُّ مِنْ حِمَارِ أَهْلِهِ.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>The Prophet’s Family (Ahl Al-Bait)</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Ahl as-Sunnah love the Prophet's family, give them support, and honour the Prophet's will in regard to them, as he said at Ghadir al-Khum. <span class="highlight blue">"I ask you by Allah to take care of my family I ask you by Allah to take care of my family."</span> (Muslim) He (peace be upon him) said to his uncle al-Abbas when he complained to him that some men of Quraysh resent Banu Hashim (the Prophet's clan): <span class="highlight blue">"By (Allah) in Whose Hands my soul is! They will never be believers until they love you for Allah and for the sake of my relationship to you."</span> (al-Tirmithi) The Prophet (peace be upon him) said: <span class="highlight blue">"Indeed, Allah chose the sons of Isma'il, and from them He chose Kinanah, and from Kinanah He chose Quraish, and from Quraish he chose Banu Hashim, and from Banu Hashim He chose me."</span> (Muslim)</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَيُحِبُّونَ أَهْلَ بَيْتِ رَسُولِ اللهِ صلى الله عليه وسلم ، وَيَتَوَلَّوْنَهُمْ، وَيَحْفَظُونَ فِيهِمْ وَصِيَةِ رَسُولِ اللهِ صلى الله عليه وسلم:
+        حَيْثُ قَالَ يَوْمَ غَدِيرِ خُمّ: <span class="highlight blue">((أُذَكِّرْكُمُ اللهَ فِي أَهْلِ بَيْتِي))</span>. وَقَالَ أَيْضًا لِلْعَبَّاسِ عَمِّه - وَقَدِ اشْتَكَى إِلَيْهِ أَنَّ بَعْضَ قُرَيْشٍ يَجْفُو
+        بَنِي هَاشِمِ- فَقَالَ: <span class="highlight blue">((وَالَّذِي نَفْسِي بِيَدِهِ؛ لاَ يُؤْمِنُونَ حَتَّى يُحِبُوكُمْ؛ للهِ وَلِقَرَابَتِي))</span>. وَقَالَ: <span class="highlight blue">((إِنَّ اللهَ اصْطَفَى بَنِي إِسْمَاعِيلَ،
+        وَاصْطَفَى مِنْ بَنِي إسْمَاعِيلَ كِنَانَةً، وَاصْطَفَى مِنْ كِنَانَةَ قُرَيْشًا، وَاصْطَفَى مِنْ قُرَيْشٍ بَنِي هَاشِمٍ، وَاصْطَفَانِي مِنْ بَنِي هَاشِمِ))</span>.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>The Prophet’s Wives ('Ummahat Al-Mu'minin)</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Ahl as-Sunnah have allegiance (love) to the wives of the Messenger of Allah (peace be upon him), the Mothers of the Believers. They believe that they will be his wives in the Hereafter, especially Khadijah (may Allah be pleased with her) the mother of most of his children, and the first person to believe in him and give him support and he respected her very highly. as-Siddiqah [A'ishah], the daughter of as-Siddiq [Abu Bakr] (may Allah be pleased with her and her father), of whom the Prophet (peace be upon him) said: <span class="highlight blue">"A'ishah's superiority over women is like the superiority of ath-Tharid (a dish of sopped bread, meat and broth) over the rest of the food."</span> (Bukhari and Muslim)</p>
+      <p>Ahl as-Sunnah forsake the Rawafid doctrine, those who hate the Prophet's Companions and revile them. They also forsake the Nawasib doctrine those who harm the Prophet's Family verbally or actually. Ahl as - Sunnah refrain from speaking about what happened between the Sahabah of disagreement, they say: part of the Traditions (ahadith) which are narrated about their faults are untrue, and some of them added to or omitted from, or distorted; the part of them which is true, they (sahabah) are excused from, because either they expressed their personal opinion and were right, or they expressed their personal opinion and were wrong.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَيَتَوَلَّوْنَ أَزْوَاجَ رَسُولِ اللهِ صلى الله عليه وسلم أُمَّهَاتِ الْمُؤْمِنِينَ، وَيُؤْمِنُونَ بَأَنَّهُنَّ أَزْوَاجُهُ فِي الآخِرَةِ: خُصُوصًا خَدِيجَةَ رَضِيَ اللهُ عَنْهَا أُمَّ أَكْثَرِ أَوْلاَدِهِ، وَأَوَلَ مَنْ آمَنَ بِهِ وَعَاضَدَهُ عَلَى أَمْرِه، وَكَانَ لَهَا مِنْهُ الْمَنْزِلَةُ الْعَالِيَةُ. وَالصِدِيقَةَ بِنْتَ الصِّدِّيقِ رَضِيَ الله عَنْهَا، الَّتِي قَالَ فِيهَا النَّبِيُّ صلى الله عليه وسلم : <span class="highlight blue">((فَضْلُ عَائِشَةَ عَلَى النِّسَاءِ كَفَضْلِ الشَّرِيدِ عَلَى سَائِرِ الطَّعَامِ)).</span></p>
+      <p style="margin: 4em"> </p>
+      <p>وَيَتَبَرَّؤُونَ مِنْ طَرِيقَةِ الرَّوَافِضِ الَّذِينَ يُبْغِضُونَ الصَّحَابَةَ وَيَسُبُونَهُمْ. وَطَرِيقَةِ النَّوَاصِبِ الَّذِينَ يُؤْذُونَ أَهْلَ الْبَيْتِ بِقَوْلٍ أَوْ عَمَلٍ. وَيُمْسِكُونَ عَمَّا شَجَرَ بَيْنَ الصَّحَابَةِ، وَيَقُولُونَ: إِنَّ هَذِهِ الآثَارَ الْمَرْوِيَّةَ فِي مَسَاوِيهِمْ مِنْهَا مَا هُوَ كَذِبٌ، وَمَنْهَا مَا قَدْ زِيدَ فِيهِ وَنُقِصَ وَغُيِّرَ عَنْ وَجْهِهِ، وَالصَّحِيحُ مِنْهُ هُمْ فِيهِ مَعْذُورُونَ: إِمَّا مُجْتَهِدُونَ مُصِيبُونَ، وَإِمَّا مُجْتَهِدُونَ مُخْطِئُونَ. </p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Prophet’s Wives ('Ummahat Al-Mu'minin) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Ahl as-Sunnah do not think that each of the Sahabah is infallible of committing major sins or minor sins, but that they are capable of committing offences in general. Nevertheless, to them belongs priority in accepting Islam and in doing good deeds which qualify them for forgiveness of what they may have committed, to the extent that their offences are forgiven. The same offences will not be forgiven of those who come after them because they (sahabah) have the virtue of good deeds which erase the bad deeds, a virtue that the generations after them do not have. It has been confirmed by the saying of the Messenger of Allah (peace be upon him): <span class="highlight blue">"That they are the best of all generations,"</span> (al-Bukhari and Muslim) and: <span class="highlight blue">"That the pint of charity any one of them might have given is better than a pile of gold the size of Mount 'Uhud if it is given by anyone who comes after them"</span> (al-Bukhari and Muslim). Moreover, if anyone of them (Sahabah) committed any act of offence, without doubt he repented from it, or he did good deeds which wiped away that offence, or he has been forgiven for the virtue of accepting Islam from its start or by intercession of Muhammad (peace be upon him) since they are deserving most his intercession, or a calamity inflicted upon him in this world which covered for that offence.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p> وَهُم مَعَ ذَلِكَ لاَ يَعْتَقِدُونَ أَنَّ كُلَّ وَاحِدٍ مِنَ الصَّحَابَةِ مَعْصُومٌ عَنْ كَبَائِرِ الإِثْمِ وَصَغَائِرِهِ؛ بَلْ يَجُوزُ عَلَيْهِمُ الذُّنُوبُ فِي الْجُمْلَةِ. وَلَهُم مِنَ السَّوَابِقِ وَالْفَضَائِلِ مَا يُوجِبُ مَغْفِرَةَ مَا يَصْدُرُ مِنْهُمْ - إِنْ صَدَرَ-، حَتَّى إِنَّهُمْ يُغْفَرُ لَهُم مِنَ السَّيَّاتِ مَا لاَ يُغْفَرُ لِمَنْ بَعْدَهُمْ؛ لأَنَّ لَهُم مِنَ الْحَسَنَاتِ الَّتِي تَمْحُو السَّيِّئَّاتِ مَا لَيْسَ لِمَنْ بَعْدَهُمْ. وَقَدْ ثَبَتَ بِقَوْلِ رَسُولِ اللهِ صلى الله عليه وسلم <span class="highlight blue">أَنَّهُمْ خَيْرُ الْقُرُونِ، وَأَنَّ الْمُدَّ مِنْ أَحَدِهِمْ إذَا تَصَدَّقَ بِهِ كَانَ أَفْضَلَ مِنْ جَبَلِ أُحُدِ ذَهَبًا مِمَّن بَعْدَهُمْ</span>. ثُمَّ إِذَا كَانَ قَدْ صَدَرَ مِنْ أَحَدِهِمْ ذَنْبٌ؛ فَيَكُونُ قَدْ تَابَ مِنْهُ، أَوْ أَتَى بَحَسَنَاتٍ تَمْحُوهُ، أَو غُفِرَ لَه؛ بِفَضْلٍ سَابِقَتِهِ، أَوْ بِشَفَاعَةٍ مُحَمَّدٍ صلى الله عليه وسلم الَّذِي هُمْ أَحَقُّ النَّاسِ بِشَفَاعَتِهِ، أَوْ ابْتُلِيَ بِبَلآءٍ فِي الدُّنْيَا كُفِّرَ بِهِ عَنْهُ.</p>
+      
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>The Prophet’s Wives ('Ummahat Al-Mu'minin) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>If this is the case in actual offences, what about matters in which they were mujtahids (independent reasoning to reach a legal decision)? If they were correct in their ijtihad they will receive double reward and if they were wrong they will receive one reward (for ijtihad) and the mistake is forgiven for them. Furthermore, the objectionable amount of their deeds is negligible in comparison to their virtues; belief in Allah and His Messenger, Jihad in His Path, Hijrah (emigration) from Makkah to al-Madinah, support for the Prophet and the religion, valuable knowledge and the good deeds. Whoever studies the life of the Sahabah objectively, with insight and with what Allah bestowed upon them of virtues, will no doubt discover that they are the best of all people after the Prophet (peace be upon him), that there never was and never will be their like and that indeed they are the best of the generations of the 'Ummah which is in itself the best of all nations and the most honourable in the eyes of Allah , The Exalted.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَإِذَا كَانَ هَذَا فِي الذُّنُوبِ الْمُحَقَّقَةِ؛ فَكَيْفَ الأُمُورُ الَّتِي كَانُوا فِيهَا مُجْتَهِدِينَ: إنْ أَصَابُوا؛ فَلَهُمْ أَجْرَانٍ، وَإِنْ أَخْطَؤُوا؛ فَلَهُمْ أَجْرٌ وَاحِدٌ، وَالْخَطَأ مغْفُورٌ. ثُمَّ إِنَّ الْقَدْرَ الَّذِي يُنْكَرُ مِنْ فِعْلِ بَعْضِهِمْ قَلِيلٌ نَزْرٌ مَغْفُورٌ فِي جَنْبِ فَضَائِلِ الْقَوْمِ وَمَحَاسِنِهِمْ؛ مِنَ الإِيمَانِ بِاللهِ، وَرَسُولِهِ، وَالْجِهَادِ فِي سَبِلِهِ، وَالْهِجْرَةِ، وَالنُّصْرَةِ، وَالْعِلْمِ النَّافِعِ، وَالْعَمَلِ الصَّالِحِ. وَمَن نَظَرَ فِي سِيرَةِ الْقَوْمِ بِعِلْمٍ وَبَصِيرَةٍ، وَمَا مَنَّ اللهُ عَلَيْهِم بِهِ مِنَ الْفَضَائِلِ؛ عَلِمَ يَقِينًا أَنَّهُمْ خِيْرُ الْخَلْقِ بَعْدَ الأَنْبِيَاءِ؛ لاَكَانَ وَلَا يَكُونُ مِثْلُهُمْ، وَأَنَّهُمُ الصَّفْوَةُ مِنْ قُرُونِ هَذِهِ الأُمَّةِ الَّتِي هِيَ خَيْرُ الأُمَمِ وَأَكْرَمُهَا عَلَى اللهِ.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page-break"></div>
+
+<h2>The Miracles of the Saints (Karamat Al-Awliya')</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Among the fundamentals of the people of the Sunnah is the belief in the miracles of the righteous people (Karamat al - Awliya): Allah created supernatural acts through them in aspects of knowledge, revelations (Mukashafat), types of ability and effects. This is known of previous nations (salaf) in Surat al-Kahf and in other chapters and is known of the early men of this 'Ummah amongst the Sahabah and the Tabi'un and amongst the rest of the generations of this "Ummah. It will be with them to the Day of Resurrection.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَمِنْ أُصّولِ أَهْلِ السُّنَّةِ: التَّصْدِيقُ بِكَرَامَاتَ الأَوْلِيَاءِ وَمَا يُجْرِي اللهُ عَلَى أَيْدِيهِم مِنْ خَوَارِقِ الْعَادَاتِ فِي أَنْوَاعِ الْعُلُومِ وَالْمُكَاشَفَاتِ وَأَنْوَاعِ الْقُدْرَةِ وَالتَّأْثِيرَاتِ، كالْمَأْثُورِ عَنْ سَالِفِ الأُمَمِ فِي سُورَةِ الْكَهْفِ وَغَيْرِهَا، وَعَنْ صَدْرٍ هَذِهِ الأُمَّةِ مِنَ الصَّحَابَةِ وَالتَّابِعِينَ وَسَائِرِ قُرُونِ الأُمَّةِ، وَهِيَ مَوْجُودَةٌ فِيهَا إِلَى يَوْمِ الَقِيَامَةِ.</p>
+    </div>
+  </div>
+</div>
+
+<h2>The Path of People of the Sunnah (Ahl As-Sunnah Wal-Jama'ah)</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>The path of the people of the Sunnah and the Jama'ah is following the Prophet's Tradition
+        (Sunnah) both inwardly and outwardly, and following the footsteps of the early
+        Muslims, both the Emigrants (Muhajirun) and the Helpers (Ansar), and following the
+        Prophet's recommendation: "Hold on to my Sunnah and the Sunnah of the Rightly Guided
+        Caliphs after me. Hold on to it firmly. And beware of heretical innovations (bida')
+        because each heretical innovation (bid'ah) is a falsehood and each falsehood is a
+        deviation from the right path" (Abu Dawud, Tirmidhi and Ibn Majah).</p>
+      
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَصْلٌ: ثُمَّ مِنْ طَرِيقَةِ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ اتِّبَاعُ آثَارِ رَسُولِ اللهِ صلى الله عليه وسلم بَاطِنًا وَظَاهِرًا، وَاتِّبَاعُ سَبِيلِ السَّابِقِينَ الأَوَّلِينَ مِنَ الْمُهَاجرِينَ وَالأَنْصَارِ، وَاتِبَاعُ وَصِيَّةِ رَسُولِ اللهِ صلى الله عليه وسلم، حَيثُ قَالَ: <span class="highlight blue">((عَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيْينَ مِنْ بَعْدِي، تَمَسَكُوا بِهَا، وَعَضُّوا عَلَيْهَا بِالنَّوَاجِذِ، وَإِيَّاكُمْ وَمُحْدَثَاتِ الأُمُورِ؛ فَإِنَّ كُلَّ بِدْعَةٍ ضَلالَةٌ)).</span></p>
+    </div>
+  </div>
+</div>
+
+<h2>The Path of People of the Sunnah (Ahl As-Sunnah Wal-Jama'ah) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>The people of the Sunnah know that the most truthful words are Allah's Words over the words of all people, and they put the guidance of Muhammad (peace be upon him) ahead of the guidance of all people. Because of all this they are called the People of the Book and the Sunnah (ahlul-kitab wa-sunnah). They are called the people of the community (Ahlul - Jama'ah) because community means unity and its opposite is disunity. The term Jama'ah became a name for the unified people themselves. al-ljma' (consensus) is the third pillar on which people depend for knowledge ('ilm) and actions (din). By these three pillars (Qur'an, Sunnah, and ljma') is measured all that people follow of inward or outward words and acts which have any relation to din (eman) and to the established ijma' of the righteous ancestors (salaf al-salih) since after them the disagreement increased, and the 'Ummah dispersed.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>وَيَعْلَمُونَ أَنَّ أَصْدَقَ الْكَلامِ كَلامُ اللهِ، وَخَيْرَ الْهَدْيِ هَدْيُ مُحَمَّدِ صلى الله عليه وسلم ، وَيُؤْثِرُونَ كَلاَمَ اللهِ عَلَى غَيْرِهِ مِنْ كَلامِ أَصْنَافِ النَّاسِ، وَيُقَدِمُونَ هَدْيَ مُحَمَّدٍ صلى الله عليه وسلم عَلَى هَدْيِ كُلِّ أَحَدٍ. وَلِهَذَا سُمُّوا أَهْلَ الْكِتَابِ وَالسُّنَّةِ، وَسُمُّوا أَهْلَ الْجَمَاعَةِ؛ لأَنَّ الْجَمَاعَةَ هِيَ الاِجْتِمَاعُ، وَضِدُّهَا الْفُرْقَةُ، وَإِنْ كَانَ لَفْظُ الْجَمَاعَةِ قَدْ صَارَ اسْمًا لِنَفْسِ الْقَوْمِ الْمُجْتَمِعِينَ وَالإِجِمَاعُ هُوَ الأَصْلُ الثَّالِثُ الَّذِي يُعْتَمَدُ عَلَيْهِ فِي الْعِلْمِ وَالدينِ. وَهُمْ يَزِنُونَ بِهَذِه الأُصُولِ الثَّلاثَةِ جَمِيعَ مَا عَلَيْهِ النَّاسُ مِنْ أَقْوَالٍ وَأَعْمَالٍ بَاطِنَةٍ أَوْ ظَاهِرَةٍ مِمَّا لَهُ تَعَلُّقٌ بِالدِّينِ. وَالإِجْمَاعُ الَّذِي يَنْضَبِطُ هُوَ مَا كَانَ عَلَيْهِ السَّلَفُ الصَّالِحُ؛ إِذْ بَعْدَهُمْ كَثُرَ الاخْتِلاَف، وَانْتَشَرَ فِي الأُمَّةِ.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Belief of Ahlul-Sunnah in Issues of Rulings (Ahkam)</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Based on these fundamentals, they command good deeds and forbid evil deeds in accordance with what the Shari'ah ordains. They believe in performing Hajj (pilgrimage) and Jihad (struggle for the cause of Allah), in attending Friday communal prayers (Jum'ah) and the Eid with the leaders, be they pious or wicked, and in observing the community prayers (Jama'ah). They believe (yadeenuna) in advising the 'Ummah, and they hold firm belief in the Prophet's saying: <span class="highlight blue">"A believer is for a believer just as all the parts of an edifice support each other"</span> (Bukhari and Muslim) and the Prophet (peace be upon him) interlinked his fingers while saying this. They hold firm to the saying of [the Prophet] (peace be upon him): <span class="highlight blue">"The example of the believers in their affection and compassion and benevolence is like the body; If one part of it becomes ill the whole body comes to its aid with fever and sleeplessness"</span> (Bukhari and Muslim).</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>فَصْلٌ: ثُمَّ هُم مَعَ هَذِهِ الأُصُولِ يَأْمُرُونَ بِالْمَعْرُوفِ، وَيَنْهَونَ عَنِ الْمُنْكَرِ عَلَى مَا تُوجِبُهُ الشَّرِيعَةُ: وَيَرَوْنَ إِقَامَةَ الْحَجِّ وَالْجِهَادِ وَالْجُمَعِ وَالأَعْيَادِ مَعَ الأُمَرَاءِ أَبْرَارًا كَانُوا أَوْ فُجَّارًا، وَيُحَافِظُونَ عَلَى الْجَمَاعَاتِ وَيَدِينُونَ بِالنَّصِيحَةِ للأَمَّةِ، وَيَعْتَقْدُونَ مَعْنَى قَوْلِهِ صلى الله عليه وسلم : <span class="highlight blue">((الْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ الْمَرْصُوصِ؛ يَشُدُّ بَعْضَهُ بَعْضًا))</span>، وَشَبَّكَ بَيْنَ أَصَابِعِهِ، وَقَوْلِهِ صلى الله عليه وسلم : <span class="highlight blue">((مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ كَمَثَلِ الْجَسَدِ؛ إِذَا اشْتَكَى مِنْهُ عُضْوٌ؛ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بُالْحُمَّى وَالسَّهَرِ))</span>.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Belief of Ahlul-Sunnah in Issues of Rulings (Ahkam) cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Ahl as - Sunnah enjoin on other people to persevere when calamity strikes, are thankful in the time of life's ease and are accepting in the fulfilment of Allah's Irreversible Decree. They call on people to practice noble manners and good deeds, and to indoctrinate themselves with the Prophet's saying: <span class="highlight blue">"The most complete believer in faith, is the one with the best manners"</span> (at-Tirmidhi). Ahl as-Sunnah urge people to mend the relations with those who have broken with them, to give to those who have deprived them, and to forgive those who have done injustice to them. They order people to keep piety, to be good to other relatives, to be good neighbours, to treat orphans, wayfarers and the poor kindly and to be gentle and humane to the slave. They forbid bragging, arrogance and transgression. They prevent people from feeling superior over others, rightly or wrongly. They urge people to have lofty manners and prohibit them from pursuing trifles. All that they say or do of the above, or of other than it, in all of it they follow the Book (The Qur'an) and the Sunnah. Their "path" is the religion of Islam, for which Allah sent Muhammad (peace be upon him).</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p> وَيَأْمُرُونَ بِالصَّبْرِ عِنْدَ الْبَلاءِ، وَالشُّكْرِ عِنْدَ الرَّخَاءِ وَالرِّضَا بِمُرِّ الْقَضَاءِ. وَيَدْعُونَ إِلَى مَكَارِمِ الأَخْلاقِ، وَمَحَاسِنِ الأَعْمَالِ، وَيَعْتَقِدُونَ مَعْنَى قَوْلِهِ صلى الله عليه وسلم : <span class="highlight blue">((أَكْمَلُ الْمُؤْمِنِينَ إِيمَانًا أَحْسَنُهُمْ خُلْقًا))</span>. وَيَنْدُبُونَ إِلَى أَنْ تَصِلَ مَنْ قَطَعَكَ، وَتُعْطِيَ مَنْ حَرَمَكَ، وَتَعْفُوَ عَمَّنْ ظَلَمَكَ. وَيَأْمُرُونَ بِبِرِّ الْوَالِدَيْنِ، وَصِلَةِ الأَرْحَامِ، وَحُسْنِ الْجِوَارِ، وَالإِحْسِانِ إلَى الْيَتَامَى وَالْمَسَاكِينِ وَابْنِ السَّبِيلِ، وَالرِّفْقِ بِالْمَمْلُوكِ. وَيَنْهَوْنَ عَنِ الْفَخْرِ، وَالْخُيَلاءِ، وَالْبَغْيِ، وَالاسْتِطَالَةِ عَلَى الْخَلْقِ بِحَقّ أَوْ بِغَيْرِ حَقّ. وَيَأْمُرُونَ بِمَعَالِي الأَخْلاقِ، وَيَنْهَوْنَ عَنْ سَفْسَافِهَا. وَكُلُّ مَا يَقُولُونَهُ وَيَفْعَلُونَهُ مِنْ هَذَا وَغَيْرِهِ؛ فَإِنَّمَا هُمْ فِيهِ مُتَّبِعُونَ لِلْكِتَابِ وَالسُّنَّةِ، وَطَرِيقَتُهُمْ هِيَ دِينُ الإسْلاَمِ الَّذِي بَعَثَ اللهُ بِهِ مُحَمَّدًا صلى اللّه عليه وسلم.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Virtue of Ahlul Sunnah Over All Sects</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Ahl as - Sunnah enjoin on other people to persevere when calamity strikes, are thankful in the time of life's ease and are accepting in the fulfilment of Allah's Irreversible Decree. They call on people to practice noble manners and good deeds, and to indoctrinate themselves with the Prophet's saying: <span class="highlight blue">"The most complete believer in faith, is the one with the best manners"</span> (at-Tirmidhi). Ahl as-Sunnah urge people to mend the relations with those who have broken with them, to give to those who have deprived them, and to forgive those who have done injustice to them. They order people to keep piety, to be good to other relatives, to be good neighbours, to treat orphans, wayfarers and the poor kindly and to be gentle and humane to the slave. They forbid bragging, arrogance and transgression. They prevent people from feeling superior over others, rightly or wrongly. They urge people to have lofty manners and prohibit them from pursuing trifles. All that they say or do of the above, or of other than it, in all of it they follow the Book (The Qur'an) and the Sunnah. Their "path" is the religion of Islam, for which Allah sent Muhammad (peace be upon him).</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>لَكِنْ لَمَّا أَخْبَرَ النَّبِيُّ صلى الله عليه وسلم أَنَّ أُمَّتُهُ سَتَفْتَرِقُ عَلَى ثَلاثٍ وَسَبْعِينَ فِرْقَةً؛ كُلُّهَا فِي النَّار؛ إلاَّ وَاحِدَةً، وَهِيَ الْجَمَاعَةُ. وَفِي حَدِيثٍ عَنْهُ أَنَّهُ قَالَ: <span class="highlight blue">((هُمْ مَنْ كَانَ عَلَى مِثْلِ مَا أَنَا عَلَيْهِ الْيَومَ وَأَصْحَابِي))</span>، صَارَ الْمُتَمَسَكُونَ بِالإِسْلامِ الْمَحْضِ الْخَالِصِ عَنِ الشَّوْبِ هُمُ أَهْلُ السُّنَّةِ وَالْجَمَاعَةِ. وَفِيهِمُ الصِّدِّيقُونَ، وَالشُّهَدَاءِ، وَالصَّالِحُونَ، وَمِنْهُمُ أَعْلامُ الْهُدَى، وَمَصَابِيحُ الدُّجَى، أُولو الْمَنَاقِبِ الْمَأْثُورَةِ، وَالْفَضَائِلِ الْمَذْكُورَةِ، وَفِيهِمُ الأَبْدَالُ، وَفِيهِمُ أَئِمَّةُ الدِّينِ، الَّذِينَ أَجْمَعَ الْمُسْلِمُونَ عَلَى هِدَايَتِهِمْ وَدِرَايَتِهِمْ، وَهُمُ الطَّائِفَةُ الْمَنْصُورَةُ الَّذِينَ قَالَ فِيهِمُ النَّبِيُّ صلى الله عليه وسلم: <span class="highlight blue">((لاَ تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي عَلَى الْحَقِّ مَنْصُورَةً، لا يَضُرُّهُم مَنْ خَالَفَهُمْ، وَلاَ مَنْ خَذَلَهُمْ؛ حَتَّى تَقُومَ السَّاعَةُ))</span>.</p>
+    </div>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>The Virtue of Ahlul Sunnah Over All Sects cont.</h2>
+<div class="container">
+  <div class="column english">
+    <div class="section">
+      <p>Thus, we ask Allah "to make us part of them, and not to let our hearts swerve after He has guided us and to bestow on us Mercy from Him. Indeed, He is, The Generous. Allah knows best. May Allah's many blessings and greetings be upon Muhammad, his family, and his companions.</p>
+    </div>
+  </div>
+  <div class="column arabic">
+    <div class="section">
+      <p>نَسْأَلُ اللهَ أَنْ يَجْعَلَنَا مِنْهُمْ وَأَنْ لاَ يُزِيغَ قُلُوبَنَا بَعْدَ إِذْ هَدَانَا، وَأَنْ يَهَبَ لَنَا مِن لَدُنْهُ رَحْمَةً إِنَّهُ هُوَ الوَهَّابُ. وَاللهُ أَعْلَمُ. وَصَلَّى اللهُ عَلَى مُحَمَّدٍ وَآلِهِ وَصَحْبِهِ وَسَلَّمَ تَسْلِيمًا كَثِيرًا.</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
