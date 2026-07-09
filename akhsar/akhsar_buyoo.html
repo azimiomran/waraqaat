@@ -1,0 +1,5649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hajj</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Scheherazade+New&display=swap"
+    rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #001c3d;
+      padding: 2em;
+      line-height: 1.6;
+      margin: 0;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background-image: url('https://i.pinimg.com/736x/69/a7/64/69a764e1c8097f60f691419355a5a22a.jpg');
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.25;
+    }
+
+    .title-page {
+      page-break-after: always;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--ink-strong);
+    }
+
+    .title-page h1 {
+      font-family: 'Scheherazade New', serif;
+      font-weight: 700;
+      font-size: clamp(7rem, 4vw, 3rem);
+      line-height: 1.35;
+      margin: 0 0 .5em 0;
+      color: var(--ink-strong);
+    }
+
+    .title-page p {
+      font-family: 'Scheherazade New', serif;
+      font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+      margin: .25rem 0 0 0;
+    }
+
+    .logo {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      width: 50px;
+      height: auto;
+      z-index: 1000;
+      opacity: 0.85;
+    }
+
+    .container {
+      display: flex;
+      gap: 2em;
+      padding: 0.5em 1em;
+      margin-bottom: 0.75em;
+    }
+
+    .column {
+      flex: 1;
+      padding: 1em;
+      border-radius: 8px;
+    }
+
+    .arabic {
+      direction: rtl;
+      font-family: 'Scheherazade New', serif;
+      font-size: 1.4em;
+      color: #002f6c;
+      background-color: #eaf2fc;
+      border: 1px solid #c8dff8;
+    }
+
+    .english {
+      font-weight: 500;
+      color: #002f6c;
+      background-color: #f5faff;
+      border: 1px solid #d0e5ff;
+    }
+
+    h1 {
+      text-align: center;
+      color: #001d44;
+      font-weight: 700;
+      font-size: 2.2em;
+      margin-bottom: 1.5em;
+    }
+
+    h2 {
+      color: #001d44;
+      font-size: 1.5em;
+      font-weight: 700;
+      margin-top: 1.5em;
+      margin-bottom: 0.6em;
+      border-bottom: 3px solid #4a7dc9;
+      padding-bottom: 0.3em;
+    }
+
+    h3 {
+      color: #003366;
+      font-size: 1.2em;
+      font-weight: 600;
+      margin-top: 1.2em;
+      margin-bottom: 0.5em;
+    }
+
+    h4 {
+      color: #004080;
+      font-size: 1.05em;
+      font-weight: 600;
+      margin-top: 1em;
+      margin-bottom: 0.4em;
+    }
+
+    .section {
+      margin-bottom: 0.5em;
+      padding-bottom: 0.5em;
+      border-bottom: 1px dashed #c5d9ed;
+    }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    ul {
+      margin-left: 1.5em;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    strong {
+      color: #001d44;
+      font-weight: 600;
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+
+    @media print {
+
+      body::before,
+      .logo {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="title-page">
+    <div>
+      <h1>كتاب أخصر المختصرات</h1>
+      <p style="font-size: 2em; margin-top: 2em;">(١٠٨٣ هـ) الإمام ابن بلبان الحنبلي</p>
+    </div>
+  </section>
+
+  <img class="logo" src="waraqaat.jpg" alt="Logo">
+
+  <section class="title-page">
+    <div>
+      <p style="font-size: 2em; margin-top: 2em;">كِتَابُ البَيْعِ وَسَائِرِ المُعَامَلَاتِ
+      </p>
+      <p style="font-size: 1em; margin-top: 1em;">Book of Sales and Other Transactions</p>
+    </div>
+  </section>
+
+  <h2>Book of Sales and Other Transactions</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.8em">
+        <p style="margin: 1.25em"> </p>
+        <p><strong>Formation of the Contract</strong></p>
+  <p>A contract is concluded (becomes legally binding) in two ways:</p>
+  <ol>
+    <li>
+      <strong>By Mutual Conduct (Mu'ātāh):</strong>
+      Handing over the goods and paying the price without a formal verbal exchange 
+      (e.g., buying a snack at a vending machine or grocery store).
+    </li>
+    <li>
+      <strong>By Offer and Acceptance:</strong>
+      A clear verbal or written agreement between the buyer and seller.
+    </li>
+  </ol>
+
+  <p><strong>The Seven Conditions for a Valid Sale</strong></p>
+  <p>For a sale to be legally valid, it must meet seven requirements (the text lists the first six here):</p>
+  
+  <ol>
+    <li>
+      <strong>Mutual Consent:</strong>
+      Both parties must agree to the deal freely, without coercion.
+    </li>
+    <li>
+      <strong>Legal Capacity:</strong>
+      The person making the deal must be "legally capable" 
+      (e.g., sane, of age, and not prohibited from managing their finances).
+    </li>
+    <li>
+      <strong>The Item Must Have Value:</strong>
+      The item being sold must be considered "wealth" (māl).
+      <p style="margin-left: 20px;">
+        <strong>Definition:</strong> Something that provides a permissible (lawful) benefit.
+      </p>
+    </li>
+    <li>
+      <strong>Ownership or Authorization:</strong>
+      The seller must either own the item or be officially authorized to sell it 
+      (like an agent or guardian).
+    </li>
+    <li>
+      <strong>Deliverability:</strong>
+      The seller must be physically and legally able to hand over the item 
+      (e.g., you cannot sell a bird currently flying in the sky).
+    </li>
+    <li>
+      <strong>Knowledge of the Item:</strong>
+      The item must be clearly known and defined to both parties to avoid uncertainty or deception.
+    </li>
+  </ol>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <p><strong>يَنْعَقِدُ:</strong></p>
+  <ol>
+    <li>بِمُعَاطَاةٍ.</li>
+    <li>وَبِإِيجَابٍ وَقَبُولٍ.</li>
+  </ol>
+
+  <p><strong>بِسَبْعَةِ شُرُوطٍ:</strong></p>
+  <ol>
+    <li>الرِّضَا مِنْهُمَا.</li>
+    <li>وَكَوْنُ عَاقِدٍ جَائِزَ التَّصَرُّفِ.</li>
+    <li>
+      وَكَوْنُ مَبِيعٍ مَالاً.
+      <p style="margin-right: 20px;"><strong>وَهُوَ:</strong> مَا فِيهِ مَنْفَعَةٌ مُبَاحَةٌ.</p>
+    </li>
+    <li>وَكَوْنُهُ مَمْلُوكاً لِبَائِعِهِ، أَوْ مَأْذُوناً لَهُ فِيهِ.</li>
+    <li>وَكَوْنُهُ مَقْدُوراً عَلَى تَسْلِيمِهِ.</li>
+    <li>وَكَوْنُهُ مَعْلُوماً لَهُمَا:</li>
+  </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Book of Sales and Other Transactions</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:1.0em">
+        <p style="margin: 1.25em"> </p>
+        <ul>
+          <li>By sighting.</li>
+          <li>Or a description sufficient for a Salam (forward) contract.</li>
+          <li><strong>[7] The price being known.</strong></li>
+          <li>It is not valid by "whatever the price settles at."</li>
+        </ul>
+      
+        <p><strong>And if he sells:</strong></p>
+        <ol>
+          <li>What is shared between him and another.</li>
+          <li>
+            Or his slave and the slave of another without permission, or a slave and a free man, or vinegar and wine.
+          </li>
+        </ol>
+      
+        <ul>
+          <li>
+            In a single deal: It is valid regarding his portion, his slave, and the vinegar by its share, and the buyer has the option.
+          </li>
+        </ul>
+      
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>بِرُؤْيَةٍ.</strong></li>
+          <li><strong>أَوْ صِفَةٍ تَكْفِي فِي السَّلَمِ.</strong></li>
+        </ul>
+      
+        <ol start="7">
+          <li>وَكَوْنُ ثَمَنٍ مَعْلُوماً.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>فَلَا يَصِحُّ بِمَا يَنْقَطِعُ بِهِ السِّعْرُ.</li>
+        </ul>
+      
+        <p><strong>وَإِنْ بَاعَ:</strong></p>
+        <ol>
+          <li>مُشَاعاً بَيْنَهُ وَبَيْنَ غَيْرِهِ.</li>
+          <li>
+            أَوْ عَبْدَهُ وَعَبْدَ غَيْرِهِ بِغَيْرِ إِذْنٍ، أَوْ عَبْداً وَحُرًّا، أَوْ خَلًّا وَخَمْراً.
+          </li>
+        </ol>
+      
+        <p style="margin-right: 20px;">
+          صَفْقَةً وَاحِدَةً: صَحَّ فِي نَصِيبِهِ وَعَبْدِهِ وَالخَلِّ بِقِسْطِهِ، وَلِمُشْتَرٍ الخِيَارُ.
+        </p>
+      
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Book of Sales and Other Transactions</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:1.0em">
+        <p style="margin: 1.25em"> </p>
+      
+        <p><strong>And it is not valid:</strong></p>
+        <ul>
+          <li>
+            Without necessity, sale or purchase from one obligated for Friday prayer after its second call.
+          </li>
+        </ul>
+      
+        <p>And all other contracts are valid.</p>
+      
+        <ul>
+          <li>Nor the sale of juice or grapes to one who takes it for wine, nor weapons during civil strife.</li>
+          <li>Nor a Muslim slave to a disbeliever who will not (automatically) be freed by him.</li>
+          <li>
+            It is prohibited and invalid: Selling over the sale of his brother, or buying over his purchase.
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section">
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَلَا يَصِحُّ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            بِلَا حَاجَةٍ بَيْعٌ وَلَا شِرَاءٌ مِمَّنْ تَلْزَمُهُ الجُمُعَةُ بَعْدَ نِدَائِهَا (١) الثَّانِي.
+          </li>
+        </ul>
+      
+        <p>وَتَصِحُّ سَائِرُ العُقُودِ.</p>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَلَا بَيْعُ عَصِيرٍ أَوْ عِنَبٍ لِمُتَّخِذِهِ خَمْراً، وَلَا سِلَاحٍ فِي فِتْنَةٍ.</li>
+          <li>وَلَا عَبْدٍ مُسْلِمٍ لِكَافِرٍ لَا يَعْتِقُ عَلَيْهِ.</li>
+          <li>
+            وَحَرُمَ وَلَمْ يَصِحَّ: بَيْعُهُ عَلَى بَيْعِ أَخِيهِ، وَشِرَاؤُهُ عَلَى شِرَائِهِ.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: Conditions in the sale</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.85em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>Conditions in a sale are of two types:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            <strong>Valid:</strong>
+            <ul>
+              <li>Like the condition of a pledge (collateral), a guarantor, or deferring the price.</li>
+              <li>
+                And the condition of a seller for a known benefit in the item sold; such as residing in the house for a month, 
+                or a buyer for the benefit of the seller; such as carrying firewood or chopping it.
+              </li>
+              <li>And if he combines two conditions: The sale becomes void.</li>
+            </ul>
+          </li>
+      
+          <li>
+            <strong>Invalid:</strong>
+      
+            <ul>
+              <li><strong>(A) That which voids it (the sale):</strong></li>
+            </ul>
+      
+            <ul style="margin-left: 20px;">
+              <li>Like the condition of another contract, such as a loan or otherwise.</li>
+              <li>
+                Or that which makes the sale contingent; such as: 
+                "I sell to you if you bring me such-and-such," or "if Zaid agrees."
+              </li>
+            </ul>
+      
+            <ul>
+              <li><strong>(B) And invalid but does not void it:</strong></li>
+            </ul>
+      
+            <ul style="margin-left: 20px;">
+              <li>Like the condition that there be "no loss."</li>
+              <li>
+                Or "whenever it sells (it is a deal), otherwise he returns it," and the like.
+              </li>
+            </ul>
+      
+          </li>
+
+        </ol>
+
+        <li>And if he stipulates a release from every unknown defect: He is not released (from liability).</li>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.85em">
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَالشُّرُوطُ فِي البَيْعِ ضَرْبَانِ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            <strong>صَحِيحٌ:</strong>
+            <ul style="list-style-type: none; padding-right: 20px;">
+              <li>كَشَرْطِ رَهْنٍ، وَضَامِنٍ، وَتَأْجِيلِ ثَمَنٍ.</li>
+              <li>
+                وَشَرْطِ بَائِعٍ نَفْعاً مَعْلُوماً فِي مَبِيعٍ؛ كَسُكْنَى الدَّارِ شَهْراً،
+                وَمُشْتَرٍ نَفْعَ بَائِعٍ؛ كَحَمْلِ حَطَبٍ أَوْ تَكْسِيرِهِ.
+              </li>
+              <li>وَإِنْ جَمَعَ بَيْنَ شَرْطَيْنِ: بَطَلَ البَيْعُ.</li>
+            </ul>
+          </li>
+      
+          <li>
+            <strong>وَفَاسِدٌ:</strong>
+      
+            <ul style="list-style-type: none; padding-right: 20px;">
+              <li><strong>(أ) يُبْطِلُهُ:</strong></li>
+            </ul>
+      
+            <ul style="list-style-type: none; padding-right: 40px;">
+              <li>كَشَرْطِ عَقْدٍ آخَرَ مِنْ قَرْضٍ وَغَيْرِهِ.</li>
+              <li>
+                أَوْ مَا يُعَلِّقُ البَيْعَ؛ كَـ: بِعْتُكَ إِنْ جِئْتَنِي بِكَذَا،
+                أَوْ رَضِيَ زَيْدٌ.
+              </li>
+            </ul>
+      
+            <ul style="list-style-type: none; padding-right: 20px;">
+              <li><strong>(ب) وَفَاسِدٌ لَا يُبْطِلُهُ:</strong></li>
+            </ul>
+      
+            <ul style="list-style-type: none; padding-right: 40px;">
+              <li>كَشَرْطِ أَنْ لَا خَسَارَةَ.</li>
+              <li>أَوْ مَتَى نَفَقَ وَإِلَّا رَدَّهُ، وَنَحْوِ ذَلِكَ.</li>
+            </ul>
+
+            <ul style="list-style-type: none; padding-right: 20px;">
+              <li>وَإِنْ شَرَطَ البَرَاءَةَ مِنْ كُلِّ عَيْبٍ مَجْهُولٍ: لَمْ يَبْرَأْ.</li>
+            </ul>
+      
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Chapter on Sales Options</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.85em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>And the option (to annul) is of seven types:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            <strong>Option of the session:</strong>
+            The two parties have the option as long as they have not separated with their bodies according to custom.
+          </li>
+      
+          <li>
+            <strong>Option of condition:</strong>
+            It is that they both—or one of them—stipulate it for a known duration.
+          </li>
+        </ol>
+      
+        <ul>
+          <li>It is prohibited as a ruse, and the sale is not valid.</li>
+          <li>Ownership transfers in both (options) to the buyer.</li>
+          <li>
+            However, disposal of the sold item and its price is prohibited and invalid during their duration, except:
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Manumission (freeing a slave) by the buyer absolutely.</li>
+          <li>
+            Or his (the buyer's) disposal of the sold item when the option belongs to him.
+          </li>
+        </ul>
+      
+        <ol start="3">
+          <li>
+            <strong>Option of lesion (unfair pricing) that exceeds the custom:</strong>
+            <ul>
+              <li>Due to Najsh (fake bidding to raise prices) or otherwise.</li>
+              <li>Not due to haste.</li>
+            </ul>
+          </li>
+        </ol>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.9em">
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَالخِيَارُ سَبْعَةُ أَقْسَامٍ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            <strong>خِيَارُ مَجْلِسٍ:</strong>
+            فَالمُتَبَايِعَانِ بِالخِيَارِ مَا لَمْ يَتَفَرَّقَا بِأَبْدَانِهِمَا عُرْفاً.
+          </li>
+      
+          <li>
+            <strong>وَخِيَارُ شَرْطٍ:</strong>
+            وَهُوَ أَنْ يَشْتَرِطَاهُ أَوْ أَحَدُهُمَا مُدَّةً مَعْلُومَةً.
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَحَرُمَ حِيلَةً، وَلَمْ يَصِحَّ البَيْعُ.</li>
+          <li>وَيَنْتَقِلُ المِلْكُ فِيهِمَا لِمُشْتَرٍ.</li>
+          <li>
+            لَكِنْ يَحْرُمُ وَلَا يَصِحُّ تَصَرُّفٌ فِي مَبِيعٍ وَعِوَضِهِ مُدَّتَهُمَا، إِلَّا:
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>عِتْقَ مُشْتَرٍ مُطْلَقاً.</li>
+          <li>وَإِلَّا تَصَرُّفَهُ فِي مَبِيعٍ، وَالخِيَارُ لَهُ.</li>
+        </ul>
+      
+        <ol start="3">
+          <li>
+            <strong>وَخِيَارُ غَبْنٍ يَخْرُجُ عَنِ العَادَةِ:</strong>
+            <ul style="list-style-type: none; padding-right: 20px;">
+              <li>لِنَجْشٍ، أَوْ غَيْرِهِ.</li>
+              <li>لَا لِاسْتِعْجَالٍ.</li>
+            </ul>
+          </li>
+        </ol>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Chapter on Sales Options</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.85em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            <strong>[4] Option of deception (fraudulent concealment) regarding what increases the price;</strong>
+            such as Tasriyah (leaving an animal unmilked to appear productive), and dyeing the hair of a slave-girl black.
+          </li>
+          <li>
+            The option of lesion (unfair pricing), defect, and deception: is on a relaxed (not immediate) basis, 
+            as long as no evidence of consent is found.
+          </li>
+          <li>
+            Except in Tasriyah: it is three days.
+          </li>
+          <li>
+            <strong>[5] Option of defect which decreases the value of the sold item;</strong>
+            such as sickness, and the loss of a limb, or its addition (an extra limb).
+          </li>
+          <li>
+            So if he becomes aware of the defect: he is given the choice between keeping it with an Arsh 
+            (compensation for the value difference), or returning it and taking the price.
+          </li>
+          <li>
+            And if the sold item is destroyed, or manumitted (freed) and the like: 
+            an Arsh (compensation) becomes mandatory.
+          </li>
+          <li>
+            And if it becomes defective while with him also: he is given the choice therein between taking an Arsh, 
+            or returning it while paying an Arsh (for the new defect) and taking its price.
+          </li>
+          <li>
+            And if they disagree as to whom the defect occurred with: then the word is the buyer's, with his oath.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:1.0em">
+        <ol start="4">
+          <li>
+            <strong>وَخِيَارُ تَدْلِيسٍ بِمَا يَزِيدُ بِهِ الثَّمَنُ:</strong>
+            <ul style="list-style-type: none; padding-right: 20px;">
+              <li>كَتَصْرِيَةٍ، وَتَسْوِيدِ شَعْرِ جَارِيَةٍ.</li>
+            </ul>
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَخِيَارُ غَبْنٍ، وَعَيْبٍ، وَتَدْلِيسٍ: عَلَى التَّرَاخِي، مَا لَمْ يُوجَدْ دَلِيلُ الرِّضَا.
+          </li>
+          <li>إِلَّا فِي تَصْرِيَةٍ فَثَلَاثَةُ أَيَّامٍ.</li>
+        </ul>
+      
+        <ol start="5">
+          <li>
+            <strong>وَخِيَارُ عَيْبٍ يَنْقُصُ قِيمَةَ المَبِيعِ:</strong>
+            <ul style="list-style-type: none; padding-right: 20px;">
+              <li>كَمَرَضٍ، وَفَقْدِ عُضْوٍ، وَزِيَادَتِهِ.</li>
+            </ul>
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            فَإِذَا عَلِمَ العَيْبَ: خُيِّرَ بَيْنَ إِمْسَاكٍ مَعَ أَرْشٍ، أَوْ رَدٍّ وَأَخْذِ ثَمَنٍ.
+          </li>
+          <li>
+            وَإِنْ تَلِفَ مَبِيعٌ، أَوْ أُعْتِقَ وَنَحْوُهُ: تَعَيَّنَ أَرْشٌ.
+          </li>
+          <li>
+            وَإِنْ تَعَيَّبَ عِنْدَهُ أَيْضاً: خُيِّرَ فِيهِ بَيْنَ أَخْذِ أَرْشٍ، وَرَدٍّ مَعَ دَفْعِ أَرْشٍ وَيَأْخُذُ ثَمَنَهُ.
+          </li>
+          <li>
+            وَإِنِ اخْتَلَفَا عِنْدَ مَنْ حَدَثَ العَيْبُ: فَقَوْلُ مُشْتَرٍ بِيَمِينِهِ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Chapter on Sales Options</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.75em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>[6] Option of informing of the price:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Whenever it appears (the price) was more.</li>
+          <li>Or that he purchased it on credit (deferred).</li>
+          <li>Or from someone whose testimony for him is not accepted.</li>
+          <li>Or for more than its price as a ruse.</li>
+          <li>Or he sold a portion of it by its share (of the total cost).</li>
+        </ul>
+      
+        <ul>
+          <li>And he did not clarify that: then the buyer has the option.</li>
+        </ul>
+      
+        <ul>
+          <li><strong>[7] Option due to disagreement between the two parties:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            <strong>(A) If they disagree on the amount of the price, or the rent, and there is no evidence, or both have evidence:</strong>
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 40px;">
+          <li>The seller swears: "I did not sell it for such-and-such, I only sold it for such-and-such."</li>
+          <li>Then the buyer (swears): "I did not buy it for such-and-such, I only bought it for such-and-such."</li>
+          <li>And each has the right to annul if he does not agree to the statement of the other.</li>
+          <li>And after destruction (of the item): they both take an oath, and the buyer is liable for its value.</li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            <strong>(B) And if they disagree on a deadline, or a condition, and the like:</strong>
+            then the word is the word of the denier (the one negating it).
+          </li>
+          <li>
+            <strong>(C) Or (if they disagree on) the specific item sold, or its amount:</strong>
+            then the word is the seller's.
+          </li>
+        </ul>
+      
+        <p>
+          And it (the option) is established for a discrepancy in description, 
+          and the change of what was previously sighted.
+        </p>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.8em">
+        <ol start="6">
+          <li>
+            <strong>وَخِيَارُ تَخْبِيرِ ثَمَنٍ:</strong>
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>فَمَتَى بَانَ أَكْثَرَ.</li>
+          <li>أَوْ أَنَّهُ اشْتَرَاهُ مُؤَجَّلاً.</li>
+          <li>أَوْ مِمَّنْ لَا تُقْبَلُ شَهَادَتُهُ لَهُ.</li>
+          <li>أَوْ بِأَكْثَرَ مِنْ ثَمَنِهِ حِيلَةً.</li>
+          <li>أَوْ بَاعَ بَعْضَهُ بِقِسْطِهِ.</li>
+        </ul>
+      
+        <p>وَلَمْ يُبَيِّنْ ذَلِكَ؛ فَلِمُشْتَرٍ الخِيَارُ.</p>
+      
+        <ol start="7">
+          <li>
+            <strong>وَخِيَارٌ لِاخْتِلَافِ المُتَبَايِعَيْنِ:</strong>
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li><strong>(أ) فَإِذَا اخْتَلَفَا فِي قَدْرِ ثَمَنٍ، أَوْ أُجْرَةٍ، وَلَا بَيِّنَةَ، أَوْ لَهُمَا:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 40px;">
+          <li>حَلَفَ بَائِعٌ: مَا بِعْتُهُ بِكَذَا، وَإِنَّمَا بِعْتُهُ بِكَذَا.</li>
+          <li>ثُمَّ مُشْتَرٍ: مَا اشْتَرَيْتُهُ بِكَذَا، وَإِنَّمَا اشْتَرَيْتُهُ بِكَذَا.</li>
+          <li>وَلِكُلٍّ الفَسْخُ إِنْ لَمْ يَرْضَ بِقَوْلِ الآخَرِ.</li>
+          <li>وَبَعْدَ تَلَفٍ: يَتَحَالَفَانِ، وَيَغْرَمُ مُشْتَرٍ قِيمَتَهُ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li><strong>(ب) وَإِنِ اخْتَلَفَا فِي أَجَلٍ، أَوْ شَرْطٍ وَنَحْوِهِ: فَقَوْلُ نَافٍ.</strong></li>
+          <li><strong>(ت) أَوْ عَيْنِ مَبِيعٍ، أَوْ قَدْرِهِ: فَقَوْلُ بَائِعٍ.</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَيَثْبُتُ لِلخُلْفِ فِي الصِّفَةِ، وَتَغَيُّرِ مَا تَقَدَّمَتْ رُؤْيَتُهُ.</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: And whoever buys a measure or the like</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.9em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>And whoever purchases a measured item or its like:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>It becomes binding by the contract.</li>
+          <li>And his disposal of it is not valid before its taking possession (qabd).</li>
+        </ul>
+      
+        <ul>
+          <li><strong>Taking possession occurs for:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            What is sold by measure and its like: by that (measuring), with the presence of the buyer or his deputy, 
+            and its container is like his hand.
+          </li>
+          <li>A heap (of grain) and movables: by moving (them).</li>
+          <li>What is handled: by handling it.</li>
+          <li>And other than that: by vacating (giving access).</li>
+        </ul>
+      
+        <ul>
+          <li>And rescission (Iqālah) is an annulment.</li>
+          <li>It is recommended for the one who regrets (the deal).</li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.9em">
+        
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَمَنِ اشْتَرَى مَكِيلاً وَنَحْوَهُ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>لَزِمَ بِالعَقْدِ.</li>
+          <li>وَلَمْ يَصِحَّ تَصَرُّفُهُ فِيهِ قَبْلَ قَبْضِهِ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيَحْصُلُ قَبْضُ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            مَا بِيعَ بِكَيْلٍ وَنَحْوِهِ: بِذَلِكَ، مَعَ حُضُورِ مُشْتَرٍ أَوْ نَائِبِهِ، وَوِعَاؤُهُ كَيَدِهِ.
+          </li>
+          <li>وَصُبْرَةٍ وَمَنْقُولٍ: بِنَقْلٍ.</li>
+          <li>وَمَا يُتَنَاوَلُ: بِتَنَاوُلِهِ.</li>
+          <li>وَغَيْرِهِ: بِتَخْلِيَةٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَالإِقَالَةُ فَسْخٌ.</li>
+          <li>تُسَنُّ لِلنَّادِمِ.</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: Usury is of two types</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.75em">
+        <p style="margin: 1.25em"> </p>
+      
+      </strong></p>
+      <ol>
+        <li>Interest of surplus (Riba al-Fadl).</li>
+        <li>Interest of delay (Riba al-Nasiah).</li>
+      </ol>
+    
+      <ul>
+        <li>
+          <strong>Interest of surplus:</strong>
+          is prohibited in every measured and weighed item sold for its own kind with a disparity (in amount).
+        </li>
+        <li>Even if it is a small amount that cannot be [easily] measured.</li>
+      </ul>
+    
+      <ul>
+        <li><strong>And it is valid:</strong></li>
+      </ul>
+    
+      <ul style="margin-left: 20px;">
+        <li>With it (the same kind) being equal.</li>
+        <li>
+          And with other than it (different kinds) absolutely, with the condition of taking possession before separating.
+        </li>
+      </ul>
+    
+      <p>
+        Not (valid is selling) a measured item for its own kind by weight, nor the reverse.
+      </p>
+    
+      <ul>
+        <li>Except when their equality in the Sharia-defined measure is known.</li>
+      </ul>
+    
+      <ul>
+        <li>
+          <strong>Interest of delay:</strong>
+          is prohibited in what matches in the legal cause ('illah) of interest of surplus; 
+          such as a measured item for a measured item, and a weighed item for a weighed item, with delay.
+        </li>
+        <li>
+          Except if the price is one of the two currencies (gold or silver); then it is valid.
+        </li>
+      </ul>
+    
+      <ul>
+        <li><strong>And it is valid:</strong></li>
+      </ul>
+    
+      <ul style="margin-left: 20px;">
+        <li>Selling a measured item for a weighed item and the reverse, absolutely.</li>
+        <li>
+          And the exchange of gold for silver and the reverse; however, if the two exchangers separate, 
+          the contract becomes void regarding what was not possessed.
+        </li>
+      </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.8em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>الرِّبَا نَوْعَانِ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>رِبَا فَضْلٍ.</li>
+          <li>وَرِبَا نَسِيئَةٍ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            <strong>فَرِبَا الفَضْلِ:</strong>
+            يَحْرُمُ فِي كُلِّ مَكِيلٍ وَمَوْزُونٍ بِيعَ بِجِنْسِهِ مُتَفَاضِلاً.
+          </li>
+          <li>وَلَوْ يَسِيراً لَا يَتَأَتَّى.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيَصِحُّ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>بِهِ مُتَسَاوِياً.</li>
+          <li>وَبِغَيْرِهِ مُطْلَقاً، بِشَرْطِ قَبْضٍ قَبْلَ تَفَرُّقٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>لَا مَكِيلٍ بِجِنْسِهِ وَزْناً، وَلَا عَكْسُهُ.</li>
+          <li>إِلَّا إِذَا عُلِمَ تَسَاوِيهِمَا فِي المِعْيَارِ الشَّرْعِيِّ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            <strong>وَرِبَا النَّسِيئَةِ:</strong>
+            يَحْرُمُ فِيمَا اتَّفَقَا فِي عِلَّةِ رِبَا فَضْلٍ؛
+            كَمَكِيلٍ بِمَكِيلٍ، وَمَوْزُونٍ بِمَوْزُونٍ نَسَاءً.
+          </li>
+          <li>إِلَّا أَنْ يَكُونَ الثَّمَنُ أَحَدَ النَّقْدَيْنِ؛ فَيَصِحُّ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيَصِحُّ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>بَيْعُ مَكِيلٍ بِمَوْزُونٍ وَعَكْسُهُ مُطْلَقاً.</li>
+          <li>
+            وَصَرْفُ ذَهَبٍ بِفِضَّةٍ وَعَكْسُهُ، لَكِنْ إِذَا افْتَرَقَ مُتَصَارِفَانِ؛
+            بَطَلَ العَقْدُ فِيمَا لَمْ يُقْبَضْ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: If one sells a house, the sale is inclusive</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.8em">
+        <p style="margin: 1.25em"> </p>
+      
+        <p>
+          <li><strong>And if he sells a house, the sale includes:</strong></li>
+        </p>
+      
+        <ol>
+          <li>Its land.</li>
+          <li>Its structure.</li>
+          <li>
+            Its ceiling, a fixed door, and a ladder and shelf that are nailed down, and a buried jar.
+          </li>
+        </ol>
+      
+        <ul>
+          <li>Not a lock, a key, a bucket, a pulley, and their like.</li>
+        </ul>
+      
+        <ul>
+          <li><strong>Or (if he sells) land, it includes:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>Its plants (trees/shrubs).</li>
+          <li>Its buildings.</li>
+          <li>
+            Not crops, nor their seeds except by condition, and it (the sale) is valid despite ignorance of that.
+          </li>
+        </ol>
+      
+        <ul>
+          <li><strong>And regarding what is cut or picked repeatedly:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Its roots: belong to the buyer.</li>
+          <li>
+            A cutting and a picking currently visible: belong to the seller, unless the buyer stipulates it.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            And whoever sells palm trees whose pollen sacs have split: the fruit belongs to him (the seller), 
+            remaining until harvest, unless the buyer stipulates it.
+          </li>
+          <li>
+            And such is the ruling of trees containing visible fruit, or what has emerged from its blossom; 
+            such as apricots, or what has emerged from its sleeves (calyx/buds); such as roses and cotton.
+          </li>
+          <li>
+            And what is before that, and the leaves absolutely: belong to the buyer.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَإِذَا بَاعَ دَاراً شَمِلَ البَيْعُ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>أَرْضَهَا.</li>
+          <li>وَبِنَاءَهَا.</li>
+          <li>
+            وَسَقْفَهَا، وَبَاباً مَنْصُوباً، وَسُلَّماً وَرَفًّا مَسْمُورَيْنِ، وَخَابِيَةً مَدْفُونَةً.
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>لَا قُفْلاً، وَمِفْتَاحاً، وَدَلْواً، وَبَكْرَةً وَنَحْوَهَا.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>أَوْ أَرْضاً شَمِلَ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>غَرْسَهَا.</li>
+          <li>وَبِنَاءَهَا.</li>
+          <li>لَا زَرْعاً، وَبَذْرَهُ إِلَّا بِشَرْطٍ، وَيَصِحُّ مَعَ جَهْلِ ذَلِكَ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَمَا يُجَزُّ أَوْ يُلْقَطُ مِرَاراً:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>فَأُصُولُهُ: لِمُشْتَرٍ.</li>
+          <li>
+            وَجَزَّةٌ وَلَقْطَةٌ ظَاهِرَتَانِ: لِبَائِعٍ، مَا لَمْ يَشْرِطْهُ مُشْتَرٍ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَمَنْ بَاعَ نَخْلاً تَشَقَّقَ طَلْعُهُ: فَالثَّمَرُ لَهُ مُبَقًّى إِلَى جَدَادٍ، مَا لَمْ يَشْرِطْهُ مُشْتَرٍ.
+          </li>
+          <li>
+            وَكَذَا حُكْمُ شَجَرٍ فِيهِ ثَمَرٌ بادٍ، أَوْ ظَهَرَ مِنْ نَوْرِهِ؛ كَمِشْمِشٍ،
+            أَوْ خَرَجَ مِنْ أَكْمَامِهِ؛ كَوَرْدٍ وَقُطْنٍ.
+          </li>
+          <li>
+            وَمَا قَبْلَ ذَلِكَ، وَالوَرَقُ مُطْلَقاً: لِمُشْتَرٍ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: If one sells a house, the sale is inclusive (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.85em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            And it is not valid to sell fruit before the appearance of its ripening, 
+            nor crops before the hardening of their grain, to other than the owner of the trees or the land.
+          </li>
+          <li>
+            Except with the condition of immediate cutting, if it is of use, and is not shared (with others).
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            And likewise (the rule applies to) herbs and fresh fodder, and not cucumbers and their like, except:
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Picking by picking.</li>
+          <li>Or along with its roots.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            And if that which was stipulated to be cut is left (uncut): the sale becomes void 
+            by a non-negligible increase (in growth).
+          </li>
+          <li>
+            Except for wood, then it is not (void), and they both share in it (the increase).
+          </li>
+          <li>
+            And harvesting, gathering, and picking: are upon the buyer.
+          </li>
+          <li>
+            And upon the seller is watering, even if the trees/roots are harmed.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.9em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَلَا يَصِحُّ بَيْعُ ثَمَرٍ قَبْلَ بُدُوِّ صَلَاحِهِ، وَلَا زَرْعٍ قَبْلَ اشْتِدَادِ حَبِّهِ، 
+            لِغَيْرِ مَالِكِ أَصْلٍ أَوْ أَرْضِهِ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            إِلَّا بِشَرْطِ قَطْعٍ، إِنْ كَانَ مُنْتَفِعاً بِهِ، وَلَيْسَ مُشَاعاً.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَكَذَا بَقْلٌ وَرَطْبَةٌ، وَلَا قِثَّاءٍ وَنَحْوِهِ، إِلَّا:
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>لَقْطَةً لَقْطَةً.</li>
+          <li>أَوْ مَعَ أَصْلِهِ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنْ تُرِكَ مَا شُرِطَ قَطْعُهُ: بَطَلَ البَيْعُ بِزِيَادَةٍ غَيْرِ يَسِيرَةٍ.
+          </li>
+          <li>
+            إِلَّا الخَشَبَ فَلَا، وَيَشْتَرِكَانِ فِيهَا.
+          </li>
+          <li>
+            وَحَصَادٌ، وَلَقَاطٌ، وَجِدَادٌ: عَلَى مُشْتَرٍ.
+          </li>
+          <li>
+            وَعَلَى بَائِعٍ سَقْيٌ، وَلَوْ تَضَرَّرَ أَصْلٌ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: If one sells a house, the sale is inclusive (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.85em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            And what is destroyed—except for a small amount—by a natural calamity (heavenly blight): 
+            is upon the seller.
+          </li>
+          <li>As long as it was not sold along with its roots/trees.</li>
+          <li>Or that the taking (harvesting) was delayed beyond its custom.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            The ripening of some fruit of a tree: is ripening for all of its kind that is in the orchard.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>The ripening of fruit (is as follows):</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Date palms: that they turn red or yellow.</li>
+          <li>Grapes: that they become filled with sweet juice.</li>
+          <li>
+            The remaining fruits: the appearance of ripeness and being good for eating.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And the sale includes:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>A beast (animal): its bridle, its lead-rope, and its shoes.</li>
+          <li>
+            A slave: his clothing used for other than beautification (everyday clothes).
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.9em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      وَمَا تَلِفَ - سِوَى يَسِيرٍ - بِآفَةٍ سَمَاوِيَّةٍ؛ فَعَلَى بَائِعٍ.
+    </li>
+    <li>مَا لَمْ يُبَعْ مَعَ أَصْلٍ.</li>
+    <li>أَوْ يُؤَخَّرْ أَخْذٌ عَنْ عَادَتِهِ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      وَصَلَاحُ بَعْضِ ثَمَرَةِ شَجَرَةٍ: صَلَاحٌ لِجَمِيعِ نَوْعِهَا الَّذِي فِي البُسْتَانِ.
+    </li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>فَصَلَاحُ ثَمَرِ:</strong></li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>نَخْلٍ: أَنْ يَحْمَرَّ أَوْ يَصْفَرَّ.</li>
+    <li>وَعِنَبٍ: أَنْ يَتَمَوَّهَ بِالمَاءِ الحُلْوِ.</li>
+    <li>وَبَقِيَّةِ ثَمَرٍ: بُدُوُّ نُضْجٍ، وَطِيبُ أَكْلٍ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَيَشْمَلُ بَيْعُ:</strong></li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>دَابَّةٍ: عِذَارَهَا، وَمِقْوَدَهَا، وَنَعْلَهَا.</li>
+    <li>وَقِنٍّ: لِبَاسَهُ لِغَيْرِ جَمَالٍ.</li>
+  </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: A forward sale is valid under seven conditions</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.75em">
+        <p style="margin: 1.25em"> </p>
+      
+        <p><strong>And Salam (forward sale) is valid with seven conditions:</strong></p>
+
+  <ol>
+    <li>
+      That it be in what is possible to precisely define its attributes; 
+      such as a measured item and its like.
+    </li>
+    <li>
+      The mention of the genus (category), the type, and every description that usually causes the price to differ, 
+      and newness and oldness.
+    </li>
+    <li>The mention of its amount.</li>
+  </ol>
+
+  <ul>
+    <li>And it is not valid (to define) a measured item by weight, nor the reverse.</li>
+  </ul>
+
+  <ol start="4">
+    <li>The mention of a known term (deadline); such as a month.</li>
+    <li>That it (the item) is usually found at its place (of delivery).</li>
+  </ol>
+
+  <ul>
+    <li>
+      If it—or part of it—becomes unavailable: he waits, or he takes back his capital.
+    </li>
+  </ul>
+
+  <ol start="6">
+    <li>Possession of the price before separating.</li>
+    <li>And that he makes the forward delivery a liability (Dhimmah).</li>
+  </ol>
+
+  <ul>
+    <li>
+      So it is not valid for a specific existing item, nor the fruit of a specific tree.
+    </li>
+  </ul>
+
+  <p>
+    And fulfillment is obligatory at the place of the contract if it was not stipulated in another (place).
+  </p>
+
+  <ul>
+    <li><strong>And it is not valid:</strong></li>
+  </ul>
+
+  <ul style="margin-left: 20px;">
+    <li>Selling the Muslam-fih (the item ordered) before taking possession of it.</li>
+    <li>Nor a transfer of debt (Hawälah) with it, nor upon it.</li>
+    <li>Nor taking a pledge (collateral) or a guarantor for it.</li>
+    <li>Nor taking other than it in its place.</li>
+  </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيَصِحُّ السَّلَمُ بِسَبْعَةِ شُرُوطٍ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            أَنْ يَكُونَ فِيمَا يُمْكِنُ ضَبْطُ صِفَاتِهِ؛ كَمَكِيلٍ وَنَحْوِهِ.
+          </li>
+          <li>
+            وَذِكْرُ جِنْسٍ وَنَوْعٍ، وَكُلِّ وَصْفٍ يَخْتَلِفُ بِهِ الثَّمَنُ غَالِباً، وَحَدَاثَةٍ وَقِدَمٍ.
+          </li>
+          <li>وَذِكْرُ قَدْرِهِ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَلَا يَصِحُّ فِي مَكِيلٍ وَزْناً، وَعَكْسُهُ.</li>
+        </ul>
+      
+        <ol start="4">
+          <li>وَذِكْرُ أَجَلٍ مَعْلُومٍ؛ كَشَهْرٍ.</li>
+          <li>وَأَنْ يُوجَدَ غَالِباً فِي مَحِلِّهِ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            فَإِنْ تَعَذَّرَ أَوْ بَعْضُهُ: صَبَرَ، أَوْ أَخَذَ رَأْسَ مَالِهِ.
+          </li>
+        </ul>
+      
+        <ol start="6">
+          <li>وَقَبْضُ الثَّمَنِ قَبْلَ التَّفَرُّقِ.</li>
+          <li>وَأَنْ يُسْلِمَ فِي الذِّمَّةِ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            فَلَا يَصِحُّ فِي عَيْنٍ، وَلَا ثَمَرَةِ شَجَرَةٍ مُعَيَّنَةٍ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَيَجِبُ الوَفَاءُ مَوْضِعَ العَقْدِ إِنْ لَمْ يُشْرَطُ فِي غَيْرِهِ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَلَا يَصِحُّ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>بَيْعُ مُسْلَمٍ فِيهِ قَبْلَ قَبْضِهِ.</li>
+          <li>وَلَا الحَوَالَةُ بِهِ، وَلَا عَلَيْهِ.</li>
+          <li>وَلَا أَخْذُ رَهْنٍ وَكَفِيلٍ بِهِ.</li>
+          <li>وَلَا أَخْذُ غَيْرِهِ عَنْهُ.</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: On Lending</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.75em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            Everything that is valid to sell is valid to lend, except human beings.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And it is obligatory to return the like of:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Small coins (Fulus).</li>
+          <li>Measured and weighed items.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            If it (the like) is unavailable: then its value on the day it became unavailable, 
+            and the value of other than them (non-fungibles) on the day of taking possession.
+          </li>
+          <li>
+            And every condition that brings a benefit is prohibited.
+          </li>
+          <li>
+            And if he repays him with something of better quality, or gives him a gift after repayment 
+            without a prior condition: then there is no harm.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَكُلُّ مَا صَحَّ بَيْعُهُ صَحَّ قَرْضُهُ، إِلَّا بَنِي آدَمَ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيَجِبُ رَدُّ مِثْلِ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>فُلُوسٍ.</li>
+          <li>وَمَكِيلٍ وَمَوْزُونٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            فَإِنْ فُقِدَ: فَقِيمَتُهُ يَوْمَ فَقْدِهِ، وَقِيمَةُ غَيْرِهَا يَوْمَ قَبْضِهِ (١).
+          </li>
+          <li>
+            وَيَحْرُمُ كُلُّ شَرْطٍ يَجُرُّ نَفْعاً.
+          </li>
+          <li>
+            وَإِنْ وَفَّاهُ أَجْوَدَ (٢)، أَوْ أَهْدَى إِلَيْهِ هَدِيَّةً بَعْدَ وَفَاءٍ بِلَا شَرْطٍ: فَلَا بَأْسَ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: On Mortgaging</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.75em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            And everything that is permissible to sell is permissible to pledge (as collateral).
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>And likewise fruit and crops whose ripeness has not yet appeared.</li>
+          <li>And a slave without his child and their like.</li>
+        </ul>
+      
+        <ul>
+          <li>And it becomes binding upon the pledger by taking possession.</li>
+          <li>
+            And the disposal of either of them in it without the permission of the other is void.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            Except for the manumission (freeing) by the pledger, and its value is taken from him as a pledge.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>And it is a trust in the hand of the pledgee.</li>
+          <li>
+            And if he pledges to two (people) and pays off one of them, or two (people) pledge it to him 
+            and he receives (payment) from one of them: it is released regarding his share.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+    <li>وَكُلُّ مَا جَازَ بَيْعُهُ جَازَ رَهْنُهُ.</li>
+    <li>وَكَذَا ثَمَرٌ وَزَرْعٌ لَمْ يَبْدُ صَلَاحُهُمَا.</li>
+    <li>وَقِنٌّ دُونَ وَلَدِهِ وَنَحْوِهِ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>وَيَلْزَمُ فِي حَقِّ رَاهِنٍ بِقَبْضٍ.</li>
+    <li>
+      وَتَصَرُّفُ كُلٍّ مِنْهُمَا فِيهِ بِغَيْرِ إِذْنِ الآخَرِ: بَاطِلٌ.
+    </li>
+    <li>
+      إِلَّا عِتْقَ رَاهِنٍ، وَتُؤْخَذُ قِيمَتُهُ مِنْهُ رَهْناً.
+    </li>
+    <li>وَهُوَ أَمَانَةٌ فِي يَدِ مُرْتَهِنٍ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      وَإِنْ رَهَنَ عِنْدَ اثْنَيْنِ فَوَفَّى أَحَدَهُمَا، أَوْ رَهَنَاهُ فَاسْتَوْفَى مِنْ أَحَدِهِمَا:
+      انْفَكَّ فِي نَصِيبِهِ.
+    </li>
+  </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: On Mortgaging (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.75em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>And when the debt falls due and he (the debtor) refuses its repayment:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>If he had authorized the pledgee to sell it: he sells it.</li>
+          <li>Otherwise, he is compelled to repay, or to sell the pledge.</li>
+          <li>If he refuses: he is imprisoned or disciplined.</li>
+          <li>If he persists: a judge sells it and settles his debt.</li>
+          <li>An absent person is treated like one who refuses.</li>
+        </ul>
+      
+        <ul>
+          <li><strong>And if he stipulates:</strong></li>
+        </ul>
+      
+        <ol style="margin-left: 20px;">
+          <li>That it shall not be sold when the debt falls due.</li>
+          <li>
+            Or: "If he brings him his right (payment) at such a time (it is returned), 
+            otherwise the pledge belongs to him in exchange for the debt."
+          </li>
+        </ol>
+      
+        <ul>
+          <li>The condition is invalid.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            The pledgee has the right to ride what is ridden and milk what is milked 
+            in proportion to its maintenance costs, without permission.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And if he spends on it (its maintenance):</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            Without the permission of the pledger while it was possible (to ask): 
+            he cannot reclaim it.
+          </li>
+          <li>
+            Otherwise: he reclaims the lesser of what he spent and the standard maintenance cost, 
+            if he intended (to reclaim it).
+          </li>
+        </ul>
+      
+        <ul>
+          <li>Borrowed, leased, and deposited items: are treated like a pledge (in this regard).</li>
+          <li>
+            And if it (the property) fell into ruin and he rebuilt it: 
+            he reclaims his materials only.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَإِذَا حَلَّ الدَّيْنُ وَامْتَنَعَ مِنْ وَفَائِهِ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>فَإِنْ كَانَ أَذِنَ لِمُرْتَهِنٍ فِي بَيْعِهِ: بَاعَهُ.</li>
+          <li>وَإِلَّا أُجْبِرَ عَلَى الوَفَاءِ، أَوْ بَيْعِ الرَّهْنِ.</li>
+          <li>فَإِنْ أَبَى: حُبِسَ أَوْ عُزِّرَ.</li>
+          <li>فَإِنْ أَصَرَّ: بَاعَهُ حَاكِمٌ، وَوَفَّى دَيْنَهُ.</li>
+          <li>وَغَائِبٌ كَمُمْتَنِعٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَإِنْ شَرَطَ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>أَلَّا يُبَاعَ إِذَا حَلَّ الدَّيْنُ.</li>
+          <li>
+            أَوْ إِنْ جَاءَهُ بِحَقِّهِ فِي وَقْتِ كَذَا وَإِلَّا فَالرَّهْنُ لَهُ بِالدَّيْنِ (١).
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>لَمْ يَصِحَّ الشَّرْطُ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَلِمُرْتَهِنٍ أَنْ يَرْكَبَ مَا يُرْكَبُ، وَيَحْلُبَ مَا يُحْلَبُ بِقَدْرِ نَفَقَتِهِ بِلَا إِذْنٍ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَإِنْ أَنْفَقَ عَلَيْهِ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            بِلَا إِذْنِ رَاهِنٍ مَعَ إِمْكَانِهِ: لَمْ يَرْجِعْ.
+          </li>
+          <li>
+            وَإِلَّا: رَجَعَ بِالأَقَلِّ مِمَّا أَنْفَقَهُ وَنَفَقَةِ مِثْلِهِ إِنْ نَوَاهُ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَمُعَارٌ، وَمُؤجَرٌ، وَمُودَعٌ: كَرَهْنٍ.</li>
+          <li>
+            وَلَوْ خَرِبَ فَعَمَرَهُ: رَجَعَ بِآلَتِهِ فَقَطْ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Guarantee, Suretyship, and Assignment</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.75em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            The guarantee (Dhaman) of a legally competent person for what is owed or will be owed by another is valid.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Not for trusts (items held in trust), but rather for liability (transgression) regarding them.</li>
+          <li>Nor for Jizyah (tribute tax).</li>
+        </ul>
+      
+        <ul>
+          <li>Only the consent of the guarantor is stipulated (required).</li>
+          <li>
+            The claimant has the right to demand (payment) from whichever of them he wishes.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>Suretyship (Kafälah) is valid:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>For the physical presence (person) of one who owes a financial obligation.</li>
+          <li>And for every specific item whose guarantee is valid.</li>
+        </ul>
+      
+        <ul>
+          <li>Only the consent of the surety is stipulated.</li>
+        </ul>
+      
+        <ul>
+          <li><strong>If:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>He dies.</li>
+          <li>
+            Or the specific item is destroyed by an act of God before a demand is made.
+          </li>
+          <li>He is cleared (of liability).</li>
+        </ul>
+      
+        <ul>
+          <li><strong>Debt transfer (Hawälah) is permissible:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>Upon an established (fixed) debt.</li>
+          <li>
+            If the two debts match in kind, time, description, and amount.
+          </li>
+        </ol>
+      
+        <ul>
+          <li>
+            It is valid for five (owed) against five (claimed) out of ten, and vice versa.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>The consent of the following is required:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>The transferor (Muhil).</li>
+          <li>
+            The transferee (Muhtāl) if the transfer is to one who is not solvent (malī').
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+         <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      وَيَصِحُّ ضَمَانُ جَائِزِ التَّصَرُّفِ مَا وَجَبَ أَوْ سَيَجِبُ عَلَى غَيْرِهِ.
+    </li>
+    <li>لَا الأَمَانَاتِ، بَلِ التَّعَدِّي فِيهَا.</li>
+    <li>وَلَا جِزْيَةٍ.</li>
+    <li>وَشُرِطَ رِضَا ضَامِنٍ فَقَطْ.</li>
+    <li>وَلِرَبِّ حَقٍّ مُطَالَبَةُ مَنْ شَاءَ مِنْهُمَا.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَتَصِحُّ الكَفَالَةُ:</strong></li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>بِبَدَنِ مَنْ عَلَيْهِ حَقٌّ مَالِيٌّ.</li>
+    <li>وَبِكُلِّ عَيْنٍ يَصِحُّ ضَمَانُهَا.</li>
+    <li>وَشُرِطَ رِضَا كَفِيلٍ فَقَطْ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>فَإِنْ:</strong></li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>مَاتَ (١).</li>
+    <li>
+      أَوْ تَلِفَتِ العَيْنُ بِفِعْلِ اللهِ تَعَالَى قَبْلَ طَلَبٍ.
+    </li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>بَرِئَ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَتَجُوزُ الحَوَالَةُ:</strong></li>
+  </ul>
+
+  <ol>
+    <li>عَلَى دَيْنٍ مُسْتَقِرٍّ.</li>
+    <li>
+      إِنِ اتَّفَقَ الدَّيْنَانِ جِنْساً، وَوَقْتاً، وَوَصْفاً، وَقَدْراً.
+    </li>
+  </ol>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      وَتَصِحُّ بِخَمْسَةٍ عَلَى خَمْسَةٍ مِنْ عَشَرَةٍ، وَعَكْسُهُ.
+    </li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَيُعْتَبَرُ رِضَا:</strong></li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>مُحِيلٍ.</li>
+    <li>وَمُحْتَالٍ عَلَى غَيْرِ مَلِيءٍ.</li>
+  </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Reconciliation</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.75em">
+        <p style="margin: 1.25em"> </p>
+      
+        <p><strong>Reconciliation regarding property is of two categories:</strong></p>
+
+  <ol>
+    <li>
+      <strong>Based on admission (Al-Iqrār), and it is of two types:</strong>
+      
+      <ul>
+        <li>
+          <strong>[1] Reconciliation regarding the same genus (kind) of the right:</strong>
+          Such as admitting to a debt or a specific item, then [the claimant] waives or gifts a portion of it 
+          and takes the remainder. This is valid:
+        </li>
+      </ul>
+
+      <ol style="margin-left: 20px;">
+        <li>From one whose voluntary donation is valid.</li>
+        <li>Without the [specific] wording of "reconciliation."</li>
+        <li>Without a condition.</li>
+      </ol>
+
+      <ul>
+        <li>
+          <strong>[2] The second: regarding a different genus (kind):</strong>
+        </li>
+      </ul>
+
+      <ul style="margin-left: 20px;">
+        <li>If it is currency for currency: it is an exchange (Sarf).</li>
+        <li>And if it is goods for cash, or vice versa: it is a sale (Bay').</li>
+      </ul>
+
+    </li>
+
+    <li>
+      <strong>The second category: based on denial (Al-Inkār):</strong>
+      By [one party] making a claim against another, who then denies it or remains silent, and then reconciles with him.
+      This is valid, and it is:
+      
+      <ul>
+        <li>An exoneration (barā’) in the right of [the defendant].</li>
+        <li>And a sale (Bay') in the right of the claimant.</li>
+        <li>
+          And whoever knows himself to be lying: The reconciliation is void in his regard.
+        </li>
+      </ul>
+
+    </li>
+  </ol>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+          <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَالصُّلْحُ فِي الأَمْوَالِ قِسْمَانِ:</strong></li>
+  </ul>
+
+  <p><strong>أَحَدُهُمَا: عَلَى الإِقْرَارِ، وَهُوَ نَوْعَانِ:</strong></p>
+
+  <ol>
+    <li>
+      <strong>الصُّلْحُ عَلَى جِنْسِ الحَقِّ:</strong>
+      مِثْلُ أَنْ يُقِرَّ لَهُ بِدَيْنٍ أَوْ عَيْنٍ، فَيَضَعَ أَوْ يَهَبَ لَهُ البَعْضَ وَيَأْخُذَ البَاقِيَ:
+      فَيَصِحُّ:
+      <ul style="list-style-type: none; padding-right: 20px;">
+        <li>مِمَّنْ يَصِحُّ تَبَرُّعُهُ.</li>
+        <li>بِغَيْرِ لَفْظِ صُلْحٍ.</li>
+        <li>بِلَا شَرْطٍ.</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>الثَّانِي: عَلَى غَيْرِ جِنْسِهِ:</strong>
+      <ul style="list-style-type: none; padding-right: 20px;">
+        <li>فَإِنْ كَانَ بِأَثْمَانٍ عَنْ أَثْمَانٍ: فَصَرْفٌ.</li>
+        <li>وَبِعَرْضٍ عَنْ نَقْدٍ، وَعَكْسُهُ: فَبَيْعٌ.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <p><strong>القِسْمُ الثَّانِي: عَلَى الإِنْكَارِ:</strong></p>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      بِأَنْ يَدَّعِيَ عَلَيْهِ، فَيُنْكِرَ أَوْ يَسْكُتَ، ثُمَّ يُصَالِحَهُ:
+      فَيَصِحُّ، وَيَكُونُ:
+    </li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>إِبْرَاءً فِي حَقِّهِ.</li>
+    <li>وَبَيْعاً فِي حَقِّ مُدَّعٍ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      وَمَنْ عَلِمَ كَذِبَ نَفْسِهِ: فَالصُّلْحُ بَاطِلٌ فِي حَقِّهِ.
+    </li>
+  </ul>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on rulings with neighbors</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            If there occurs on his land, his wall, or in his airspace a branch of another's tree, 
+            or his [the neighbor's] upper room; it is mandatory:
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            To remove it, and he [the owner] is liable for what is destroyed by it after a request 
+            [to remove it].
+          </li>
+          <li>
+            If he refuses: he is not compelled regarding the branch, but he [the affected party] 
+            may bend it away.
+          </li>
+          <li>
+            If that is not possible: he has the right to cut it without a judicial ruling.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            It is permissible to open a door for passage in a through-way (public thoroughfare).
+          </li>
+          <li>
+            But not (permissible) to extend a balcony, a bridge-room, or a water-spout, except:
+          </li>
+        </ul>
+      
+        <ol style="margin-left: 20px;">
+          <li>With the permission of the authority (Imam).</li>
+          <li>With safety from harm.</li>
+        </ol>
+      
+        <ul>
+          <li>
+            Doing that in the property of a neighbor, or a shared path: is prohibited without the permission 
+            of the rightful party.
+          </li>
+          <li>
+            And likewise the placing of timber (beams), except:
+          </li>
+        </ul>
+      
+        <ol style="margin-left: 20px;">
+          <li>That roofing is not possible except with it.</li>
+          <li>And there is no harm.</li>
+        </ol>
+      
+        <ul>
+          <li>Then he [the neighbor] is compelled [to allow it].</li>
+          <li>A mosque is treated like a house (in these rulings).</li>
+          <li>
+            And if a partner in a wall or a ceiling that has collapsed requests his partner to build with him: 
+            he [the partner] is compelled.
+          </li>
+          <li>
+            Just as (he is compelled) for demolition out of fear of it falling.
+          </li>
+          <li>
+            And if he builds it with the intention of reimbursement: he may reclaim (the cost).
+          </li>
+          <li>
+            And likewise (the ruling applies to) a canal and its like.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِذَا حَصَلَ فِي أَرْضِهِ أَوْ جِدَارِهِ أَوْ هَوَائِهِ غُصْنُ شَجَرَةِ غَيْرِهِ، أَوْ غُرْفَتُهُ؛ لَزِمَ:
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>إِزَالَتُهُ، وَضَمِنَ مَا تَلِفَ بِهِ بَعْدَ طَلَبٍ.</li>
+          <li>فَإِنْ أَبَى: لَمْ يُجْبَرْ فِي الغُصْنِ، وَلَوَاهُ.</li>
+          <li>فَإِنْ لَمْ يُمْكِنْ: فَلَهُ قَطْعُهُ بِلَا حُكْمٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَيَجُوزُ فَتْحُ بَابٍ لِاسْتِطْرَاقٍ فِي دَرْبٍ (١) نَافِذٍ.
+          </li>
+          <li>
+            لَا إِخْرَاجُ جَنَاحٍ، وَسَابَاطٍ (١)، وَمِيزَابٍ (٢)، إِلَّا:
+          </li>
+        </ul>
+      
+        <ol>
+          <li>بِإِذْنِ إِمَامٍ.</li>
+          <li>مَعَ أَمْنِ الضَّرَرِ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَفِعْلُ ذَلِكَ فِي مِلْكِ جَارٍ، وَدَرْبٍ مُشْتَرَكٍ: حَرَامٌ بِلَا إِذْنِ مُسْتَحِقٍّ.
+          </li>
+          <li>
+            وَكَذَا وَضْعُ خَشَبٍ، إِلَّا:
+          </li>
+        </ul>
+      
+        <ol>
+          <li>أَلَّا يُمْكِنَ تَسْقِيفٌ إِلَّا بِهِ.</li>
+          <li>وَلَا ضَرَرَ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>فَيُجْبَرُ.</li>
+          <li>وَمَسْجِدٌ كَدَارٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنْ طَلَبَ شَرِيكٌ فِي حَائِطٍ أَوْ سَقْفٍ انْهَدَمَ شَرِيكَهُ لِلْبِنَاءِ مَعَهُ: أُجْبِرَ.
+          </li>
+          <li>كَنَقْضٍ خَوْفَ سُقُوطٍ.</li>
+          <li>
+            وَإِنْ بَنَاهُ بِنِيَّةِ الرُّجُوعِ: رَجَعَ.
+          </li>
+          <li>وَكَذَا نَهْرٌ (١) وَنَحْوُهُ.</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: one whose wealth does not cover what he owes</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            And whoever's wealth does not cover what he owes currently (immediately):
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            It is obligatory to place him under distraint (Hajr—legal restriction) upon the request of some of his creditors.
+          </li>
+          <li>And it is recommended to make it [the restriction] public.</li>
+          <li>His disposal of his property is not valid after the restriction.</li>
+          <li>
+            Nor is his admission [of debt] against it [the restricted property] valid; rather, it is against his liability (Dhimmah), 
+            so he is demanded [to pay] after the restriction is lifted.
+          </li>
+          <li>
+            And whoever hands over to him a specific asset while being ignorant of the restriction; he may take it back:
+          </li>
+        </ul>
+      
+        <ol style="margin-left: 40px;">
+          <li>If it is in its original state.</li>
+          <li>And its entire compensation (price) remains [unpaid/unsettled].</li>
+          <li>And no right of a third party has become attached to it.</li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            A judge sells his property and distributes it among his creditors.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            And whoever is unable to pay anything of his debt, or if it [the debt] is deferred: 
+            it is prohibited to demand it from him, to imprison him, and likewise to haunt (persistently follow) him.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>A deferred debt does not become due:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Because of bankruptcy.</li>
+          <li>
+            Nor because of death, if the heirs provide security:
+          </li>
+        </ul>
+      
+        <ol style="margin-left: 40px;">
+          <li>By a secured pledge (collateral).</li>
+          <li>Or a solvent guarantor.</li>
+        </ol>
+      
+        <ul>
+          <li>
+            And if a creditor appears after the distribution: he reclaims his share from the [other] creditors.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَمَنْ مَالُهُ لَا يَفِي بِمَا عَلَيْهِ حَالًّا:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>وَجَبَ الحَجْرُ عَلَيْهِ بِطَلَبِ بَعْضِ غُرَمَائِهِ.</li>
+          <li>وَسُنَّ إِظْهَارُهُ.</li>
+          <li>وَلَا يَنْفُذُ تَصَرُّفُهُ فِي مَالِهِ بَعْدَ الحَجْرِ.</li>
+          <li>
+            وَلَا إِقْرَارُهُ عَلَيْهِ، بَلْ فِي ذِمَّتِهِ، فَيُطَالَبُ بَعْدَ فَكِّ حَجْرٍ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَمَنْ سَلَّمَهُ عَيْنَ مَالٍ جَاهِلَ الحَجْرِ؛ أَخَذَهَا:
+          </li>
+        </ul>
+      
+        <ol>
+          <li>إِنْ كَانَتْ بِحَالِهَا.</li>
+          <li>وَعِوَضُهَا كُلُّهُ بَاقٍ.</li>
+          <li>وَلَمْ يَتَعَلَّقْ بِهَا حَقٌّ لِلْغَيْرِ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَيَبِيعُ حَاكِمٌ مَالَهُ، وَيَقْسِمُهُ عَلَى غُرَمَائِهِ.
+          </li>
+          <li>
+            وَمَنْ لَمْ يَقْدِرْ عَلَى وَفَاءِ شَيْءٍ مِنْ دَيْنِهِ، أَوْ هُوَ مُؤَجَّلٌ:
+            تَحْرُمُ مُطَالَبَتُهُ، وَحَبْسُهُ، وَكَذَا مُلَازَمَتُهُ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَلَا يَحِلُّ مُؤَجَّلٌ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>بِفَلَسٍ.</li>
+          <li>وَلَا بِمَوْتٍ إِنْ وَثَّقَ الوَرَثَةُ:</li>
+        </ul>
+      
+        <ol>
+          <li>بِرَهْنٍ مُحْرِزٍ.</li>
+          <li>أَوْ كَفِيلٍ مَلِيءٍ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنْ ظَهَرَ غَرِيمٌ بَعْدَ القِسْمَةِ: رَجَعَ عَلَى الغُرَمَاءِ بِقِسْطِهِ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Legal restrictions</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            Legal restriction (Hajr) is placed upon the minor, the insane, and the spendthrift: for their own benefit.
+          </li>
+          <li>
+            And whoever hands over his wealth to them, whether by contract or otherwise: 
+            he reclaims what remains, but not what was destroyed.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And they are liable for:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Criminal injury (torts).</li>
+          <li>The destruction of what was not handed over to them.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            And whoever reaches puberty while mature, or was insane then regained intellect and maturity:
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>The restriction is lifted from him without a [judicial] ruling.</li>
+          <li>And his wealth is given to him.</li>
+          <li>Never before that in any circumstance.</li>
+        </ul>
+      
+        <ul>
+          <li><strong>The puberty of a male is (reached by):</strong></li>
+        </ul>
+      
+        <ol>
+          <li>Emission (ejaculation).</li>
+          <li>Or completing fifteen years.</li>
+          <li>Or the growth of coarse hair around the pubes.</li>
+        </ol>
+      
+        <ul>
+          <li><strong>And a female (reaches it):</strong></li>
+        </ul>
+      
+        <ol>
+          <li>[1], [2], [3] by the same (from above).</li>
+          <li>And by menstruation.</li>
+        </ol>
+      
+        <ul>
+          <li>And her pregnancy is evidence of emission.</li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَيُحْجَرُ عَلَى الصَّغِيرِ، وَالمَجْنُونِ، وَالسَّفِيهِ: لِحَظِّهِمْ.
+          </li>
+          <li>
+            وَمَنْ دَفَعَ إِلَيْهِمْ مَالَهُ بِعَقْدٍ أَوْ لَا: رَجَعَ فِيمَا بَقِيَ، لَا مَا تَلِفَ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيَضْمَنُونَ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>جِنَايَةً.</li>
+          <li>وَإِتْلَافَ مَا لَمْ يُدْفَعْ إِلَيْهِمْ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَمَنْ بَلَغَ رَشِيداً، أَوْ مَجْنُوناً ثُمَّ عَقَلَ وَرَشَدَ:
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>انْفَكَّ الحَجْرُ عَنْهُ بِلَا حُكْمٍ.</li>
+          <li>وَأُعْطِيَ مَالَهُ.</li>
+          <li>لَا قَبْلَ ذَلِكَ بِحَالٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَبُلُوغُ ذَكَرٍ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>بِإِمْنَاءٍ.</li>
+          <li>أَوْ تَمَامِ خَمْسَ عَشْرَةَ سَنَةً.</li>
+          <li>أَوْ نَبَاتِ شَعْرٍ خَشِنٍ حَوْلَ قُبُلِهِ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَأُنْثَى:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>[١] [٢] [٣] بِذَلِكَ.</li>
+          <li>وَبِحَيْضٍ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَحَمْلُهَا دَلِيلُ إِمْنَاءٍ.</li>
+        </ul>
+      
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Legal restrictions (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        
+        <ul>
+          <li>
+            And his wealth is not handed to him until he is tested in what suits him, 
+            and his maturity is perceived.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>And the time for this [testing] is before puberty.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            <strong>Maturity (Rushd) here is:</strong> the sound management of wealth, such that:
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>He sells and buys and is not usually defrauded.</li>
+          <li>And he does not expend his wealth on what is prohibited or without benefit.</li>
+        </ul>
+      
+        <ul>
+          <li><strong>And their guardian during the state of restriction is:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>The father.</li>
+          <li>Then his executor.</li>
+          <li>Then the judge.</li>
+        </ol>
+      
+        <ul>
+          <li>And he (the guardian) does not act for them except in what is most beneficial.</li>
+          <li>
+            And his (the guardian's) word is accepted after the lifting of the restriction regarding:
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Benefit.</li>
+          <li>Necessity.</li>
+          <li>Destruction.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            But not regarding the handing over of wealth after maturity, except from a voluntary [unpaid] guardian.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And there attaches:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>The debt of an authorized [slave]: to the liability of the master.</li>
+          <li>
+            And the debt of others (unauthorized), the indemnity (arsh) for a slave's injury, 
+            and the values of his destroyed items: to his person (the slave himself).
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَلَا يُدْفَعُ إِلَيْهِ مَالُهُ حَتَّى يُخْتَبَرَ بِمَا يَلِيقُ بِهِ، وَيُؤْنَسَ رُشْدُهُ.
+          </li>
+          <li>وَمَحَلُّهُ قَبْلَ بُلُوغٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَالرُّشْدُ هُنَا:</strong> إِصْلَاحُ المَالِ، بِأَنْ:</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>يَبِيعَ وَيَشْتَرِيَ فَلَا يُغْبَنَ غَالِباً.</li>
+          <li>وَلَا يَبْذُلَ مَالَهُ فِي حَرَامٍ، وَغَيْرِ فَائِدَةٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَوَلِيُّهُمْ حَالَ الحَجْرِ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>الأَبُ.</li>
+          <li>ثُمَّ وَصِيُّهُ.</li>
+          <li>ثُمَّ الحَاكِمُ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَلَا يَتَصَرَّفُ لَهُمْ إِلَّا بِالأَحَظِّ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيُقْبَلُ قَوْلُهُ بَعْدَ فَكِّ حَجْرٍ فِي:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>مَنْفَعَةٍ.</li>
+          <li>وَضَرُورَةٍ.</li>
+          <li>وَتَلَفٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            لَا فِي دَفْعِ مَالٍ بَعْدَ رُشْدٍ، إِلَّا مِنْ مُتَبَرِّعٍ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيَتَعَلَّقُ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>دَيْنُ مَأْذُونٍ لَهُ: بِذِمَّةِ سَيِّدٍ.</li>
+          <li>
+            وَدَيْنُ غَيْرِهِ، وَأَرْشُ جِنَايَةِ قِنٍّ، وَقِيَمُ مُتْلَفَاتِهِ: بِرَقَبَتِهِ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Agency [Wakaala]</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        
+        <ul>
+          <li>Agency (Wakaalah) is valid: by every word indicating permission.</li>
+          <li>And its acceptance: by every word or action indicating it.</li>
+          <li>And it is stipulated: that both [parties] be legally competent.</li>
+          <li>
+            Whoever has the right of disposal in something, he has the right: 
+            to act as an agent or appoint an agent in it.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And it is valid in:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            Every right of a human being.
+            <ul style="margin-left: 20px;">
+              <li>Not in Zihār (injurious comparison), Liʿān (oath of condemnation), or oaths.</li>
+            </ul>
+          </li>
+      
+          <li>
+            And in every right of God that admits representation.
+          </li>
+        </ol>
+      
+        <ul>
+          <li>
+            It [agency], partnership, profit-sharing, sharecropping (of trees or land), deposits, and rewards: 
+            are revocable contracts; each party has the right to annul them.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            It is not valid without permission: for an agent to sell to himself, 
+            nor to buy from himself for his principal.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>And his child, his parent, and his contracted slave are treated like himself.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            If he sells for less than the fair market price, or buys for more than it: 
+            it is valid, but he is liable for the surplus or the deficiency.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>The agent for sale: delivers the item, but does not receive its price except by a supporting indicator (custom/context).</li>
+          <li>The agent for purchase: delivers the price.</li>
+          <li>The agent for litigation: does not receive [payment].</li>
+          <li>The agent for receiving [payment]: may litigate.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            The agent is a trustee (Amīn): he is not liable except through transgression or negligence.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَتَصِحُّ الوَكَالَةُ: بِكُلِّ قَوْلٍ يَدُلُّ عَلَى إِذْنٍ.</li>
+          <li>وَقَبُولُهَا: بِكُلِّ قَوْلٍ، أَوْ فِعْلٍ دَالٍّ عَلَيْهِ.</li>
+          <li>وَشُرِطَ: كَوْنُهُمَا جَائِزَيِ التَّصَرُّفِ.</li>
+          <li>
+            وَمَنْ لَهُ تَصَرُّفٌ فِي شَيْءٍ فَلَهُ: تَوَكُّلٌ، وَتَوْكِيلٌ فِيهِ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَتَصِحُّ فِي:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            كُلِّ حَقِّ آدَمِيٍّ.
+            <ul style="list-style-type: none; padding-right: 20px;">
+              <li>لَا ظِهَارٍ، وَلِعَانٍ، وَأَيْمَانٍ.</li>
+            </ul>
+          </li>
+      
+          <li>
+            وَفِي كُلِّ حَقٍّ لِلهِ تَدْخُلُهُ النِّيَابَةُ.
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَهِيَ، وَشَرِكَةٌ، وَمُضَارَبَةٌ، وَمُسَاقَاةٌ، وَمُزَارَعَةٌ، وَوَدِيعَةٌ، وَجُعَالَةٌ:
+            عُقُودٌ جَائِزَةٌ، لِكُلٍّ فَسْخُهَا.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَلَا يَصِحُّ بِلَا إِذْنٍ: بَيْعُ وَكِيلٍ لِنَفْسِهِ، وَلَا شِرَاؤُهُ مِنْهَا لِمُوَكِّلِهِ.
+          </li>
+          <li>وَوَلَدُهُ وَوَالِدُهُ وَمُكَاتَبُهُ؛ كَنَفْسِهِ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنْ بَاعَ بِدُونِ ثَمَنِ مِثْلٍ، أَوِ اشْتَرَى بِأَكْثَرَ مِنْهُ:
+            صَحَّ، وَضَمِنَ زِيَادَةً أَوْ نَقْصاً.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَوَكِيلُ مَبِيعٍ: يُسَلِّمُهُ، وَلَا يَقْبِضُ ثَمَنَهُ إِلَّا بِقَرِينَةٍ.
+          </li>
+          <li>وَيُسَلِّمُ وَكِيلُ الشِّرَاءِ الثَّمَنَ.</li>
+          <li>وَوَكِيلُ خُصُومَةٍ: لَا يَقْبِضُ.</li>
+          <li>وَقَبْضٍ يُخَاصِمُ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَالوَكِيلُ: أَمِينٌ، لَا يَضْمَنُ إِلَّا بِتَعَدٍّ أَوْ تَفْرِيطٍ.
+          </li>
+        </ul>
+      
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Agency [Wakaala] (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>And his word is accepted in:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>The denial of both (transgression and negligence).</li>
+          <li>The destruction [of the asset], verified by his oath.</li>
+          <li>
+            As is the claim of a voluntary agent to have returned the asset or its price to the principal.
+          </li>
+          <li>
+            But not [the claim of return] to his heirs, except with clear evidence.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيُقْبَلُ قَوْلُهُ فِي:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>نَفْيِهِمَا.</li>
+          <li>وَهَلَاكٍ بِيَمِينِهِ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            كَدَعْوَى مُتَبَرِّعٍ رَدَّ العَيْنِ أَوْ ثَمَنِهَا لِمُوَكِّلٍ.
+          </li>
+          <li>
+            لَا لِوَرَثَتِهِ إِلَّا بِبَيِّنَةٍ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Partnerships</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>Partnership is of five types:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            <strong>Inān Partnership:</strong>
+            It is where each of a number of legally competent persons provides a known amount of cash 
+            from his wealth, for all of them to work with, on the condition that he has a known proportional share of the profit.
+          </li>
+      
+          <li>
+            <strong>The Second: Muḍārabah (Profit-sharing):</strong>
+            It is giving a specific, known amount of wealth to one who trades with it, 
+            for a known proportional share of its profit.
+          </li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>If he enters into Muḍārabah for another [principal] and harms the first:</li>
+          <li>It is prohibited.</li>
+          <li>And he returns his share [of the second profit] to the [first] partnership.</li>
+          <li>
+            And if the capital or some of it is destroyed after disposal, or a loss occurs: 
+            it is compensated from the profit before distribution.
+          </li>
+        </ul>
+      
+        <ol start="3">
+          <li>
+            <strong>The Third: Wujūh (Reputation/Credit) Partnership:</strong>
+            It is that they partner in the profit of what they purchase on credit based on their reputations.
+          </li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>Each is the agent of the other and his surety (guarantor) for the price.</li>
+        </ul>
+      
+        <ol start="4">
+          <li>
+            <strong>The Fourth: Abdān (Labor) Partnership:</strong>
+            It is:
+          </li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            (a) That they partner in what they acquire with their bodies from permissible items; 
+            such as hunting and its like.
+          </li>
+          <li>
+            (b) Or they accept work obligations in their liability; such as tailoring.
+          </li>
+          <li>
+            Whatever one of them accepts: the work becomes binding upon both of them, 
+            and both may be demanded for it.
+          </li>
+          <li>
+            If one of them leaves the work, whether for an excuse or not: 
+            the earnings are still between them.
+          </li>
+          <li>
+            It is mandatory for the one who is excused or does not know the work: 
+            to appoint a substitute at the request of the partner.
+          </li>
+        </ul>
+      
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.7em">
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَالشَّرِكَةُ خَمْسَةُ أَضْرُبٍ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            <strong>شَرِكَةُ عِنَانٍ:</strong>
+            وَهِيَ أَنْ يُحْضِرَ كُلٌّ مِنْ عَدَدٍ جَائِزِ التَّصَرُّفِ مِنْ مَالِهِ نَقْداً مَعْلُوماً،
+            لِيَعْمَلَ فِيهِ كُلٌّ، عَلَى أَنَّ لَهُ مِنَ الرِّبْحِ جُزْءاً مُشَاعاً مَعْلُوماً.
+          </li>
+      
+          <li>
+            <strong>الثَّانِي: المُضَارَبَةُ:</strong>
+            وَهِيَ دَفْعُ مَالٍ مُعَيَّنٍ مَعْلُومٍ لِمَنْ يَتَّجِرُ فِيهِ،
+            بِجُزْءٍ مَعْلُومٍ مُشَاعٍ مِنْ رِبْحِهِ.
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>وَإِنْ ضَارَبَ لِآخَرَ فَأَضَرَّ الأَوَّلَ:</li>
+          <li>حَرُمَ.</li>
+          <li>وَرَدَّ حِصَّتَهُ فِي الشَّرِكَةِ.</li>
+          <li>
+            وَإِنْ تَلِفَ رَأْسُ المَالِ أَوْ بَعْضُهُ بَعْدَ تَصَرُّفٍ، أَوْ خَسِرَ:
+            جُبِرَ مِنْ رِبْحٍ قَبْلَ قِسْمَةٍ.
+          </li>
+        </ul>
+      
+        <ol start="3">
+          <li>
+            <strong>الثَّالِثُ: شَرِكَةُ الوُجُوهِ:</strong>
+            وَهِيَ أَنْ يَشْتَرِكَا فِي رِبْحِ مَا يَشْتَرِيَانِ فِي ذِمَمِهِمَا بِجَاهَيْهِمَا.
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>وَكُلٌّ وَكِيلُ الآخَرِ، وَكَفِيلُهُ بِالثَّمَنِ.</li>
+        </ul>
+      
+        <ol start="4">
+          <li>
+            <strong>الرَّابِعُ: شَرِكَةُ الأَبْدَانِ:</strong>
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            (أ) أَنْ يَشْتَرِكَا فِيمَا يَتَمَلَّكَانِ بِأَبْدَانِهِمَا مِنْ مُبَاحٍ؛
+            كَاصْطِيَادٍ وَنَحْوِهِ.
+          </li>
+          <li>
+            (ب) أَوْ يَتَقَبَّلَانِ فِي ذِمَمِهِمَا مِنْ عَمَلٍ؛ كَخِيَاطَةٍ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>فَمَا تَقَبَّلَهُ أَحَدُهُمَا: لَزِمَهُمَا عَمَلُهُ، وَطُولِبَا بِهِ.</li>
+          <li>
+            وَإِنْ تَرَكَ أَحَدُهُمَا العَمَلَ لِعُذْرٍ أَوْ لَا: فَالكَسْبُ بَيْنَهُمَا.
+          </li>
+          <li>
+            وَيَلْزَمُ مَنْ عُذِرَ أَوْ لَمْ يَعْرِفِ العَمَلَ: أَنْ يُقِيمَ مَقَامَهُ بِطَلَبِ شَرِيكٍ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Partnerships (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ol start="5">
+          <li>
+            <strong>The Fifth: Mufāwaḍah (Universal) Partnership:</strong>
+            It is:
+          </li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>(a) That each authorizes his companion in every financial disposal.</li>
+          <li>
+            (b) And they partner in everything that is established for them or against them; 
+            it is valid provided they do not include rare (unusual) earnings in it.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>All of them are revocable contracts.</li>
+          <li>There is no liability in them except through transgression or negligence.</li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+      
+        <ol start="5">
+          <li>
+            <strong>الخَامِسُ: شَرِكَةُ المُفَاوَضَةِ:</strong>
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            (أ) أَنْ يُفَوِّضَ كُلٌّ إِلَى صَاحِبِهِ كُلَّ تَصَرُّفٍ مَالِيٍّ.
+          </li>
+          <li>
+            (ب) وَيَشْتَرِكَا فِي كُلِّ مَا يَثْبُتُ لَهُمَا وَعَلَيْهِمَا،
+            فَتَصِحُّ، إِنْ لَمْ يُدْخِلَا فِيهَا كَسْباً نَادِراً.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَكُلُّهَا جَائِزَةٌ.</li>
+          <li>وَلَا ضَمَانَ فِيهَا إِلَّا بِتَعَدٍّ أَوْ تَفْرِيطٍ.</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on sharecropping</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>And Musāqāh (sharecropping of trees) is valid for:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>Trees that have edible fruit.</li>
+          <li>Existing fruit for a share of it.</li>
+          <li>
+            Trees that he plants and works on until they bear fruit.
+          </li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>[This is] for a share of the fruit, the trees, or both.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            If the owner annuls (the contract) before the appearance of fruit: 
+            the worker is entitled to his [fair] wage.
+          </li>
+          <li>
+            Or if the worker (annuls): he is entitled to nothing.
+          </li>
+          <li>
+            The fruit is owned: upon its appearance.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            The worker must complete the work if it [the contract] is annulled after that.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            Upon the worker: everything involving growth or improvement, harvesting, and its like.
+          </li>
+          <li>
+            Upon the owner of the source (trees): preservation and its like.
+          </li>
+          <li>
+            Upon both of them—in proportion to their shares: picking/harvesting.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And Muzāraʿah (sharecropping of land) is valid:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            For a known share of what the land produces, with the condition of:
+          </li>
+        </ul>
+      
+        <ol style="margin-left: 40px;">
+          <li>Knowledge of the seed and its amount.</li>
+          <li>That it (the seed) is provided by the owner of the land.</li>
+        </ol>
+      
+        <ul>
+          <li>And Allah knows best.</li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَتَصِحُّ المُسَاقَاةُ عَلَى:</strong></li>
+  </ul>
+
+  <ol>
+    <li>شَجَرٍ لَهُ ثَمَرٌ يُؤْكَلُ.</li>
+    <li>وَثَمَرَةٍ مَوْجُودَةٍ بِجُزْءٍ مِنْهَا.</li>
+    <li>
+      وَعَلَى شَجَرٍ يَغْرِسُهُ وَيَعْمَلُ عَلَيْهِ حَتَّى يُثْمِرَ،
+      بِجُزْءٍ مِنَ الثَّمَرَةِ أَوِ الشَّجَرِ أَوْ مِنْهُمَا.
+    </li>
+  </ol>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      فَإِنْ فَسَخَ مَالِكٌ قَبْلَ ظُهُورِ ثَمَرَةٍ: فَلِعَامِلٍ أُجْرَتُهُ.
+    </li>
+    <li>
+      أَوْ عَامِلٌ: فَلَا شَيْءَ لَهُ.
+    </li>
+    <li>
+      وَتُمْلَكُ الثَّمَرَةُ: بِظُهُورِهَا.
+    </li>
+    <li>
+      فَعَلَى عَامِلٍ تَمَامُ عَمَلٍ إِذَا فُسِخَتْ بَعْدَهُ.
+    </li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      وَعَلَى عَامِلٍ: كُلُّ مَا فِيهِ نُمُوٌّ أَوْ صَلَاحٌ، وَحَصَادٌ وَنَحْوُهُ.
+    </li>
+    <li>
+      وَعَلَى رَبِّ أَصْلٍ: حِفْظٌ وَنَحْوُهُ.
+    </li>
+    <li>
+      وَعَلَيْهِمَا -بِقَدْرِ حِصَّتَيْهِمَا-: جَدَادٌ.
+    </li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَتَصِحُّ المُزَارَعَةُ:</strong></li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>
+      بِجُزْءٍ مَعْلُومٍ مِمَّا يَخْرُجُ مِنَ الأَرْضِ، بِشَرْطِ:
+    </li>
+  </ul>
+
+  <ol>
+    <li>عِلْمِ بَذْرٍ وَقَدْرِهِ.</li>
+    <li>وَكَوْنِهِ مِنْ رَبِّ الأَرْضِ.</li>
+  </ol>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>وَاللهُ أَعْلَمُ.</li>
+  </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Leasing/Hiring [Ijarah]</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>And Ijārah (leasing/hiring) is valid with three conditions:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>Knowledge of the benefit (utility).</li>
+          <li>Its permissibility.</li>
+          <li>Knowledge of the wage (or rent).</li>
+        </ol>
+      
+        <ul>
+          <li>
+            Except for a laborer and a wet-nurse [hired] for their food and clothing.
+          </li>
+          <li>
+            And if one enters a bathhouse, or a ship, or gives his garment to a tailor or its like: 
+            it is valid, and he [the provider] is entitled to a fair wage (Ujrat al-Mithl).
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And it (Ijārah) is of two types:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li><strong>[A] The leasing of a specific asset ('Ayn), and it is stipulated:</strong></li>
+        </ul>
+      
+        <ol style="margin-left: 40px;">
+          <li>Knowledge of it (the asset).</li>
+          <li>The ability to deliver it.</li>
+          <li>
+            A contract—other than for a wet-nurse—upon its benefit (usage) rather than its parts (substance).
+          </li>
+          <li>Its inclusion of the benefit.</li>
+          <li>That it belongs to the lessor, or he is authorized regarding it.</li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li><strong>The leasing of a specific asset is of two categories:</strong></li>
+        </ul>
+      
+        <ol style="margin-left: 40px;">
+          <li>
+            For a known period, in which it is most likely to remain [in existence].
+          </li>
+          <li>
+            The second: for a known task; such as hiring an animal for riding or carrying [cargo] 
+            to a specific location.
+          </li>
+        </ol>
+      
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَتَصِحُّ الإِجَارَةُ بِثَلَاثَةِ شُرُوطٍ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>مَعْرِفَةُ مَنْفَعَةٍ.</li>
+          <li>وَإِبَاحَتُهَا.</li>
+          <li>وَمَعْرِفَةُ أُجْرَةٍ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>إِلَّا أَجِيراً وَظِئْراً بِطَعَامِهِمَا وَكِسْوَتِهِمَا.</li>
+          <li>
+            وَإِنْ دَخَلَ حَمَّاماً، أَوْ سَفِينَةً، أَوْ أَعْطَى ثَوْبَهُ خَيَّاطاً وَنَحْوَهُ:
+            صَحَّ، وَلَهُ أُجْرَةُ مِثْلٍ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَهِيَ ضَرْبَانِ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>[أ] إِجَارَةُ عَيْنٍ، وَشُرِطَ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>مَعْرِفَتُهَا.</li>
+          <li>وَقُدْرَةٌ عَلَى تَسْلِيمِهَا.</li>
+          <li>وَعَقْدٌ - فِي غَيْرِ ظِئْرٍ - عَلَى نَفْعِهَا دُونَ أَجْزَائِهَا.</li>
+          <li>وَاشْتِمَالُهَا عَلَى النَّفْعِ.</li>
+          <li>وَكَوْنُهَا لِمُؤْجِرٍ، أَوْ مَأْذُونًا لَهُ فِيهَا.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَإِجَارَةُ العَيْنِ قِسْمَانِ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            إِلَى أَمَدٍ مَعْلُومٍ، يَغْلِبُ عَلَى الظَّنِّ بَقَاؤُهَا فِيهِ.
+          </li>
+          <li>
+            الثَّانِي: لِعَمَلٍ مَعْلُومٍ؛ كَإِجَارَةِ دَابَّةٍ لِرُكُوبٍ أَوْ حَمْلٍ إِلَى مَوْضِعٍ مُعَيَّنٍ.
+          </li>
+        </ol>
+      
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Leasing/Hiring [Ijarah] (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            <strong>[B] The second type:</strong> a contract for a benefit as a liability (Dhimmah), 
+            regarding a specific or described item.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li><strong>It is stipulated:</strong></li>
+        </ul>
+      
+        <ol style="margin-left: 40px;">
+          <li>
+            Its estimation by a task or a period; such as building a house or tailoring.
+            <ul style="margin-left: 20px;">
+              <li>And it is stipulated: knowledge of that and its precision.</li>
+            </ul>
+          </li>
+          <li>That the hired person in it be a human being, legally competent.</li>
+          <li>
+            That the task is not one whose doer is exclusively required to be from the people of worship (devotional acts).
+          </li>
+        </ol>
+      
+        <ul>
+          <li>
+            And upon the lessor: everything established by custom and habit; 
+            such as the bridle of a mount, tying [loads], lifting, and unloading.
+          </li>
+          <li>
+            And upon the lessee: [providing] things like a litter, a canopy, 
+            and the clearing of things like a drain if he received it empty; 
+            and upon the lessor is to deliver it as such.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+      
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>[ب] الضَّرْبُ الثَّانِي:</strong> عَقْدٌ عَلَى مَنْفَعَةٍ فِي الذِّمَّةِ، فِي شَيْءٍ مُعَيَّنٍ أَوْ مَوْصُوفٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>فَيُشْتَرَطُ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            تَقْدِيرُهَا بِعَمَلٍ أَوْ مُدَّةٍ؛ كَبِنَاءِ دَارٍ، وَخِيَاطَةٍ،
+            وَشُرِطَ: مَعْرِفَةُ ذَلِكَ وَضَبْطُهُ.
+          </li>
+          <li>وَكَوْنُ أَجِيرٍ فِيهَا آدَمِيًّا، جَائِزَ التَّصَرُّفِ.</li>
+          <li>
+            وَكَوْنُ عَمَلٍ لَا يَخْتَصُّ فَاعِلُهُ أَنْ يَكُونَ مِنْ أَهْلِ القُرْبَةِ.
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَعَلَى مُؤْجِرٍ: كُلُّ مَا جَرَتْ بِهِ عَادَةٌ وَعُرْفٌ؛
+            كَزِمَامِ مَرْكُوبٍ، وَشَدٍّ، وَرَفْعٍ وَحَطٍّ.
+          </li>
+          <li>
+            وَعَلَى مُكْتَرٍ نَحْوُ: مَحْمِلٍ، وَمِظَلَّةٍ،
+            وَتَعْزِيلُ نَحْوِ بَالُوعَةٍ إِنْ تَسَلَّمَهَا فَارِغَةً،
+            وَعَلَى مُكْرٍ تَسْلِيمُهَا كَذَلِكَ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: and the lease is a binding contract</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>And it [the lease/hire contract] is a binding contract.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            If the lessee moves out (leaves) during the period without a [valid] excuse: 
+            then he is liable for the entire rent.
+          </li>
+          <li>
+            And if the owner moves him out (evicts him): 
+            then he [the owner] is entitled to nothing.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And it is annulled (terminated):</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>By the destruction of the subject matter of the contract.</li>
+          <li>By the death of the infant being nursed.</li>
+          <li>By the extraction of a tooth, or its healing, and its like.</li>
+        </ul>
+      
+        <ul>
+          <li><strong>The following are not liable:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>A private employee for what his hand committed by mistake.</li>
+          <li>
+            Nor the like of a cupper (barber), a doctor, or a veterinarian:
+          </li>
+        </ul>
+      
+        <ol style="margin-left: 40px;">
+          <li>[If] their skill is well-known.</li>
+          <li>
+            If a legally competent person, or the guardian of another, gave permission for it.
+          </li>
+          <li>And their hands did not commit a transgression (slip).</li>
+        </ol>
+      
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+      
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+    <li>وَهِيَ عَقْدٌ لَازِمٌ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      فَإِنْ تَحَوَّلَ مُسْتَأْجِرٌ فِي أَثْنَاءِ المُدَّةِ بِلَا عُذْرٍ:
+      فَعَلَيْهِ كُلُّ الأُجْرَةِ.
+    </li>
+    <li>
+      وَإِنْ حَوَّلَهُ مَالِكٌ: فَلَا شَيْءَ لَهُ.
+    </li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَتَنْفَسِخُ:</strong></li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>بِتَلَفِ مَعْقُودٍ عَلَيْهِ.</li>
+    <li>وَمَوْتِ مُرْتَضِعٍ.</li>
+    <li>وَانْقِلَاعِ ضِرْسٍ أَوْ بُرْئِهِ وَنَحْوِهِ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَلَا يَضْمَنُ:</strong></li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>أَجِيرٌ خَاصٌّ مَا جَنَتْ يَدُهُ خَطَأً.</li>
+    <li>
+      وَلَا نَحْوُ حَجَّامٍ، وَطَبِيبٍ، وَبَيْطَارٍ:
+    </li>
+  </ul>
+
+  <ol>
+    <li>عُرِفَ حِذْقُهُمْ.</li>
+    <li>إِنْ أَذِنَ فِيهِ مُكَلَّفٌ أَوْ وَلِيُّ غَيْرِهِ.</li>
+    <li>وَلَمْ تَجْنِ أَيْدِيهِمْ.</li>
+  </ol>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: and the lease is a binding contract (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            Nor a shepherd, as long as he does not transgress or act negligently.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            A shared (public) employee is liable for what was destroyed by his [direct] action.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            But not [for what was destroyed] from his place of safekeeping, 
+            and he is entitled to no wage [for that item].
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>The private employee:</strong> is one whose benefit (service) is estimated by time.</li>
+          <li><strong>The shared employee:</strong> [is estimated] by the task.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            The wage becomes due: upon [signing] the contract, as long as it is not deferred.
+          </li>
+          <li>
+            There is no liability upon the lessee, except through transgression or negligence.
+          </li>
+          <li>
+            And his word is the [accepted] word in the denial of both.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>وَلَا رَاعٍ مَا لَمْ يَتَعَدَّ أَوْ يُفَرِّطْ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      وَيَضْمَنُ مُشْتَرَكٌ مَا تَلِفَ بِفِعْلِهِ.
+    </li>
+    <li>
+      لَا مِنْ حِرْزِهِ، وَلَا أُجْرَةَ لَهُ.
+    </li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَالخَاصُّ:</strong> مَنْ قُدِّرَ نَفْعُهُ بِالزَّمَنِ.</li>
+    <li><strong>وَالمُشْتَرَكُ:</strong> بِالعَمَلِ.</li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      وَتَجِبُ الأُجْرَةُ: بِالعَقْدِ، مَا لَمْ تُؤَجَّلْ.
+    </li>
+    <li>
+      وَلَا ضَمَانَ عَلَى مُسْتَأْجِرٍ، إِلَّا بِتَعَدٍّ أَوْ تَفْرِيطٍ.
+    </li>
+    <li>
+      وَالقَوْلُ قَوْلُهُ فِي نَفْيِهِمَا.
+    </li>
+  </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on racing/competitions</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            Racing (competitions) is permissible on foot, [with] arrows, ships, javelins, and all [other] animals.
+          </li>
+          <li>
+            But not for a prize, except for camels, horses, and arrows.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And it is stipulated:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>Designation of the two mounts.</li>
+          <li>And their unity (being of the same kind).</li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>And designation of the archers.</li>
+        </ul>
+      
+        <ol start="3">
+          <li>And defining the distance.</li>
+          <li>And knowledge of the prize and its permissibility.</li>
+          <li>And avoiding the resemblance of gambling.</li>
+        </ol>
+      
+        <ul>
+          <li>And Allah knows best.</li>
+        </ul>
+      
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>
+      وَتَجُوزُ المُسَابَقَةُ عَلَى أَقْدَامٍ، وَسِهَامٍ، وَسُفُنٍ، وَمَزَارِيقَ، وَسَائِرِ حَيَوَانٍ.
+    </li>
+    <li>
+      لَا بِعِوَضٍ، إِلَّا عَلَى إِبِلٍ، وَخَيْلٍ، وَسِهَامٍ.
+    </li>
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li><strong>وَشُرِطَ:</strong></li>
+  </ul>
+
+  <ol>
+    <li>تَعْيِينُ مَرْكُوبَيْنِ.</li>
+    <li>وَاتِّحَادُهُمَا.</li>
+  </ol>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+    <li>وَتَعْيِينُ رُمَاةٍ.</li>
+  </ul>
+
+  <ol start="3">
+    <li>وَتَحْدِيدُ مَسَافَةٍ.</li>
+    <li>وَعِلْمُ عِوَضٍ، وَإِبَاحَتُهُ.</li>
+    <li>وَخُرُوجٌ عَنْ شِبْهِ قِمَارٍ.</li>
+  </ol>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+    <li>وَاللهُ أَعْلَمُ.</li>
+  </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Lending ('Ariyyah)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>Lending is a recommended act (Sunnah).</li>
+        </ul>
+      
+        <ul>
+          <li>
+            Everything that provides a permissible benefit while its substance remains: 
+            its lending is valid, except for:
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Sexual rights (intimacy).</li>
+          <li>A Muslim slave to a disbeliever.</li>
+          <li>Game (hunted prey) and its like to one in a state of Ihram.</li>
+          <li>A female slave or a beardless youth to one who is not trustworthy.</li>
+        </ul>
+      
+        <ul>
+          <li><strong>It [the borrowed item] is guaranteed (liable) in all cases:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>By the equivalent for fungible items.</li>
+          <li>By the value of non-fungible items on the day of its destruction.</li>
+        </ul>
+      
+        <ul>
+          <li><strong>Liability does not apply:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            If it was destroyed by usage in a customary manner; 
+            such as the wear (nap) of a towel.
+          </li>
+          <li>
+            Nor if it was an endowment (Waqf); such as books of knowledge, 
+            except through negligence.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>Upon him [the borrower] is the cost of its return.</li>
+          <li>
+            And if he gives a ride to a stranded person for the sake of Allah: 
+            he [the rider] is not liable.
+          </li>
+        </ul>
+      
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَالعَارِيَّةُ سُنَّةٌ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَكُلُّ مَا يُنْتَفَعُ بِهِ مَعَ بَقَاءِ عَيْنِهِ، نَفْعاً مُبَاحاً؛ تَصِحُّ إِعَارَتُهُ، إِلَّا:
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>البُضْعَ.</li>
+          <li>وَعَبْداً مُسْلِماً لِكَافِرٍ.</li>
+          <li>وَصَيْداً وَنَحْوَهُ لِمُحْرِمٍ.</li>
+          <li>وَأَمَةً وَأَمْرَدَ لِغَيْرِ مَأْمُونٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَتُضْمَنُ مُطْلَقاً:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>بِمِثْلِ مِثْلِيٍّ.</li>
+          <li>وَقِيمَةِ غَيْرِهِ يَوْمَ تَلَفٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>لَا:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            إِنْ تَلِفَتْ بِاسْتِعْمَالٍ بِمَعْرُوفٍ؛ كَخَمْلِ مِنْشَفَةٍ.
+          </li>
+          <li>
+            وَلَا إِنْ كَانَتْ وَقْفاً؛ كَكُتُبِ عِلْمٍ، إِلَّا بِتَفْرِيطٍ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَعَلَيْهِ مُؤْنَةُ رَدِّهَا.</li>
+          <li>وَإِنْ أَرْكَبَ مُنْقَطِعاً لِلهِ: لَمْ يَضْمَنْ.</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Usurption (ghasb)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>Usurpation is a major sin.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            Whoever usurps a dog that is [lawfully] kept, or the wine of a protected non-Muslim (Dhimmi) 
+            that is respected [under their law]: he must return them.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>But not the skin of a carcass (carrion).</li>
+          <li>
+            And the destruction of these three is without legal recourse 
+            (no compensation is due).
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            If he seizes a free Muslim: he is not liable for him (as property).
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>However, he is liable for the clothes and jewelry of a child.</li>
+          <li>
+            And if he uses him [the free person] by force or imprisons him: 
+            he must pay his [fair] wages, just like a slave (Qin).
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            It is mandatory for him to return the usurped item along with its increase.
+          </li>
+          <li>
+            If it decreases [in value] for reasons other than a change in market price: 
+            he must pay its indemnity (Arsh).
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>If he builds or plants [on usurped land], it is mandatory for him to:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Uproot (remove the structure/plants).</li>
+          <li>Pay the indemnity for the decrease [in land value].</li>
+          <li>Level the ground.</li>
+          <li>Pay the rent.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            If he usurps [capital] for trade, or [equipment] to hunt with: 
+            whatever is obtained through that belongs to the owner.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            And as for what he harvests with [a usurped tool]: 
+            he must pay its rent.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            If he mixes it [the usurped item] with something from which it cannot be distinguished, 
+            or dyes the garment: the two become partners in proportion to their ownership.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            And if the value decreases: he is liable [for the difference].
+          </li>
+        </ul>
+      
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَالغَصْبُ كَبِيرَةٌ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            فَمَنْ غَصَبَ كَلْباً يُقْتَنَى، أَوْ خَمْرَ ذِمِّيٍّ مُحْتَرَمَةً: رَدَّهُمَا.
+          </li>
+          <li>لَا جِلْدَ مَيْتَةٍ.</li>
+          <li>وَإِتْلَافُ الثَّلَاثَةِ: هَدَرٌ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنِ اسْتَوْلَى عَلَى حُرٍّ مُسْلِمٍ: لَمْ يَضْمَنْهُ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>بَلْ ثِيَابَ صَغِيرٍ وَحُلِيَّهُ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنِ اسْتَعْمَلَهُ كَرْهاً أَوْ حَبَسَهُ: فَعَلَيْهِ أُجْرَتُهُ؛ كَقِنٍّ.
+          </li>
+          <li>
+            وَيَلْزَمُهُ رَدُّ مَغْصُوبٍ بِزِيَادَتِهِ.
+          </li>
+          <li>
+            وَإِنْ نَقَصَ لِغَيْرِ تَغَيُّرِ سِعْرٍ: فَعَلَيْهِ أَرْشُهُ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَإِنْ بَنَى أَوْ غَرَسَ؛ لَزِمَهُ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>قَلْعٌ.</li>
+          <li>وَأَرْشُ نَقْصٍ.</li>
+          <li>وَتَسْوِيَةُ أَرْضٍ.</li>
+          <li>وَالأُجْرَةُ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَلَوْ غَصَبَ مَا اتَّجَرَ، أَوْ صَادَ بِهِ: 
+            فَمَهْمَا حَصَلَ بِذَلِكَ فَلِمَالِكِهِ.
+          </li>
+          <li>
+            وَمَا حَصَدَ بِهِ فَعَلَيْهِ أُجْرَتُهُ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنْ خَلَطَهُ بِمَا لَا يَتَمَيَّزُ، أَوْ صَبَغَ الثَّوْبَ:
+            فَهُمَا شَرِيكَانِ بِقَدْرِ مِلْكَيْهِمَا.
+          </li>
+          <li>
+            وَإِنْ نَقَصَتِ القِيمَةُ: ضَمِنَ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Liability (dhaman)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            Whoever buys land then plants or builds, and then [the land] is rightfully claimed 
+            (by its true owner) and those [additions] are uprooted: 
+            he reclaims from the seller what he incurred (the costs/losses).
+          </li>
+          <li>
+            If he feeds it (the usurped food) to someone who knows it is usurped: 
+            the eater is liable.
+          </li>
+          <li>
+            A fungible item (Mithlī) is compensated by its equivalent, 
+            and others by their value.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>It is prohibited for a usurper to dispose of the usurped item.</li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>No contract [made with it] is valid.</li>
+          <li>Nor is any act of worship [performed with or on it] valid.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            The word regarding a destroyed item, its amount, and its description: 
+            is his [the usurper's] word (under oath).
+          </li>
+          <li>
+            And regarding its return and [claims of] a defect in it: 
+            it is the word of its owner.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            Whoever has in his possession a usurped item, or otherwise, and is ignorant of its owner:
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            He may give it in charity on the owner's behalf with the intention of liability 
+            (guaranteeing it if the owner ever appears).
+          </li>
+          <li>And the sin of usurpation is dropped.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            Whoever destroys—even by mistake—a protected item (Muḥtaram): 
+            he is liable for it.
+          </li>
+          <li>
+            If he ties an animal in a narrow path: 
+            he is liable for what it destroys in all cases.
+          </li>
+          <li>
+            If it (the animal) is in the hand of a rider, a leader (pulling), or a driver (pushing):
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            He is liable for the injury caused by its front part and its trampling with its foot.
+          </li>
+        </ul>
+      
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَمَنِ اشْتَرَى أَرْضاً فَغَرَسَ، أَوْ بَنَى، ثُمَّ اسْتُحِقَّتْ، وَقُلِعَ ذَلِكَ:
+            رَجَعَ عَلَى بَائِعٍ بِمَا غَرِمَهُ.
+          </li>
+          <li>
+            وَإِنْ أَطْعَمَهُ لِعَالِمٍ بِغَصْبِهِ: ضَمِنَ آكِلٌ.
+          </li>
+          <li>
+            وَيُضْمَنُ مِثْلِيٌّ: بِمِثْلِهِ، وَغَيْرُهُ: بِقِيمَتِهِ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَحَرُمَ تَصَرُّفُ غَاصِبٍ بِمَغْصُوبٍ.</li>
+          <li>وَلَا يَصِحُّ عَقْدٌ.</li>
+          <li>وَلَا عِبَادَةٌ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَالقَوْلُ فِي تَالِفٍ، وَقَدْرِهِ، وَصِفَتِهِ: قَوْلُهُ.
+          </li>
+          <li>
+            وَفِي رَدِّهِ، وَعَيْبٍ فِيهِ: قَوْلُ رَبِّهِ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَمَنْ بِيَدِهِ غَصْبٌ، أَوْ غَيْرُهُ، وَجَهِلَ رَبَّهُ:
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>فَلَهُ الصَّدَقَةُ بِهِ عَنْهُ بِنِيَّةِ الضَّمَانِ.</li>
+          <li>وَيَسْقُطُ إِثْمُ غَصْبٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَمَنْ أَتْلَفَ -وَلَوْ سَهْواً- مُحْتَرَماً: ضَمِنَهُ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنْ رَبَطَ دَابَّةً بِطَرِيقٍ ضَيِّقٍ: ضَمِنَ مَا أَتْلَفَتْهُ مُطْلَقاً.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنْ كَانَتْ بِيَدِ رَاكِبٍ، أَوْ قَائِدٍ، أَوْ سَائِقٍ:
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>ضَمِنَ جِنَايَةَ مُقَدَّمِهَا.</li>
+          <li>وَوَطْأَهَا بِرِجْلِهَا.</li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Pre-emption (Shuf'ah)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>Pre-emption is established:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>Immediately, for a Muslim with complete ownership.</li>
+          <li>
+            In the share of his partner that has been transferred to another 
+            for a financial compensation.
+          </li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>At the price upon which the contract settled.</li>
+        </ul>
+      
+        <ol start="3">
+          <li>
+            And it is stipulated: the prior ownership of the pre-emptioner (Shaff').
+          </li>
+          <li>
+            And that the portion (Shiqs) be an undivided share of land 
+            that is subject to mandatory division.
+          </li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            Plantings and buildings are included by consequence, 
+            but not fruit and crops.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَتَثْبُتُ الشُّفْعَةُ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>فَوْراً، لِمُسْلِمٍ، تَامِّ المِلْكِ.</li>
+          <li>
+            فِي حِصَّةِ شَرِيكِهِ المُنْتَقِلَةِ لِغَيْرِهِ بِعِوَضٍ مَالِيٍّ.
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>بِمَا اسْتَقَرَّ عَلَيْهِ العَقْدُ.</li>
+        </ul>
+      
+        <ol start="3">
+          <li>وَشُرِطَ: تَقَدُّمُ مِلْكِ شَفِيعٍ.</li>
+          <li>
+            وَكَوْنُ شِقْصٍ مُشَاعاً مِنْ أَرْضٍ تَجِبُ قِسْمَتُهَا.
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            وَيَدْخُلُ غِرَاسٌ وَبِنَاءٌ تَبَعاً، لَا ثَمَرَةٌ وَزَرْعٌ.
+          </li>
+        </ul>
+      
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Pre-emption (Shuf'ah) (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ol start="5">
+          <li>And the taking of the entire sold [portion].</li>
+        </ol>
+      
+        <ul>
+          <li><strong>The right is forfeited (Saqatat) if:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>He intends to take only a part.</li>
+          <li>
+            He is unable to pay part of the price after being granted 
+            a three-day delay.
+          </li>
+          <li>
+            He says to the buyer: "Sell it to me," or "Settle with me."
+          </li>
+          <li>
+            A reliable person informs him [of the sale] and he disbelieves him, 
+            or similar.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            If some of them (the partners) waive their right: 
+            the remainder of them take the whole, or leave it.
+          </li>
+          <li>
+            If a pre-emptioner dies before making a demand: 
+            the right becomes void.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>If the price is deferred:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>A solvent person takes it with that deferment.</li>
+          <li>Others [take it] by providing a solvent guarantor.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            If the seller admits to the sale and the buyer denies it: 
+            pre-emption is established.
+          </li>
+        </ul>
+      
+      
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+      
+        <ol start="5">
+          <li>وَأَخْذُ جَمِيعِ مَبِيعٍ.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>فَإِنْ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>أَرَادَ أَخْذَ البَعْضِ.</li>
+          <li>
+            أَوْ عَجَزَ عَنْ بَعْضِ الثَّمَنِ بَعْدَ إِنْظَارِهِ ثَلَاثاً.
+          </li>
+          <li>
+            أَوْ قَالَ لِمُشْتَرٍ: بِعْنِي، أَوْ صَالِحْنِي.
+          </li>
+          <li>
+            أَوْ أَخْبَرَهُ عَدْلٌ، فَكَذَّبَهُ وَنَحْوُهُ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>سَقَطَتْ.</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            فَإِنْ عَفَا بَعْضُهُمْ:
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            أَخَذَ بَاقِيهِمُ الكُلَّ، أَوْ تَرَكَهُ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنْ مَاتَ شَفِيعٌ قَبْلَ طَلَبٍ: بَطَلَتْ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَإِنْ كَانَ الثَّمَنُ مُؤَجَّلاً:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>أَخَذَ مَلِيءٌ بِهِ.</li>
+          <li>وَغَيْرُهُ: بِكَفِيلٍ مَلِيءٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَلَوْ أَقَرَّ بَائِعٌ بِالبَيْعِ وَأَنْكَرَ مُشْتَرٍ: ثَبَتَتْ.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Deposits (Wadi'ah)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            It is recommended to accept a deposit: for one who knows himself to be trustworthy.
+          </li>
+          <li>
+            It is mandatory to preserve it in a place of safekeeping (Ḥirz) appropriate for its like.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>He is liable (guaranteed) if:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            The owner designated a specific place and he kept it in a lesser place.
+          </li>
+          <li>He transgresses or acts negligently.</li>
+          <li>
+            He cuts off the fodder of an animal without [the owner's] word.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>The word of the trustee (Muda‘) is accepted regarding:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            Returning it to its owner, or to another with his permission — 
+            but not [returning it] to his heir [without evidence].
+          </li>
+          <li>Its destruction.</li>
+          <li>The absence of negligence and transgression.</li>
+          <li>[Receiving] permission.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            If two people deposit something measurable or weighable that can be divided, 
+            and one of them demands his portion due to the absence of his partner 
+            or his refusal [to divide]: it shall be delivered to him.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            The trustee, the profit-sharer (Muḍārib), the pawnee (Murtahin), 
+            and the lessee have the right — if the asset is usurped — to demand it [its return].
+          </li>
+        </ul>
+      
+      
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَيُسَنُّ قَبُولُ وَدِيعَةٍ: لِمَنْ يَعْلَمُ مِنْ نَفْسِهِ الأَمَانَةَ.
+          </li>
+          <li>
+            وَيَلْزَمُ حِفْظُهَا فِي حِرْزِ مِثْلِهَا.
+          </li>
+          <li>
+            وَإِنْ عَيَّنَهُ رَبُّهَا فَأَحْرَزَ بِدُونِهِ، أَوْ تَعَدَّى أَوْ فَرَّطَ، 
+            أَوْ قَطَعَ عَلَفَ دَابَّةٍ عَنْهَا بِغَيْرِ قَوْلٍ: ضَمِنَ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيُقْبَلُ قَوْلُ مُودَعٍ فِي:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            رَدِّهَا إِلَى رَبِّهَا، أَوْ غَيْرِهِ بِإِذْنِهِ، لَا وَارِثِهِ.
+          </li>
+          <li>وَفِي تَلَفِهَا.</li>
+          <li>وَعَدَمِ تَفْرِيطٍ وَتَعَدٍّ.</li>
+          <li>وَفِي الإِذْنِ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنْ أَوْدَعَ اثْنَانِ مَكِيلاً أَوْ مَوْزُوناً يُقْسَمُ، 
+            فَطَلَبَ أَحَدُهُمَا نَصِيبَهُ لِغَيْبَةِ شَرِيكٍ، أَوِ امْتِنَاعِهِ: 
+            سُلِّمَ إِلَيْهِ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَلِمُودَعٍ، وَمُضَارَبٍ، وَمُرْتَهِنٍ، وَمُسْتَأْجِرٍ 
+            إِنْ غُصِبَتِ العَيْنُ: المُطَالَبَةُ بِهَا.
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on the Cultivation of Lands (Ihyā’ al-Mawāt)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            Whoever cultivates land that is free from specific utility rights 
+            and the ownership of a protected person (Ma‘ṣūm): 
+            he [the cultivator] owns it.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And this [cultivation] is achieved by:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Enclosing it with a sturdy wall.</li>
+          <li>
+            Or channeling water to it, if it cannot be farmed without it.
+          </li>
+          <li>
+            Or draining water from it, if it cannot be farmed with it.
+          </li>
+          <li>Or digging a well.</li>
+          <li>Or planting trees in it.</li>
+        </ul>
+      
+        <ul>
+          <li>
+            Whoever arrives first to a wide path; 
+            he has more right to sit in it:
+          </li>
+        </ul>
+      
+        <ol>
+          <li>As long as his belongings remain.</li>
+          <li>As long as he does not cause harm.</li>
+        </ol>
+      
+      
+
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَمَنْ أَحْيَا أَرْضاً مُنْفَكَّةً عَنِ الِاخْتِصَاصَاتِ، 
+            وَمِلْكِ مَعْصُومٍ: مَلَكَهَا.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَيَحْصُلُ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>بِحَوْزِهَا بِحَائِطٍ مَنِيعٍ.</li>
+          <li>
+            أَوْ إِجْرَاءِ مَاءٍ لَا تُزْرَعُ إِلَّا بِهِ.
+          </li>
+          <li>
+            أَوْ قَطْعِ مَاءٍ لَا تُزْرَعُ مَعَهُ.
+          </li>
+          <li>أَوْ حَفْرِ بِئْرٍ.</li>
+          <li>أَوْ غَرْسِ شَجَرٍ فِيهَا.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَمَنْ سَبَقَ إِلَى طَرِيقٍ وَاسِعٍ؛ 
+            فَهُوَ أَحَقُّ بِالجُلُوسِ فِيهِ:
+          </li>
+        </ul>
+      
+        <ol>
+          <li>مَا بَقِيَ مَتَاعُهُ.</li>
+          <li>مَا لَمْ يَضُرَّ.</li>
+        </ol>
+
+      </div>
+    </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Rewards (Ju’ālah)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            It is permissible to set a known amount (reward) for one who performs a task, 
+            even if [the task is] unknown; such as returning a slave, 
+            [finding] a lost item, or building a wall.
+          </li>
+          <li>
+            Whoever performs it after gaining knowledge [of the reward]: 
+            he is entitled to it.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And each party has the right to annul it:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>By the worker: he is entitled to nothing.</li>
+          <li>
+            By the rewarder: the worker is entitled to the [fair] wage for his work.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            If someone not habitually prepared (hired) to take a wage performs a task 
+            for another without a set reward, or one who is habitually prepared 
+            [does so] without permission: he is entitled to nothing.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>Except:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            In recovering property from the sea or a wilderness: 
+            he is entitled to a fair wage (Ajr al-Mithl).
+          </li>
+          <li>
+            Regarding a slave: [the reward is] one Dinar or twelve Dirhams.
+          </li>
+        </ol>
+ 
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+
+          <li>
+            وَيَجُوزُ جَعْلُ شَيْءٍ مَعْلُومٍ، لِمَنْ يَعْمَلُ عَمَلاً وَلَوْ مَجْهُولاً؛
+            كَرَدِّ عَبْدٍ، وَلُقَطَةٍ، وَبِنَاءِ حَائِطٍ.
+          </li>
+      
+          <li>
+            فَمَنْ فَعَلَهُ بَعْدَ عِلْمِهِ: اسْتَحَقَّهُ.
+          </li>
+          <br><br>
+          <li><strong>وَلِكُلٍّ فَسْخُهَا:</strong></li>
+      
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+      
+          <li>فَمِنْ عَامِلٍ: لَا شَيْءَ لَهُ.</li>
+      
+          <li>
+            وَمِنْ جَاعِلٍ: لِعَامِلٍ أُجْرَةُ عَمَلِهِ.
+          </li>
+      
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+      
+          <li>
+            وَإِنْ عَمِلَ غَيْرُ مُعَدٍّ لِأَخْذِ أُجْرَةٍ لِغَيْرِهِ عَمَلاً بِلَا جُعْلٍ،
+            أَوْ مُعَدٌّ بِلَا إِذْنٍ: فَلَا شَيْءَ لَهُ.
+          </li>
+      
+          <li><strong>إِلَّا:</strong></li>
+      
+        </ul>
+      
+        <ol>
+          <li>
+            فِي تَحْصِيلِ مَتَاعٍ مِنْ بَحْرٍ أَوْ فَلَاةٍ:
+            فَلَهُ أَجْرُ مِثْلِهِ.
+          </li>
+      
+          <li>
+            وَفِي رَقِيقٍ:
+            دِينَارٌ، أَوِ اثْنَا عَشَرَ دِرْهَماً.
+          </li>
+        </ol>
+
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Lost & Found property</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>Lost property is of three categories:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            That which the average person would not pursue (due to low value); 
+            such as a loaf of bread or a sandal strap: 
+            this is owned without [the need for] public announcement.
+          </li>
+      
+          <li>
+            The second: Stray animals that are able to defend themselves 
+            from small predators; such as horses, camels, and cows:
+          </li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>It is prohibited to pick them up.</li>
+          <li>They are not owned through public announcement.</li>
+        </ul>
+      
+        <ol start="3">
+          <li>
+            The third: All other property; such as money, goods, sheep, 
+            weaned camels, and calves:
+          </li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>For the one who trusts himself with it: taking it is permissible.</li>
+          <li>It is mandatory to preserve it.</li>
+          <li>
+            And [it is mandatory] to announce it in public gatherings — excluding mosques — 
+            for one full year, immediately:
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Once every day for a week,</li>
+          <li>then once every week for a month,</li>
+          <li>then once every month [for the remainder of the year].</li>
+        </ul>
+ 
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَاللُّقَطَةُ ثَلَاثَةُ أَقْسَامٍ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            مَا لَا تَتْبَعُهُ هِمَّةُ أَوْسَاطِ النَّاسِ؛ كَرَغِيفٍ، وَشِسْعٍ:
+            فَيُمْلَكُ بِلَا تَعْرِيفٍ.
+          </li>
+      
+          <li>
+            الثَّانِي: الضَّوَالُّ الَّتِي تَمْتَنِعُ مِنْ صِغَارِ السِّبَاعِ؛
+            كَخَيْلٍ، وَإِبِلٍ، وَبَقَرٍ:
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>فَيَحْرُمُ التِقَاطُهَا.</li>
+          <li>وَلَا تُمْلَكُ بِتَعْرِيفِهَا.</li>
+        </ul>
+      
+        <ol start="3">
+          <li>
+            الثَّالِثُ: بَاقِي الأَمْوَالِ؛ كَثَمَنٍ، وَمَتَاعٍ، وَغَنَمٍ،
+            وَفُصْلَانٍ، وَعَجَاجِيلَ:
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>فَلِمَنْ أَمِنَ نَفْسَهُ عَلَيْهَا: أَخْذُهَا.</li>
+          <li>وَيَجِبُ حِفْظُهَا.</li>
+          <li>
+            وَتَعْرِيفُهَا فِي مَجَامِعِ النَّاسِ، غَيْرِ المَسَاجِدِ، حَوْلاً كَامِلاً، فَوْراً:
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>كُلَّ يَوْمٍ مَرَّةً أُسْبُوعاً،</li>
+          <li>ثُمَّ شَهْراً كُلَّ أُسْبُوعٍ مَرَّةً،</li>
+          <li>ثُمَّ مَرَّةً كُلَّ شَهْرٍ.</li>
+        </ul>
+
+  </div>
+  </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Lost & Found property (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+      
+        <ul style="margin-left: 20px;">
+          <li>It is owned constructively after that.</li>
+          <li>
+            It is prohibited to dispose of it before knowing:
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 40px;">
+          <li>Its container,</li>
+          <li>its tie/string,</li>
+          <li>its wrapping/pouch,</li>
+          <li>its amount,</li>
+          <li>its genus,</li>
+          <li>and its description.</li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            Whenever its owner comes and describes it: 
+            it is mandatory to hand it over to him.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            Whoever has his sandals (or similar) taken and finds others in their place: 
+            that is [treated as] lost property.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            <strong>The Foundling (Laqit):</strong> is a child whose lineage and status 
+            (free or slave) are unknown; who was abandoned or lost, 
+            until the age of discernment (Tamyiz).
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Picking him up: is a communal obligation (Fard Kifayah).</li>
+          <li>
+            If there is nothing [wealth] with him and the public treasury (Bayt al-Māl) 
+            is unavailable: the one aware of him spends on him without 
+            [the right to] reimbursement.
+          </li>
+          <li>
+            He is [considered] a Muslim if found in a land where Muslims are numerous.
+          </li>
+          <li>
+            If someone claims him who could possibly be his parent: 
+            he is attributed to them.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>And Allah knows best.</li>
+        </ul>
+ 
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>وَتُمْلَكُ بَعْدَهُ حُكْماً.</li>
+          <li>وَيَحْرُمُ تَصَرُّفُهُ فِيهَا قَبْلَ مَعْرِفَةِ:</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>وِعَائِهَا،</li>
+          <li>وَوِكَائِهَا،</li>
+          <li>وَعِفَاصِهَا،</li>
+          <li>وَقَدْرِهَا،</li>
+          <li>وَجِنْسِهَا،</li>
+          <li>وَصِفَتِهَا.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            وَمَتَى جَاءَ رَبُّهَا فَوَصَفَهَا:
+            لَزِمَ دَفْعُهَا إِلَيْهِ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَمَنْ أُخِذَ نَعْلُهُ وَنَحْوُهُ، وَوَجَدَ غَيْرَهُ مَكَانَهُ:
+            فَلُقَطَةٌ.
+          </li>
+      
+          <li>
+            وَاللَّقِيطُ: طِفْلٌ لَا يُعْرَفُ نَسَبُهُ، وَلَا رِقُّهُ؛
+            نُبِذَ أَوْ ضَلَّ، إِلَى التَّمْيِيزِ.
+          </li>
+      
+          <li>وَالتِقَاطُهُ: فَرْضُ كِفَايَةٍ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            فَإِنْ لَمْ يَكُنْ مَعَهُ شَيْءٌ، وَتَعَذَّرَ بَيْتُ المَالِ:
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            أَنْفَقَ عَلَيْهِ عَالِمٌ بِهِ بِلَا رُجُوعٍ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَهُوَ مُسْلِمٌ إِنْ وُجِدَ فِي بَلَدٍ يَكْثُرُ فِيهِ المُسْلِمُونَ.
+          </li>
+      
+          <li>
+            وَإِنْ أَقَرَّ بِهِ مَنْ يُمْكِنُ كَوْنُهُ مِنْهُ:
+            أُلْحِقَ بِهِ.
+          </li>
+      
+          <li>وَاللهُ أَعْلَمُ.</li>
+        </ul>
+
+  </div>
+  </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Endowments</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+      
+        <ul>
+          <li>Endowment is a recommended act (Sunnah).</li>
+          <li><strong>It is valid:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>By word.</li>
+          <li>
+            By an action customarily indicating it; such as one who builds a mosque 
+            or a cemetery on his land and permits people to pray in it or bury in it.
+          </li>
+        </ol>
+      
+        <ul>
+          <li>
+            Its explicit terms are: 
+            "I have endowed" (waqaftu), 
+            "I have detained" (ḥabbastu), 
+            and "I have designated for the path" (sabbaltu).
+          </li>
+          <li>
+            Its allusive terms are: 
+            "I have given in charity," 
+            "I have prohibited [sale]," 
+            and "I have made perpetual."
+          </li>
+          <li><strong>Its conditions are five:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            That it be a specific, known asset, the sale of which is valid — 
+            excluding a Muṣḥaf (copy of the Qur’an) — and which can be benefited from 
+            while its essence remains.
+          </li>
+      
+          <li>
+            That it be for a righteous/charitable purpose.
+            <ul style="margin-left: 20px;">
+              <li>
+                It is valid from a Muslim for a Dhimmi (protected non-Muslim), 
+                and vice versa.
+              </li>
+            </ul>
+          </li>
+      
+          <li>
+            That it be (in other than a mosque or similar) for a specific person 
+            capable of owning property.
+          </li>
+      
+          <li>
+            That the endower (Waqif) be legally competent in disposal [of property].
+          </li>
+      
+          <li>
+            That the endowment be immediate (non-contingent).
+          </li>
+        </ol>
+ 
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَالوَقْفُ سُنَّةٌ.</li>
+          <li><strong>وَيَصِحُّ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>بِقَوْلٍ.</li>
+          <li>
+            وَفِعْلٍ دَالٍّ عَلَيْهِ عُرْفاً؛ كَمَنْ بَنَى أَرْضَهُ مَسْجِداً أَوْ مَقْبَرَةً،
+            وَأَذِنَ لِلنَّاسِ أَنْ يُصَلُّوا فِيهِ وَيَدْفِنُوا فِيهَا.
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَصَرِيحُهُ: وَقَفْتُ، وَحَبَّسْتُ، وَسَبَّلْتُ.</li>
+          <li>وَكِنَايَتُهُ: تَصَدَّقْتُ، وَحَرَّمْتُ، وَأَبَّدْتُ.</li>
+          <li><strong>وَشُرُوطُهُ خَمْسَةٌ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            كَوْنُهُ فِي عَيْنٍ مَعْلُومَةٍ، يَصِحُّ بَيْعُهَا - غَيْرَ مُصْحَفٍ -،
+            وَيُنْتَفَعُ بِهَا مَعَ بَقَائِهَا.
+          </li>
+          <li>
+            وَكَوْنُهُ عَلَى بِرٍّ.
+            <ul style="list-style-type: none; padding-right: 20px;">
+              <li>وَيَصِحُّ مِنْ مُسْلِمٍ عَلَى ذِمِّيٍّ، وَعَكْسُهُ.</li>
+            </ul>
+          </li>
+          <li>
+            وَكَوْنُهُ فِي غَيْرِ مَسْجِدٍ وَنَحْوِهِ:
+            عَلَى مُعَيَّنٍ يَمْلِكُ.
+          </li>
+          <li>وَكَوْنُ وَاقِفٍ نَافِذَ التَّصَرُّفِ.</li>
+          <li>وَوَقْفُهُ نَاجِزاً.</li>
+        </ol>
+
+  </div>
+  </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Endowments (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>
+            It is mandatory to act according to the condition of the endower, 
+            provided it accords with the Sharia.
+          </li>
+      
+          <li>
+            In the absence of specific conditions: the rich and poor, and male and female, 
+            are equal [in benefit].
+          </li>
+      
+          <li><strong>Oversight (supervision) in the absence of a specified condition:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            Belongs to the beneficiary if they are a restricted (enumerated) group.
+          </li>
+          <li>
+            Otherwise, it belongs to the ruler (judge), 
+            as in the case of a mosque or similar.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            If he endows for his child, or the child of another: 
+            it is for the male and female equally, then for the children of his sons.
+          </li>
+      
+          <li>
+            If for his "sons" (banīhi), or the "sons" of so-and-so: 
+            then it is for males only.
+          </li>
+      
+          <li>
+            If they are a tribe: women are included, 
+            but not their children from fathers outside the tribe.
+          </li>
+      
+          <li>
+            If for his relatives, his household, or his people: 
+            the male and female from among his children, 
+            and the children of his father, his grandfather, 
+            and his great-grandfather are included.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>Those of a different religion are not included.</li>
+        </ul>
+      
+        <ul>
+          <li><strong>If he endows for a group:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            If they can be enumerated: it is mandatory to include all of them 
+            and maintain equality between them.
+          </li>
+          <li>
+            Otherwise: it is permissible to prefer some [over others] 
+            or to limit it to a single person.
+          </li>
+        </ul>
+ 
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَيَجِبُ العَمَلُ بِشَرْطِ وَاقِفٍ إِنْ وَافَقَ الشَّرْعَ.</li>
+          <li>وَمَعَ إِطْلَاقٍ: يَسْتَوِي غَنِيٌّ وَفَقِيرٌ، وَذَكَرٌ وَأُنْثَى.</li>
+          <li><strong>وَالنَّظَرُ عِنْدَ عَدَمِ الشَّرْطِ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>لِمَوْقُوفٍ عَلَيْهِ إِنْ كَانَ مَحْصُوراً.</li>
+          <li>
+            وَإِلَّا فَلِحَاكِمٍ،
+            كَمَا لَوْ كَانَ عَلَى مَسْجِدٍ وَنَحْوِهِ.
+          </li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَإِنْ وَقَفَ عَلَى وَلَدِهِ، أَوْ وَلَدِ غَيْرِهِ:
+            فَهُوَ لِذَكَرٍ وَأُنْثَى بِالسَّوِيَّةِ،
+            ثُمَّ لِوَلَدِ بَنِيهِ.
+          </li>
+      
+          <li>
+            وَعَلَى بَنِيهِ، أَوْ بَنِي فُلَانٍ:
+            فَلِذُكُورٍ فَقَطْ.
+          </li>
+      
+          <li>
+            وَإِنْ كَانُوا قَبِيلَةً:
+            دَخَلَ النِّسَاءُ، دُونَ أَوْلَادِهِنَّ مِنْ غَيْرِهِمْ.
+          </li>
+      
+          <li>
+            وَعَلَى قَرَابَتِهِ، أَوْ أَهْلِ بَيْتِهِ، أَوْ قَوْمِهِ:
+            دَخَلَ ذَكَرٌ وَأُنْثَى مِنْ أَوْلَادِهِ،
+            وَأَوْلَادِ أَبِيهِ وَجَدِّهِ وَجَدِّ أَبِيهِ.
+          </li>
+      
+          <li>لَا مُخَالِفُ دِينِهِ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَإِنْ وَقَفَ عَلَى جَمَاعَةٍ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>
+            يُمْكِنُ حَصْرُهُمْ:
+            وَجَبَ تَعْمِيمُهُمْ وَالتَّسْوِيَةُ بَيْنَهُمْ.
+          </li>
+          <li>
+            وَإِلَّا:
+            جَازَ التَّفْضِيلُ، وَالاقْتِصَارُ عَلَى وَاحِدٍ.
+          </li>
+        </ul>
+
+  </div>
+  </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Gifts & Disposals</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li>Gifting is recommended.</li>
+          <li><strong>The gifting of the following is valid:</strong></li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>A Muṣḥaf (copy of the Qur’an).</li>
+          <li>Everything that is valid for sale.</li>
+        </ul>
+      
+        <ul>
+          <li>It is contracted by: whatever customarily indicates it.</li>
+          <li>
+            It becomes binding: by taking possession, with the permission of the donor.
+          </li>
+          <li>
+            Whoever releases his debtor from his debt: the debtor is released, 
+            even if he does not accept it.
+          </li>
+          <li>
+            Equality is mandatory when gifting to an heir; in that he gives each 
+            according to their share of inheritance.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>If he favors one: he must equalize it by taking it back.</li>
+          <li>
+            If he dies before [doing so]: the favoritism remains established.
+          </li>
+        </ul>
+      
+        <ul>
+          <li>
+            It is prohibited for a donor to revoke his gift after possession, 
+            and it is disliked before it.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li><strong>Except for the father.</strong></li>
+        </ul>
+      
+        <ul>
+          <li>
+            He [the father] has the right to take ownership—by taking possession, 
+            along with a statement or intention—of whatever he wishes from his child's 
+            property (excluding a concubine):
+          </li>
+        </ul>
+      
+        <ol>
+          <li>As long as it does not harm him [the child].</li>
+          <li>Or [the intent is not] to give it to another child.</li>
+          <li>Or it is not during the terminal illness of either of them.</li>
+          <li>
+            Or he [the father] is a disbeliever while the son is a Muslim.
+          </li>
+        </ol>
+      
+        <ul>
+          <li>
+            A child and his heirs have no right to demand debt payment (or similar) 
+            from his father.
+          </li>
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            But they may demand mandatory maintenance (Nafaqah).
+          </li>
+        </ul>
+ 
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَالهِبَةُ مُسْتَحَبَّةٌ.</li>
+          <li><strong>وَيَصِحُّ هِبَةُ:</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>مُصْحَفٍ.</li>
+          <li>وَكُلِّ مَا يَصِحُّ بَيْعُهُ.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَتَنْعَقِدُ: بِمَا يَدُلُّ عَلَيْهَا عُرْفاً.</li>
+          <li>وَتَلْزَمُ: بِقَبْضٍ، بِإِذْنِ وَاهِبٍ.</li>
+          <li>
+            وَمَنْ أَبْرَأَ غَرِيمَهُ مِنْ دَيْنِهِ:
+            بَرِئَ، وَلَوْ لَمْ يَقْبَلْ.
+          </li>
+          <li>
+            وَيَجِبُ تَعْدِيلٌ فِي عَطِيَّةِ وَارِثٍ؛
+            بِأَنْ يُعْطِيَ كُلًّا بِقَدْرِ إِرْثِهِ.
+          </li>
+          <li>فَإِنْ فَضَّلَ: سَوَّى بِرُجُوعٍ.</li>
+          <li>وَإِنْ مَاتَ قَبْلَهُ: ثَبَتَ تَفْضِيلُهُ.</li>
+          <li>
+            وَيَحْرُمُ عَلَى وَاهِبٍ أَنْ يَرْجِعَ فِي هِبَتِهِ بَعْدَ قَبْضٍ،
+            وَكُرِهَ قَبْلَهُ.
+          </li>
+          <li><strong>إِلَّا الأَبَ.</strong></li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَلَهُ أَنْ يَتَمَلَّكَ بِقَبْضٍ، مَعَ قَوْلٍ أَوْ نِيَّةٍ،
+            مِنْ مَالِ وَلَدِهِ - غَيْرِ سُرِّيَّةٍ - مَا شَاءَ:
+          </li>
+        </ul>
+      
+        <ol>
+          <li>مَا لَمْ يَضُرَّهُ.</li>
+          <li>أَوْ لِيُعْطِيَهُ لِوَلَدٍ آخَرَ.</li>
+          <li>أَوْ يَكُنْ بِمَرَضِ مَوْتِ أَحَدِهِمَا.</li>
+          <li>أَوْ يَكُنْ كَافِراً وَالابْنُ مُسْلِماً.</li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>
+            وَلَيْسَ لِوَلَدٍ وَلَا لِوَرَثَتِهِ مُطَالَبَةُ أَبِيهِ بِدَيْنٍ وَنَحْوِهِ،
+            بَلْ بِنَفَقَةٍ وَاجِبَةٍ.
+          </li>
+        </ul>
+
+  </div>
+  </div>
+  </div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Gifts & Disposals (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+          <li><strong>Regarding one whose illness is:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>
+            Not life-threatening: his disposal of property is like that of a healthy person.
+          </li>
+      
+          <li>
+            Life-threatening; such as pleurisy, severe diarrhea, or what two trustworthy 
+            Muslim doctors state is dangerous when it is unclear:
+          </li>
+        </ol>
+      
+        <ul style="margin-left: 20px;">
+          <li>
+            His voluntary donation to an heir is not binding.
+          </li>
+          <li>
+            Nor is anything exceeding one-third [of the estate] to a non-heir, 
+            except with the permission of the heirs.
+          </li>
+        </ul>
+      
+        <ol start="3">
+          <li>
+            Prolonged; such as leprosy and its like, provided it does not confine him 
+            to bed: he is like a healthy person.
+          </li>
+        </ol>
+      
+        <ul>
+          <li>
+            The status of being an heir (or not) is determined at the time of death.
+          </li>
+        </ul>
+      
+        <ul>
+          <li><strong>And:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>One begins with the first [gift given], then the next.</li>
+          <li>It is not valid to revoke them.</li>
+          <li>Acceptance is required when they are given.</li>
+          <li>Ownership is established from that moment.</li>
+        </ol>
+
+          <li>
+            A will (Waṣiyyah) is the opposite of all of the above.
+          </li>
+   
+ 
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+      
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَمَنْ مَرَضُهُ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>غَيْرُ مَخُوفٍ: تَصَرُّفُهُ كَصَحِيحٍ.</li>
+          <li>
+            أَوْ مَخُوفٌ؛ كَبِرْسَامٍ، وَإِسْهَالٍ مُتَدَارِكٍ،
+            وَمَا قَالَ طَبِيبَانِ مُسْلِمَانِ عَدْلَانِ عِنْدَ إِشْكَالِهِ:
+            إِنَّهُ مَخُوفٌ:
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+          <li>لَا يَلْزَمُ تَبَرُّعُهُ لِوَارِثٍ بِشَيْءٍ.</li>
+          <li>
+            وَلَا بِمَا فَوْقَ الثُّلُثِ لِغَيْرِهِ،
+            إِلَّا بِإِجَازَةِ الوَرَثَةِ.
+          </li>
+        </ul>
+      
+        <ol start="3">
+          <li>
+            وَمَنِ امْتَدَّ مَرَضُهُ بِجُذَامٍ وَنَحْوِهِ،
+            وَلَمْ يَقْطَعْهُ بِفِرَاشٍ:
+            فَكَصَحِيحٍ.
+          </li>
+        </ol>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li>وَيُعْتَبَرُ عِنْدَ المَوْتِ كَوْنُهُ وَارِثاً أَوْ لَا.</li>
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+          <li><strong>وَ:</strong></li>
+        </ul>
+      
+        <ol>
+          <li>يُبْدَأُ بِالأَوَّلِ فَالأَوَّلِ بِالعَطِيَّةِ.</li>
+          <li>وَلَا يَصِحُّ الرُّجُوعُ فِيهَا.</li>
+          <li>وَيُعْتَبَرُ قَبُولُهَا عِنْدَ وُجُودِهَا.</li>
+          <li>وَيَثْبُتُ المِلْكُ فِيهَا مِنْ حِينِهَا.</li>
+        </ol>
+      
+        
+      <li>وَالوَصِيَّةُ بِخِلَافِ ذَلِكَ كُلِّهِ.</li>
+
+
+  </div>
+  </div>
+  </div>
+
+  <section class="title-page">
+    <div>
+      <p style="font-size: 2em; margin-top: 2em;">كِتَابُ الوَصَايَا
+      </p>
+      <p style="font-size: 1em; margin-top: 1em;">Book of Wills</p>
+    </div>
+  </section>
+
+  <h2>Chapter: on one who leaves behind wealth</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <p><strong>The Book of Wills (Waṣiyyah)</strong></p>
+
+        <ul>
+      
+          <li>
+            It is recommended for one who leaves behind customarily abundant wealth:
+            to make a will leaving one-fifth of it.
+          </li>
+      
+          <li><strong>It is prohibited:</strong></li>
+      
+        </ul>
+      
+        <ol>
+          <li>
+            By anyone who is inherited from by someone other than a spouse,
+            to leave more than one-third to a non-heir.
+          </li>
+      
+          <li>
+            Or to leave anything to an heir.
+          </li>
+        </ol>
+      
+        <ul>
+      
+          <li>
+            Yet, it is valid [in these two cases] contingent upon the approval
+            [of the remaining heirs].
+          </li>
+      
+          <li>
+            It is disliked: from a poor person whose heir is in need.
+          </li>
+      
+          <li>
+            If the one-third does not suffice for all the bequests:
+            they shall divide it proportionately among themselves,
+            like the issues of crowding (‘Awl) in inheritance calculations.
+          </li>
+      
+          <li>
+            Mandatory dues—including debts, Hajj, and Zakāt—
+            are extracted from the capital of the estate in all circumstances.
+          </li>
+      
+          <li><strong>It is valid:</strong></li>
+      
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+      
+          <li>
+            To bequeath to one’s own slave by an undivided share,
+            such as a third; he is emancipated to that extent,
+            and if anything remains, he takes it.
+          </li>
+      
+          <li>
+            By a fetus, and for a fetus whose existence is verified.
+          </li>
+      
+        </ul>
+      
+        <ul>
+      
+          <li>
+            Not for a church, a fire temple,
+            the copying of the Torah and the Gospel,
+            or their like.
+          </li>
+      
+        </ul>
+ 
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+      
+      
+        <p><strong>كِتَابُ الوَصَايَا</strong></p>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+
+    <li>
+      يُسَنُّ لِمَنْ تَرَكَ مَالاً كَثِيراً عُرْفاً:
+      الوَصِيَّةُ بِخُمُسِهِ.
+    </li>
+
+    <li><strong>وَتَحْرُمُ:</strong></li>
+
+  </ul>
+
+  <ol>
+    <li>
+      مِمَّنْ يَرِثُهُ غَيْرُ أَحَدِ الزَّوْجَيْنِ،
+      بِأَكْثَرَ مِنَ الثُّلُثِ لِأَجْنَبِيٍّ.
+    </li>
+
+    <li>
+      أَوْ لِوَارِثٍ بِشَيْءٍ.
+    </li>
+  </ol>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+
+    <li>
+      وَتَصِحُّ مَوْقُوفَةً عَلَى الإِجَازَةِ.
+    </li>
+
+    <li>
+      وَتُكْرَهُ:
+      مِنْ فَقِيرٍ وَارِثُهُ مُحْتَاجٌ.
+    </li>
+
+    <li>
+      فَإِنْ لَمْ يَفِ الثُّلُثُ بِالوَصَايَا:
+      تَحَاصُّوا فِيهِ؛ كَمَسَائِلِ العَوْلِ.
+    </li>
+
+    <li>
+      وَتُخْرَجُ الوَاجِبَاتُ؛
+      مِنْ دَيْنٍ، وَحَجٍّ، وَزَكَاةٍ:
+      مِنْ رَأْسِ المَالِ مُطْلَقاً.
+    </li>
+
+    <li><strong>وَتَصِحُّ:</strong></li>
+
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 20px;">
+
+    <li>
+      لِعَبْدِهِ بِمُشَاعٍ؛ كَثُلُثٍ،
+      وَيَعْتِقُ مِنْهُ بِقَدْرِهِ،
+      فَإِنْ فَضَلَ شَيْءٌ أَخَذَهُ.
+    </li>
+
+    <li>
+      وَبِحَمْلٍ وَلِحَمْلٍ تُحُقِّقَ وُجُودُهُ.
+    </li>
+
+  </ul>
+
+  <ul style="list-style-type: none; padding-right: 0;">
+
+    <li>
+      لَا لِكَنِيسَةٍ، وَبَيْتِ نَارٍ،
+      وَكَتْبِ التَّوْرَاةِ وَالإِنْجِيلِ،
+      وَنَحْوِهَا.
+    </li>
+
+
+  </div>
+  </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on one who leaves behind wealth (cont.)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.70em">
+        <p style="margin: 1.25em"> </p>
+      
+        <ul>
+
+          <li><strong>It is valid:</strong></li>
+      
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+      
+          <li>To make a bequest of an unknown object.</li>
+      
+          <li>And [to make a bequest of] a non-existent object.</li>
+      
+          <li>And of what he is unable to deliver.</li>
+      
+        </ul>
+      
+        <ul>
+      
+          <li>
+            Whatever accrues [to the asset] after the will is made:
+            is included in it.
+          </li>
+      
+          <li>
+            It becomes void:
+            upon the destruction of a specific object that was bequeathed.
+          </li>
+      
+          <li><strong>And if he makes a bequest of:</strong></li>
+      
+        </ul>
+      
+        <ul style="margin-left: 20px;">
+      
+          <li>
+            The equivalent of the share of a specific heir:
+            then the beneficiary receives its equivalent,
+            added to the total division of the estate.
+          </li>
+      
+          <li>
+            The equivalent of the share of one of his heirs [unspecified]:
+            then the beneficiary receives the equivalent of what
+            the lowest among them receives.
+          </li>
+      
+          <li>
+            A portion (Sahm) of his wealth:
+            then the beneficiary receives one-sixth.
+          </li>
+      
+          <li>
+            A “thing,” a “share,” or a “part”:
+            the heir may give the beneficiary whatever amount he wishes.
+          </li>
+      
+        </ul>
+ 
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul style="list-style-type: none; padding-right: 0;">
+
+          <li><strong>وَتَصِحُّ:</strong></li>
+      
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+      
+          <li>بِمَجْهُولٍ.</li>
+      
+          <li>وَمَعْدُومٍ.</li>
+      
+          <li>وَبِمَا لَا يَقْدِرُ عَلَى تَسْلِيمِهِ.</li>
+      
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 0;">
+      
+          <li>
+            وَمَا حَدَثَ بَعْدَ الوَصِيَّةِ:
+            يَدْخُلُ فِيهَا.
+          </li>
+      
+          <li>
+            وَتَبْطُلُ:
+            بِتَلَفِ مُعَيَّنٍ وُصِّيَ بِهِ.
+          </li>
+      
+          <li><strong>وَإِنْ وَصَّى:</strong></li>
+      
+        </ul>
+      
+        <ul style="list-style-type: none; padding-right: 20px;">
+      
+          <li>
+            بِمِثْلِ نَصِيبِ وَارِثٍ مُعَيَّنٍ:
+            فَلَهُ مِثْلُهُ مَضْمُوماً إِلَى المَسْأَلَةِ.
+          </li>
+      
+          <li>
+            وَبِمِثْلِ نَصِيبِ أَحَدِ وَرَثَتِهِ:
+            لَهُ مِثْلُ مَا لِأَقَلِّهِمْ.
+          </li>
+      
+          <li>
+            وَبِسَهْمٍ مِنْ مَالِهِ:
+            لَهُ سُدُسٌ.
+          </li>
+      
+          <li>
+            وَبِشَيْءٍ، أَوْ حَظٍّ، أَوْ جُزْءٍ:
+            يُعْطِيهِ الوَارِثُ مَا شَاءَ.
+          </li>
+      
+        </ul>
+
+</div>
+</div>
+</div>
+
+
+  <div class="page-break"></div>
+
+  <h2>Chapter: on Executorship (Al-Īṣā’)</h2>
+  <div class="container">
+    <div class="column english">
+      <div class="section" style="font-size:0.80em">
+        <p style="margin: 1.25em"> </p>
+      
+        <p>It is valid to appoint as an executor any:</p>
+
+<ol>
+  <li>Muslim.</li>
+  <li>Legally accountable person (Mukallaf).</li>
+  <li>Mature/discerning person (Rashīd).</li>
+  <li>Upright person (‘Adl), even if only outwardly.</li>
+</ol>
+
+<p>And appointment by a disbeliever is valid toward:</p>
+
+<ol>
+  <li>A Muslim.</li>
+  <li>An upright person within his own religion.</li>
+</ol>
+
+<p>And it is not valid except:</p>
+
+<ol>
+  <li>In a known matter.</li>
+  <li>Which the testator himself possesses the legal authority to execute.</li>
+</ol>
+
+<p>
+Whoever dies in a place where there is no ruler (judge) and no executor;
+it is permissible for a Muslim:
+</p>
+
+<ul>
+  <li>To take custody of his estate.</li>
+  <li>To do what is most beneficial regarding it, through sale or otherwise.</li>
+  <li>To prepare his funeral from it, and in its absence, from his own wealth.</li>
+</ul>
+ 
+      </div>
+    </div>
+    <div class="column arabic">
+      <div class="section" style="font-size:0.75em">
+
+        <ul>
+          <li>
+            وَيَصِحُّ الإِيصَاءُ إِلَى كُلِّ:
+            <ol>
+              <li>مُسْلِمٍ.</li>
+              <li>مُكَلَّفٍ.</li>
+              <li>رَشِيدٍ.</li>
+              <li>عَدْلٍ، وَلَوْ ظَاهِراً.</li>
+            </ol>
+          </li>
+        
+          <li>
+            وَمِنْ كَافِرٍ إِلَى:
+            <ol>
+              <li>مُسْلِمٍ.</li>
+              <li>وَعَدْلٍ فِي دِينِهِ.</li>
+            </ol>
+          </li>
+        
+          <li>
+            وَلَا يَصِحُّ إِلَّا:
+            <ol>
+              <li>فِي مَعْلُومٍ.</li>
+              <li>يَمْلِكُ المُوصِي فِعْلَهُ.</li>
+            </ol>
+          </li>
+        
+          <li>
+            وَمَنْ مَاتَ بِمَحَلٍّ لَا حَاكِمَ فِيهِ، وَلَا وَصِيَّ؛ فَلِمُسْلِمٍ:
+            <ul>
+              <li>حَوْزُ تَرِكَتِهِ.</li>
+              <li>وَفِعْلُ الأَصْلَحِ فِيهَا مِنْ بَيْعٍ وَغَيْرِهِ.</li>
+              <li>وَتَجْهِيزُهُ مِنْهَا، وَمَعَ عَدَمِهَا مِنْهُ.</li>
+              <li>
+                وَيَرْجِعُ عَلَيْهَا أَوْ عَلَى مَنْ تَلْزَمُهُ نَفَقَتُهُ:
+                إِنْ نَوَاهُ، أَوِ اسْتَأْذَنَ حَاكِماً.
+              </li>
+            </ul>
+          </li>
+        </ul>
+
+</div>
+</div>
+</div>
+
+
+</body>
+
+</html>
